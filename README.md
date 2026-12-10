@@ -1,7 +1,8 @@
 # DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments
 
-<!-- TODO(authors): replace the line below with the author list and affiliations. -->
-**Author names** · Affiliations
+SeongJun Jeong<sup>1</sup>, Junghyun Kim<sup>1</sup>, Gi-Cheon Kang<sup>2,†</sup>, Byoung-Tak Zhang<sup>1,†</sup>
+
+<sup>1</sup>Seoul National University · <sup>2</sup>Ajou University · <sup>†</sup>Corresponding authors
 
 AAAI 2027 · [Project page](https://statjuns2.github.io/DialogMem/) · Paper (link coming soon)
 
@@ -136,11 +137,10 @@ See [`data/README.md`](data/README.md).
 
 ## Citation
 
-<!-- TODO(authors): fill in the author list (and pages/DOI once available). -->
 ```bibtex
-@inproceedings{dialogmem2027,
+@inproceedings{jeong2027dialogmem,
   title     = {DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments},
-  author    = {TODO},
+  author    = {Jeong, SeongJun and Kim, Junghyun and Kang, Gi-Cheon and Zhang, Byoung-Tak},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027}
 }
