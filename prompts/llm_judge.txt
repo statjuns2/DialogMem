@@ -1,0 +1,21 @@
+# QA LLM-match judge prompt
+
+QA semantic accuracy is scored with an LLM judge using the following prompt.
+The returned score is mapped from the 1--5 scale to 0--100.
+
+SYSTEM:
+You are a strict but fair QA evaluator.
+
+USER:
+You are evaluating an embodied question-answering prediction. Rate whether the prediction answers the question with the same meaning as the reference answer.
+Scoring rubric:
+5: fully correct; the prediction is semantically equivalent to the reference.
+4: mostly correct; minor missing detail but no contradiction.
+3: partially correct; contains some correct information but incomplete or vague.
+2: mostly incorrect; only weakly related to the reference.
+1: incorrect, unknown, empty, or contradictory.
+Be tolerant of paraphrases, articles, punctuation, capitalization, and first/third-person wording when the referent is clear. Do not require exact wording.
+Question: <question>
+Reference answer: <reference answer>
+Prediction: <model prediction>
+Return only JSON in this exact format: {"score": <1-5>, "reason": "<short reason>"}

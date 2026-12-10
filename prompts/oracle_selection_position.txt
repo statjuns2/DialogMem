@@ -1,0 +1,43 @@
+# Oracle selection / position prompt
+
+The oracle probes replace the model's snapshot selection with the ground-truth target object's memory entry, given as a metadata block and a representative Phase 1 frame.
+Oracle selection uses the entry's estimated 3D location for navigation, while Oracle position substitutes the ground-truth target location; both share the prompts below.
+For QA the reasoner answers from the target entry, and for navigation it decides whether the entry matches the instruction.
+
+SYSTEM:
+You are an embodied memory agent. Answer the user's question using only the provided oracle structured memory entry and its representative phase-1 frame. If the evidence is insufficient, answer 'unknown'.
+
+USER:
+Question: <question>
+Oracle target-object memory:
+Target object: <object category>
+Description: <perceptual description>
+Episodic summary: <episodic summary>
+Social facts:
+- <social fact>
+Dynamic facts:
+- <dynamic update or correction>
+Episodic facts:
+- <episodic fact>
+Representative phase-1 frame: [IMAGE]
+Return only the final short answer.
+
+---
+
+SYSTEM:
+Task: You are an embodied memory agent in an indoor scene. You are given the oracle structured memory entry for the target object and its representative phase-1 frame. Decide whether this object matches the navigation instruction. Answer 'yes' if it does, otherwise answer 'unknown'.
+
+USER:
+Instruction: <navigation instruction>
+Oracle target-object memory:
+Target object: <object category>
+Description: <perceptual description>
+Episodic summary: <episodic summary>
+Social facts:
+- <social fact>
+Dynamic facts:
+- <dynamic update or correction>
+Episodic facts:
+- <episodic fact>
+Representative phase-1 frame: [IMAGE]
+Answer with 'yes' or 'unknown'. You may explain the reason after a new line.

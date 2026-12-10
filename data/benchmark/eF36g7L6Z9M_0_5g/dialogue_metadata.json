@@ -1,0 +1,6016 @@
+{
+  "schema_version": 1,
+  "generator": "generate_metadata_dialogue.py",
+  "episode": "eF36g7L6Z9M_0_5g",
+  "scene_id": "eF36g7L6Z9M",
+  "episode_id": 0,
+  "episode_dir": "/path/to/benchmark/eF36g7L6Z9M_0_5g",
+  "metadata_source": "/path/to/benchmark/eF36g7L6Z9M_0_5g/episode_object_social_metadata_with_perceptual.json",
+  "household_person_context": {
+    "person_id_to_display_name": {
+      "eF36g7L6Z9M_p1": "Liam",
+      "eF36g7L6Z9M_p2": "Sophia",
+      "eF36g7L6Z9M_p3": "Noah",
+      "eF36g7L6Z9M_p4": "Mina",
+      "eF36g7L6Z9M_p5": "Harper"
+    },
+    "household_members": [
+      {
+        "person_id": "eF36g7L6Z9M_p1",
+        "display_name": "Liam",
+        "role": "father",
+        "speech_style": "calm and thoughtful"
+      },
+      {
+        "person_id": "eF36g7L6Z9M_p2",
+        "display_name": "Sophia",
+        "role": "mother",
+        "speech_style": "warm and encouraging"
+      },
+      {
+        "person_id": "eF36g7L6Z9M_p3",
+        "display_name": "Noah",
+        "role": "son",
+        "speech_style": "casual and expressive"
+      },
+      {
+        "person_id": "eF36g7L6Z9M_p4",
+        "display_name": "Mina",
+        "role": "daughter",
+        "speech_style": "cheerful and chatty"
+      },
+      {
+        "person_id": "eF36g7L6Z9M_p5",
+        "display_name": "Harper",
+        "role": "aunt",
+        "speech_style": "witty and playful"
+      }
+    ]
+  },
+  "options": {
+    "use_llm": true,
+    "llm_whole_dialogue": true,
+    "llm_model": "gpt-4.1",
+    "max_turns": null,
+    "max_info_turns": 6,
+    "min_info_turns": 2,
+    "include_dynamic": true,
+    "max_dynamic_turns": 8,
+    "min_asides_per_leg": 5,
+    "max_asides_per_leg": 8,
+    "fact_policy": "nav_visual_observed_social",
+    "recall_probability": 0.85,
+    "min_recalls_per_goal": 0,
+    "max_recalls_per_goal": 3,
+    "robot_confirm_probability": 0.0,
+    "goal_robot_clarify_probability": 0.18,
+    "robot_arrival_probability": 1.0,
+    "post_arrival_comment_probability": 0.75,
+    "user_perceptual_detail_probability": 0.6,
+    "episodic_turns_budget": 8,
+    "observed_list_max_turns": 20,
+    "observed_list_require_valid": true,
+    "observed_include_phase1": false,
+    "observed_robot_comment_probability": 0.04,
+    "seed": 42,
+    "max_speakers": 0,
+    "speaker_pool": [
+      "eF36g7L6Z9M_p1",
+      "eF36g7L6Z9M_p2",
+      "eF36g7L6Z9M_p3",
+      "eF36g7L6Z9M_p4",
+      "eF36g7L6Z9M_p5"
+    ],
+    "save_dialogue_json": false,
+    "save_dialogue_txt": true,
+    "overwrite_dialogue": true,
+    "surface_validate": "all",
+    "surface_validate_repair": true,
+    "surface_validate_repair_max": 3,
+    "llm_usage": {
+      "requests": 14,
+      "prompt_tokens": 39636,
+      "completion_tokens": 1383,
+      "total_tokens": 41019
+    },
+    "llm_usage_estimated_usd": 0.090336
+  },
+  "structured_turns": [
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [
+        "desk_542"
+      ],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "mentioned_object_ids": [
+        "desk_542"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_desk_542_0",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "in_front_of",
+          "object": "cabinet",
+          "evidence_quote": "located in front of the cabinet",
+          "subject_object_id": "desk_542",
+          "subject_desc_excerpt": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the desk located in front of the cabinet. the desk is d… (in front of the cabinet) Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 0, desk_542 (first in view @ waypoint 32) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "desk_542"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "desk_542"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "mentioned_object_ids": [
+        "desk_542"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, desk_542 (first in view @ waypoint 32) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "desk_542"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "mentioned_object_ids": [
+        "desk_542"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0016_3",
+          "type": "alias",
+          "value": "my homework desk",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my homework desk | Visibility timing (episode_info observed_list): at path index 2, desk_542 (first in view @ waypoint 32) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "desk_542"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_1",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "mentioned_object_ids": [
+        "desk_542"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "mentioned_object_ids": [
+        "desk_542"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_1",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "mentioned_object_ids": [
+        "desk_542"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0016_5",
+          "type": "significance",
+          "value": "Mina’s quiet study space",
+          "person_id": "eF36g7L6Z9M_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Mina’s quiet study space",
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [
+        "table_163"
+      ],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_163_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "long",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "the long dining table"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "the long dining table | Visibility timing (episode_info observed_list): at path index 34, table_163 (first in view @ waypoint 58) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 34, table_163 (first in view @ waypoint 58) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_163_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "chair",
+          "evidence_quote": "located near the chair",
+          "subject_object_id": "table_163",
+          "subject_desc_excerpt": "the long dining table located near the chair.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the long dining table located near the chair. near the chair Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 34, table_163 (first in view @ waypoint 58) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 3,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 41,
+      "waypoint_end": 41,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0001_3",
+          "type": "alias",
+          "value": "Mom’s dinner table",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Mom’s dinner table | Visibility timing (episode_info observed_list): at path index 41, table_163 (first in view @ waypoint 58) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 59,
+      "waypoint_end": 59,
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0001_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Mina calls it the 'fancy table'"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Mina calls it the 'fancy table'",
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_2",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_2",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0001_5",
+          "type": "significance",
+          "value": "centerpiece for family gatherings",
+          "person_id": "eF36g7L6Z9M_p2",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | centerpiece for family gatherings",
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 59,
+      "waypoint_end": 59,
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "mentioned_object_ids": [
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0001_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "She actually says 'Mom’s dinner table'",
+          "prior_incorrect_summary": "Mina calls it the 'fancy table'"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Mina calls it the 'fancy table' | She actually says 'Mom’s dinner table' | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_0",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_cabinet_142_0",
+          "type": "attribute",
+          "key": "other",
+          "value": "piece of furniture",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "piece of furniture"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "piece of furniture",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_goal_disambiguation_question",
+      "goal_id": "phase1_0",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "cabinet_142",
+          "clarify_about": "relation"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+      "phase1_nav_bundle_order": 1,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "user_goal_disambiguation_answer",
+      "goal_id": "phase1_0",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_cabinet_142_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "tray",
+          "evidence_quote": "located below the tray",
+          "subject_object_id": "cabinet_142",
+          "subject_desc_excerpt": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cabinet below the tray Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located below the tray",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_0",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_cabinet_142_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "picture",
+          "evidence_quote": "to the right of the picture",
+          "subject_object_id": "cabinet_142",
+          "subject_desc_excerpt": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cabinet to the right of the picture Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "phase1_nav_bundle_order": 3,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0007_3",
+          "type": "alias",
+          "value": "Mom’s cabinet",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Mom’s cabinet",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 66,
+      "waypoint_end": 66,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0007_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "Sophia stored photo albums",
+            "new": "Now board games take up most of the space",
+            "plausible_speakers": [
+              "eF36g7L6Z9M_p2",
+              "eF36g7L6Z9M_p4"
+            ],
+            "event_id": "eF36g7L6Z9M_dyn_0007_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_0",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_0",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0007_5",
+          "type": "significance",
+          "value": "holds family memories",
+          "person_id": "eF36g7L6Z9M_p2",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | holds family memories",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [
+        "table_348"
+      ],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_348_0",
+          "type": "attribute",
+          "key": "color",
+          "value": "white",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "white marble table"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "white marble table | Visibility timing (episode_info observed_list): at path index 69, table_348 (first in view @ waypoint 82) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_348"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_348"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 69, table_348 (first in view @ waypoint 82) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_348_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "beside",
+          "object": "candle",
+          "evidence_quote": "located beside the candle",
+          "subject_object_id": "table_348",
+          "subject_desc_excerpt": "white marble table located beside the candle and below the picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the white marble table located beside the candle and be… near the candle Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 69, table_348 (first in view @ waypoint 82) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 3,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 70,
+      "waypoint_end": 70,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0004_3",
+          "type": "alias",
+          "value": "my marble desk",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my marble desk | Visibility timing (episode_info observed_list): at path index 70, table_348 (first in view @ waypoint 82) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_3",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_348"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_348"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_3",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0004_5",
+          "type": "significance",
+          "value": "Mina’s favorite spot to be creative",
+          "person_id": "eF36g7L6Z9M_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Mina’s favorite spot to be creative",
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_4",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [
+        "table_296"
+      ],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_296_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "armchair",
+          "evidence_quote": "located near the sofa, armchair",
+          "subject_object_id": "table_296",
+          "subject_desc_excerpt": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the coffee table that is located near the sofa near the armchair Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the sofa, armchair",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_4",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_348"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_348"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_4",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_296_3",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "blanket",
+          "evidence_quote": "located near the sofa, armchair, blanket",
+          "subject_object_id": "table_296",
+          "subject_desc_excerpt": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the coffee table that is located near the sofa near the blanket Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the sofa, armchair, blanket",
+      "phase1_nav_bundle_order": 3,
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0004_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "That’s the family’s emergency table"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "That’s the family’s emergency table",
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_4",
+      "waypoint_start": 84,
+      "waypoint_end": 84,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0002_3",
+          "type": "alias",
+          "value": "my snack table",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my snack table",
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "eF36g7L6Z9M_p5",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 105,
+      "waypoint_end": 105,
+      "visible_object_ids": [
+        "table_296",
+        "table_303"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_303"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_303",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0003_2",
+          "type": "routine_use",
+          "value": "sets her tea and books on it while visiting",
+          "person_id": "eF36g7L6Z9M_p5",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | sets her tea and books on it while visiting",
+      "content_object_refs": [
+        {
+          "object_id": "table_303",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_4",
+      "waypoint_start": 108,
+      "waypoint_end": 108,
+      "visible_object_ids": [
+        "table_296"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_303",
+        "table_348"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0004_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "No, it’s mainly for the kids’ use",
+          "prior_incorrect_summary": "That’s the family’s emergency table"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "That’s the family’s emergency table | No, it’s mainly for the kids’ use | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 108,
+      "waypoint_end": 108,
+      "visible_object_ids": [
+        "table_296"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_303",
+        "table_348"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_4",
+      "waypoint_start": 108,
+      "waypoint_end": 108,
+      "visible_object_ids": [
+        "table_296"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_142",
+        "desk_542",
+        "table_163",
+        "table_296",
+        "table_303",
+        "table_348"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0002_5",
+          "type": "significance",
+          "value": "where Noah hangs out after school",
+          "person_id": "eF36g7L6Z9M_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | where Noah hangs out after school",
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "fps": 4.0,
+    "total_frames": 110,
+    "path_poses": [
+      [
+        1.9114562273025513,
+        0.12975144386291504,
+        9.168495178222656
+      ],
+      [
+        1.3197040557861328,
+        0.12975144386291504,
+        9.00609302520752
+      ],
+      [
+        1.0697040557861328,
+        0.12975144386291504,
+        8.75609302520752
+      ],
+      [
+        1.0697040557861328,
+        0.12975144386291504,
+        7.856093406677246
+      ],
+      [
+        1.8541629314422607,
+        0.12975144386291504,
+        7.074695587158203
+      ],
+      [
+        0.4472215175628662,
+        0.12975144386291504,
+        7.675408840179443
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -2.7802960872650146,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -2.967479944229126,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -1.6802961826324463,
+        0.12975144386291504,
+        9.606093406677246
+      ],
+      [
+        -1.2302961349487305,
+        0.12975144386291504,
+        9.056092262268066
+      ],
+      [
+        -0.3802962303161621,
+        0.12975144386291504,
+        -1.843907356262207
+      ],
+      [
+        -0.3802962303161621,
+        0.12975144386291504,
+        -2.7939071655273438
+      ],
+      [
+        -0.5802960395812988,
+        0.12975144386291504,
+        -3.093907356262207
+      ],
+      [
+        -0.7302961349487305,
+        0.12975144386291504,
+        -3.2439074516296387
+      ],
+      [
+        -1.4802961349487305,
+        0.12975144386291504,
+        -3.893907070159912
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.043907165527344
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.343907356262207
+      ],
+      [
+        -1.4302961826324463,
+        0.12975144386291504,
+        -4.543907165527344
+      ],
+      [
+        -1.0302963256835938,
+        0.12975144386291504,
+        -4.7439069747924805
+      ],
+      [
+        -0.7802963256835938,
+        0.12975144386291504,
+        -4.943907260894775
+      ],
+      [
+        -0.6582324504852295,
+        0.12975144386291504,
+        -5.7405195236206055
+      ],
+      [
+        -0.7802963256835938,
+        0.12975144386291504,
+        -4.943907260894775
+      ],
+      [
+        -1.0302963256835938,
+        0.12975144386291504,
+        -4.7439069747924805
+      ],
+      [
+        -1.4302961826324463,
+        0.12975144386291504,
+        -4.543907165527344
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.343907356262207
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.043907165527344
+      ],
+      [
+        -1.4802961349487305,
+        0.12975144386291504,
+        -3.893907070159912
+      ],
+      [
+        1.251188039779663,
+        0.12975144386291504,
+        -3.838261127471924
+      ],
+      [
+        -1.4802961349487305,
+        0.12975144386291504,
+        -3.893907070159912
+      ],
+      [
+        -2.830296277999878,
+        0.12975144386291504,
+        -5.2439069747924805
+      ],
+      [
+        -2.9802961349487305,
+        0.12975144386291504,
+        -5.39390754699707
+      ],
+      [
+        -3.080296277999878,
+        0.12975144386291504,
+        -6.343907356262207
+      ],
+      [
+        -2.9302961826324463,
+        0.12975144386291504,
+        -6.993907451629639
+      ],
+      [
+        -2.7802960872650146,
+        0.12975144386291504,
+        -7.14390754699707
+      ],
+      [
+        -2.080296277999878,
+        0.12975144386291504,
+        -7.293907165527344
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        -7.493907451629639
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        -7.64390754699707
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        -7.493907451629639
+      ],
+      [
+        -2.080296277999878,
+        0.12975144386291504,
+        -7.293907165527344
+      ],
+      [
+        -2.7802960872650146,
+        0.12975144386291504,
+        -7.14390754699707
+      ],
+      [
+        -2.9302961826324463,
+        0.12975144386291504,
+        -6.993907451629639
+      ],
+      [
+        -3.080296277999878,
+        0.12975144386291504,
+        -6.343907356262207
+      ],
+      [
+        -2.9802961349487305,
+        0.12975144386291504,
+        -5.39390754699707
+      ],
+      [
+        -2.830296277999878,
+        0.12975144386291504,
+        -5.2439069747924805
+      ],
+      [
+        -1.2802960872650146,
+        0.12975144386291504,
+        -4.793907165527344
+      ],
+      [
+        -1.0302963256835938,
+        0.12975144386291504,
+        -4.7439069747924805
+      ],
+      [
+        -0.7802963256835938,
+        0.12975144386291504,
+        -4.943907260894775
+      ],
+      [
+        -0.6582324504852295,
+        0.12975144386291504,
+        -5.7405195236206055
+      ],
+      [
+        -0.7802963256835938,
+        0.12975144386291504,
+        -4.943907260894775
+      ],
+      [
+        -1.0302963256835938,
+        0.12975144386291504,
+        -4.7439069747924805
+      ],
+      [
+        -1.4302961826324463,
+        0.12975144386291504,
+        -4.543907165527344
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.343907356262207
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.043907165527344
+      ],
+      [
+        -1.4802961349487305,
+        0.12975144386291504,
+        -3.893907070159912
+      ],
+      [
+        1.251188039779663,
+        0.12975144386291504,
+        -3.838261127471924
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        -1.2302961349487305,
+        0.12975144386291504,
+        9.056092262268066
+      ],
+      [
+        -1.6802961826324463,
+        0.12975144386291504,
+        9.606093406677246
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -3.580296039581299,
+        0.12975144386291504,
+        10.50609302520752
+      ],
+      [
+        -4.030296325683594,
+        0.12975144386291504,
+        10.706093788146973
+      ],
+      [
+        -4.180296421051025,
+        0.12975144386291504,
+        10.856093406677246
+      ],
+      [
+        -4.2302961349487305,
+        0.12975144386291504,
+        11.856093406677246
+      ],
+      [
+        -4.130296230316162,
+        0.12975144386291504,
+        12.108920097351074
+      ],
+      [
+        -4.2302961349487305,
+        0.12975144386291504,
+        11.856093406677246
+      ],
+      [
+        -4.180296421051025,
+        0.12975144386291504,
+        10.856093406677246
+      ],
+      [
+        -4.030296325683594,
+        0.12975144386291504,
+        10.706093788146973
+      ],
+      [
+        -3.580296039581299,
+        0.12975144386291504,
+        10.50609302520752
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -1.6802961826324463,
+        0.12975144386291504,
+        9.606093406677246
+      ],
+      [
+        -1.2302961349487305,
+        0.12975144386291504,
+        9.056092262268066
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        0.8197040557861328,
+        0.12975144386291504,
+        -2.9439072608947754
+      ],
+      [
+        3.2611043453216553,
+        0.12975144386291504,
+        -3.738142251968384
+      ],
+      [
+        4.76854133605957,
+        0.12975144386291504,
+        -3.5379045009613037
+      ],
+      [
+        0.8197040557861328,
+        0.12975144386291504,
+        -2.9439072608947754
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -1.893907070159912
+      ],
+      [
+        0.7197036743164062,
+        0.12975144386291504,
+        -1.143907070159912
+      ],
+      [
+        0.9197039604187012,
+        0.12975144386291504,
+        -0.9439072608947754
+      ],
+      [
+        1.2697038650512695,
+        0.12975144386291504,
+        -0.8939070701599121
+      ],
+      [
+        1.9697036743164062,
+        0.12975144386291504,
+        -0.9439072608947754
+      ],
+      [
+        2.7197036743164062,
+        0.12975144386291504,
+        -1.5439071655273438
+      ],
+      [
+        3.369703769683838,
+        0.12975144386291504,
+        -1.6939072608947754
+      ],
+      [
+        4.069703578948975,
+        0.12975144386291504,
+        -1.6939072608947754
+      ],
+      [
+        4.269704341888428,
+        0.12975144386291504,
+        -1.4939074516296387
+      ],
+      [
+        4.269704341888428,
+        0.12975144386291504,
+        -0.6639800071716309
+      ],
+      [
+        4.269704341888428,
+        0.12975144386291504,
+        -1.4939074516296387
+      ],
+      [
+        4.069703578948975,
+        0.12975144386291504,
+        -1.6939072608947754
+      ],
+      [
+        3.369703769683838,
+        0.12975144386291504,
+        -1.6939072608947754
+      ],
+      [
+        2.7197036743164062,
+        0.12975144386291504,
+        -1.5439071655273438
+      ],
+      [
+        1.9697036743164062,
+        0.12975144386291504,
+        -0.9439072608947754
+      ],
+      [
+        1.2697038650512695,
+        0.12975144386291504,
+        -0.8939070701599121
+      ],
+      [
+        0.9197039604187012,
+        0.12975144386291504,
+        -0.9439072608947754
+      ],
+      [
+        0.7197036743164062,
+        0.12975144386291504,
+        -1.143907070159912
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -1.893907070159912
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        0.8197040557861328,
+        0.12975144386291504,
+        -2.9439072608947754
+      ],
+      [
+        3.2611043453216553,
+        0.14852887392044067,
+        -3.738142251968384
+      ],
+      [
+        4.76854133605957,
+        0.14852887392044067,
+        -3.5379045009613037
+      ],
+      [
+        0.8197040557861328,
+        0.12975144386291504,
+        -2.9439072608947754
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -1.893907070159912
+      ],
+      [
+        0.7197036743164062,
+        0.12975144386291504,
+        1.3560924530029297
+      ],
+      [
+        1.0697040557861328,
+        0.12975144386291504,
+        1.9560928344726562
+      ],
+      [
+        1.2197036743164062,
+        0.12975144386291504,
+        2.1060924530029297
+      ],
+      [
+        2.119703769683838,
+        0.12975144386291504,
+        2.5060930252075195
+      ],
+      [
+        4.2948384284973145,
+        0.35508060455322266,
+        4.026211738586426
+      ]
+    ],
+    "num_path_poses": 110,
+    "total_waypoints": 110,
+    "path_waypoints_3d": [
+      [
+        1.9114562273025513,
+        0.12975144386291504,
+        9.168495178222656
+      ],
+      [
+        1.3197040557861328,
+        0.12975144386291504,
+        9.00609302520752
+      ],
+      [
+        1.0697040557861328,
+        0.12975144386291504,
+        8.75609302520752
+      ],
+      [
+        1.0697040557861328,
+        0.12975144386291504,
+        7.856093406677246
+      ],
+      [
+        1.8541629314422607,
+        0.12975144386291504,
+        7.074695587158203
+      ],
+      [
+        0.4472215175628662,
+        0.12975144386291504,
+        7.675408840179443
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -2.7802960872650146,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -2.967479944229126,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -1.6802961826324463,
+        0.12975144386291504,
+        9.606093406677246
+      ],
+      [
+        -1.2302961349487305,
+        0.12975144386291504,
+        9.056092262268066
+      ],
+      [
+        -0.3802962303161621,
+        0.12975144386291504,
+        -1.843907356262207
+      ],
+      [
+        -0.3802962303161621,
+        0.12975144386291504,
+        -2.7939071655273438
+      ],
+      [
+        -0.5802960395812988,
+        0.12975144386291504,
+        -3.093907356262207
+      ],
+      [
+        -0.7302961349487305,
+        0.12975144386291504,
+        -3.2439074516296387
+      ],
+      [
+        -1.4802961349487305,
+        0.12975144386291504,
+        -3.893907070159912
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.043907165527344
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.343907356262207
+      ],
+      [
+        -1.4302961826324463,
+        0.12975144386291504,
+        -4.543907165527344
+      ],
+      [
+        -1.0302963256835938,
+        0.12975144386291504,
+        -4.7439069747924805
+      ],
+      [
+        -0.7802963256835938,
+        0.12975144386291504,
+        -4.943907260894775
+      ],
+      [
+        -0.6582324504852295,
+        0.12975144386291504,
+        -5.7405195236206055
+      ],
+      [
+        -0.7802963256835938,
+        0.12975144386291504,
+        -4.943907260894775
+      ],
+      [
+        -1.0302963256835938,
+        0.12975144386291504,
+        -4.7439069747924805
+      ],
+      [
+        -1.4302961826324463,
+        0.12975144386291504,
+        -4.543907165527344
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.343907356262207
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.043907165527344
+      ],
+      [
+        -1.4802961349487305,
+        0.12975144386291504,
+        -3.893907070159912
+      ],
+      [
+        1.251188039779663,
+        0.12975144386291504,
+        -3.838261127471924
+      ],
+      [
+        -1.4802961349487305,
+        0.12975144386291504,
+        -3.893907070159912
+      ],
+      [
+        -2.830296277999878,
+        0.12975144386291504,
+        -5.2439069747924805
+      ],
+      [
+        -2.9802961349487305,
+        0.12975144386291504,
+        -5.39390754699707
+      ],
+      [
+        -3.080296277999878,
+        0.12975144386291504,
+        -6.343907356262207
+      ],
+      [
+        -2.9302961826324463,
+        0.12975144386291504,
+        -6.993907451629639
+      ],
+      [
+        -2.7802960872650146,
+        0.12975144386291504,
+        -7.14390754699707
+      ],
+      [
+        -2.080296277999878,
+        0.12975144386291504,
+        -7.293907165527344
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        -7.493907451629639
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        -7.64390754699707
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        -7.493907451629639
+      ],
+      [
+        -2.080296277999878,
+        0.12975144386291504,
+        -7.293907165527344
+      ],
+      [
+        -2.7802960872650146,
+        0.12975144386291504,
+        -7.14390754699707
+      ],
+      [
+        -2.9302961826324463,
+        0.12975144386291504,
+        -6.993907451629639
+      ],
+      [
+        -3.080296277999878,
+        0.12975144386291504,
+        -6.343907356262207
+      ],
+      [
+        -2.9802961349487305,
+        0.12975144386291504,
+        -5.39390754699707
+      ],
+      [
+        -2.830296277999878,
+        0.12975144386291504,
+        -5.2439069747924805
+      ],
+      [
+        -1.2802960872650146,
+        0.12975144386291504,
+        -4.793907165527344
+      ],
+      [
+        -1.0302963256835938,
+        0.12975144386291504,
+        -4.7439069747924805
+      ],
+      [
+        -0.7802963256835938,
+        0.12975144386291504,
+        -4.943907260894775
+      ],
+      [
+        -0.6582324504852295,
+        0.12975144386291504,
+        -5.7405195236206055
+      ],
+      [
+        -0.7802963256835938,
+        0.12975144386291504,
+        -4.943907260894775
+      ],
+      [
+        -1.0302963256835938,
+        0.12975144386291504,
+        -4.7439069747924805
+      ],
+      [
+        -1.4302961826324463,
+        0.12975144386291504,
+        -4.543907165527344
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.343907356262207
+      ],
+      [
+        -1.630296230316162,
+        0.12975144386291504,
+        -4.043907165527344
+      ],
+      [
+        -1.4802961349487305,
+        0.12975144386291504,
+        -3.893907070159912
+      ],
+      [
+        1.251188039779663,
+        0.12975144386291504,
+        -3.838261127471924
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        -1.2302961349487305,
+        0.12975144386291504,
+        9.056092262268066
+      ],
+      [
+        -1.6802961826324463,
+        0.12975144386291504,
+        9.606093406677246
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -3.580296039581299,
+        0.12975144386291504,
+        10.50609302520752
+      ],
+      [
+        -4.030296325683594,
+        0.12975144386291504,
+        10.706093788146973
+      ],
+      [
+        -4.180296421051025,
+        0.12975144386291504,
+        10.856093406677246
+      ],
+      [
+        -4.2302961349487305,
+        0.12975144386291504,
+        11.856093406677246
+      ],
+      [
+        -4.130296230316162,
+        0.12975144386291504,
+        12.108920097351074
+      ],
+      [
+        -4.2302961349487305,
+        0.12975144386291504,
+        11.856093406677246
+      ],
+      [
+        -4.180296421051025,
+        0.12975144386291504,
+        10.856093406677246
+      ],
+      [
+        -4.030296325683594,
+        0.12975144386291504,
+        10.706093788146973
+      ],
+      [
+        -3.580296039581299,
+        0.12975144386291504,
+        10.50609302520752
+      ],
+      [
+        -1.880296230316162,
+        0.12975144386291504,
+        9.806092262268066
+      ],
+      [
+        -1.6802961826324463,
+        0.12975144386291504,
+        9.606093406677246
+      ],
+      [
+        -1.2302961349487305,
+        0.12975144386291504,
+        9.056092262268066
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        0.8197040557861328,
+        0.12975144386291504,
+        -2.9439072608947754
+      ],
+      [
+        3.2611043453216553,
+        0.12975144386291504,
+        -3.738142251968384
+      ],
+      [
+        4.76854133605957,
+        0.12975144386291504,
+        -3.5379045009613037
+      ],
+      [
+        0.8197040557861328,
+        0.12975144386291504,
+        -2.9439072608947754
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -1.893907070159912
+      ],
+      [
+        0.7197036743164062,
+        0.12975144386291504,
+        -1.143907070159912
+      ],
+      [
+        0.9197039604187012,
+        0.12975144386291504,
+        -0.9439072608947754
+      ],
+      [
+        1.2697038650512695,
+        0.12975144386291504,
+        -0.8939070701599121
+      ],
+      [
+        1.9697036743164062,
+        0.12975144386291504,
+        -0.9439072608947754
+      ],
+      [
+        2.7197036743164062,
+        0.12975144386291504,
+        -1.5439071655273438
+      ],
+      [
+        3.369703769683838,
+        0.12975144386291504,
+        -1.6939072608947754
+      ],
+      [
+        4.069703578948975,
+        0.12975144386291504,
+        -1.6939072608947754
+      ],
+      [
+        4.269704341888428,
+        0.12975144386291504,
+        -1.4939074516296387
+      ],
+      [
+        4.269704341888428,
+        0.12975144386291504,
+        -0.6639800071716309
+      ],
+      [
+        4.269704341888428,
+        0.12975144386291504,
+        -1.4939074516296387
+      ],
+      [
+        4.069703578948975,
+        0.12975144386291504,
+        -1.6939072608947754
+      ],
+      [
+        3.369703769683838,
+        0.12975144386291504,
+        -1.6939072608947754
+      ],
+      [
+        2.7197036743164062,
+        0.12975144386291504,
+        -1.5439071655273438
+      ],
+      [
+        1.9697036743164062,
+        0.12975144386291504,
+        -0.9439072608947754
+      ],
+      [
+        1.2697038650512695,
+        0.12975144386291504,
+        -0.8939070701599121
+      ],
+      [
+        0.9197039604187012,
+        0.12975144386291504,
+        -0.9439072608947754
+      ],
+      [
+        0.7197036743164062,
+        0.12975144386291504,
+        -1.143907070159912
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -1.893907070159912
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        0.8197040557861328,
+        0.12975144386291504,
+        -2.9439072608947754
+      ],
+      [
+        3.2611043453216553,
+        0.14852887392044067,
+        -3.738142251968384
+      ],
+      [
+        4.76854133605957,
+        0.14852887392044067,
+        -3.5379045009613037
+      ],
+      [
+        0.8197040557861328,
+        0.12975144386291504,
+        -2.9439072608947754
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -2.6939072608947754
+      ],
+      [
+        0.5697040557861328,
+        0.12975144386291504,
+        -1.893907070159912
+      ],
+      [
+        0.7197036743164062,
+        0.12975144386291504,
+        1.3560924530029297
+      ],
+      [
+        1.0697040557861328,
+        0.12975144386291504,
+        1.9560928344726562
+      ],
+      [
+        1.2197036743164062,
+        0.12975144386291504,
+        2.1060924530029297
+      ],
+      [
+        2.119703769683838,
+        0.12975144386291504,
+        2.5060930252075195
+      ],
+      [
+        4.2948384284973145,
+        0.35508060455322266,
+        4.026211738586426
+      ]
+    ]
+  },
+  "turns": [
+    {
+      "speaker": "Mina",
+      "text": "Head to the desk in front of the cabinet.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_desk_542_0",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "in_front_of",
+          "object": "cabinet",
+          "evidence_quote": "located in front of the cabinet",
+          "subject_object_id": "desk_542",
+          "subject_desc_excerpt": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [
+        "desk_542"
+      ],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the desk located in front of the cabinet. the desk is d… (in front of the cabinet) Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 0, desk_542 (first in view @ waypoint 32) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          1.9114562273025513,
+          0.12975144386291504,
+          9.168495178222656
+        ],
+        "rotation": [
+          0.0,
+          0.606359241656274,
+          0.0,
+          0.7951908387664111
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.9114562273025513,
+          0.12975144386291504,
+          9.168495178222656
+        ],
+        "rotation": [
+          0.0,
+          0.606359241656274,
+          0.0,
+          0.7951908387664111
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I head that way now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          1.9114562273025513,
+          0.12975144386291504,
+          9.168495178222656
+        ],
+        "rotation": [
+          0.0,
+          0.606359241656274,
+          0.0,
+          0.7951908387664111
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.9114562273025513,
+          0.12975144386291504,
+          9.168495178222656
+        ],
+        "rotation": [
+          0.0,
+          0.606359241656274,
+          0.0,
+          0.7951908387664111
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Yes, go ahead!",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, desk_542 (first in view @ waypoint 32) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          1.9114562273025513,
+          0.12975144386291504,
+          9.168495178222656
+        ],
+        "rotation": [
+          0.0,
+          0.606359241656274,
+          0.0,
+          0.7951908387664111
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.9114562273025513,
+          0.12975144386291504,
+          9.168495178222656
+        ],
+        "rotation": [
+          0.0,
+          0.606359241656274,
+          0.0,
+          0.7951908387664111
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "We usually call that my homework desk.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0016_3",
+          "type": "alias",
+          "value": "my homework desk",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my homework desk | Visibility timing (episode_info observed_list): at path index 2, desk_542 (first in view @ waypoint 32) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          1.0697040557861328,
+          0.12975144386291504,
+          8.75609302520752
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.0697040557861328,
+          0.12975144386291504,
+          8.75609302520752
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Are we at the right place now?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ],
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "This is my quiet study spot.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0016_5",
+          "type": "significance",
+          "value": "Mina’s quiet study space",
+          "person_id": "eF36g7L6Z9M_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "desk_542"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "desk_542",
+          "category": "desk",
+          "short_referent": "the desk"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Mina’s quiet study space",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Go to the long dining table.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_163_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "long",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "the long dining table"
+        }
+      ],
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [
+        "table_163"
+      ],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "the long dining table | Visibility timing (episode_info observed_list): at path index 34, table_163 (first in view @ waypoint 58) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Ready for me to proceed?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Yep, you can head there now.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 34, table_163 (first in view @ waypoint 58) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "The table is near a chair.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_163_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "chair",
+          "evidence_quote": "located near the chair",
+          "subject_object_id": "table_163",
+          "subject_desc_excerpt": "the long dining table located near the chair.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "desk_542"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the long dining table located near the chair. near the chair Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 34, table_163 (first in view @ waypoint 58) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.9302961826324463,
+          0.12975144386291504,
+          -6.993907451629639
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "We call that Mom’s dinner table.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 41,
+      "waypoint_end": 41,
+      "path_pose_index_start": 41,
+      "path_pose_index_end": 41,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0001_3",
+          "type": "alias",
+          "value": "Mom’s dinner table",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Mom’s dinner table | Visibility timing (episode_info observed_list): at path index 41, table_163 (first in view @ waypoint 58) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 41,
+      "frame_end": 41,
+      "frame_idx": 41,
+      "time_start_s": 10.25,
+      "time_end_s": 10.25,
+      "image_path": "frame_0041.png",
+      "position_start": {
+        "position": [
+          -2.7802960872650146,
+          0.12975144386291504,
+          -7.14390754699707
+        ],
+        "rotation": [
+          0.0,
+          0.9238795325112868,
+          0.0,
+          0.38268343236508967
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.7802960872650146,
+          0.12975144386291504,
+          -7.14390754699707
+        ],
+        "rotation": [
+          0.0,
+          0.9238795325112868,
+          0.0,
+          0.38268343236508967
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "I call it the fancy table.",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 59,
+      "waypoint_end": 59,
+      "path_pose_index_start": 59,
+      "path_pose_index_end": 59,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0001_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Mina calls it the 'fancy table'"
+        }
+      ],
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Mina calls it the 'fancy table'",
+      "frame_start": 59,
+      "frame_end": 59,
+      "frame_idx": 59,
+      "time_start_s": 14.75,
+      "time_end_s": 14.75,
+      "image_path": "frame_0059.png",
+      "position_start": {
+        "position": [
+          -1.6802961826324463,
+          0.12975144386291504,
+          9.606093406677246
+        ],
+        "rotation": [
+          0.0,
+          0.9238789622659463,
+          0.0,
+          0.3826848090562234
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.6802961826324463,
+          0.12975144386291504,
+          9.606093406677246
+        ],
+        "rotation": [
+          0.0,
+          0.9238789622659463,
+          0.0,
+          0.3826848090562234
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have we reached the right location?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "path_pose_index_start": 60,
+      "path_pose_index_end": 60,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "frame_start": 60,
+      "frame_end": 60,
+      "frame_idx": 60,
+      "time_start_s": 15.0,
+      "time_end_s": 15.0,
+      "image_path": "frame_0060.png",
+      "position_start": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Looks right to me.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "path_pose_index_start": 60,
+      "path_pose_index_end": 60,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 60,
+      "frame_end": 60,
+      "frame_idx": 60,
+      "time_start_s": 15.0,
+      "time_end_s": 15.0,
+      "image_path": "frame_0060.png",
+      "position_start": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "That table is the centerpiece for our family gatherings.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "path_pose_index_start": 60,
+      "path_pose_index_end": 60,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0001_5",
+          "type": "significance",
+          "value": "centerpiece for family gatherings",
+          "person_id": "eF36g7L6Z9M_p2",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | centerpiece for family gatherings",
+      "frame_start": 60,
+      "frame_end": 60,
+      "frame_idx": 60,
+      "time_start_s": 15.0,
+      "time_end_s": 15.0,
+      "image_path": "frame_0060.png",
+      "position_start": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Actually, I always say Mom’s dinner table instead.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 59,
+      "waypoint_end": 59,
+      "path_pose_index_start": 59,
+      "path_pose_index_end": 59,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0001_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "She actually says 'Mom’s dinner table'",
+          "prior_incorrect_summary": "Mina calls it the 'fancy table'"
+        }
+      ],
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_163"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_163",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Mina calls it the 'fancy table' | She actually says 'Mom’s dinner table' | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 59,
+      "frame_end": 59,
+      "frame_idx": 59,
+      "time_start_s": 14.75,
+      "time_end_s": 14.75,
+      "image_path": "frame_0059.png",
+      "position_start": {
+        "position": [
+          -1.6802961826324463,
+          0.12975144386291504,
+          9.606093406677246
+        ],
+        "rotation": [
+          0.0,
+          0.9238789622659463,
+          0.0,
+          0.3826848090562234
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.6802961826324463,
+          0.12975144386291504,
+          9.606093406677246
+        ],
+        "rotation": [
+          0.0,
+          0.9238789622659463,
+          0.0,
+          0.3826848090562234
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "Go to the cabinet.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "path_pose_index_start": 60,
+      "path_pose_index_end": 60,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_cabinet_142_0",
+          "type": "attribute",
+          "key": "other",
+          "value": "piece of furniture",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "piece of furniture"
+        }
+      ],
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "piece of furniture",
+      "frame_start": 60,
+      "frame_end": 60,
+      "frame_idx": 60,
+      "time_start_s": 15.0,
+      "time_end_s": 15.0,
+      "image_path": "frame_0060.png",
+      "position_start": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Can you tell me something about where the cabinet is located?",
+      "turn_type": "robot_goal_disambiguation_question",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "path_pose_index_start": 60,
+      "path_pose_index_end": 60,
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "cabinet_142",
+          "clarify_about": "relation"
+        }
+      ],
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+      "frame_start": 60,
+      "frame_end": 60,
+      "frame_idx": 60,
+      "time_start_s": 15.0,
+      "time_end_s": 15.0,
+      "image_path": "frame_0060.png",
+      "position_start": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "It's below the tray.",
+      "turn_type": "user_goal_disambiguation_answer",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "path_pose_index_start": 60,
+      "path_pose_index_end": 60,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_cabinet_142_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "tray",
+          "evidence_quote": "located below the tray",
+          "subject_object_id": "cabinet_142",
+          "subject_desc_excerpt": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cabinet below the tray Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located below the tray",
+      "frame_start": 60,
+      "frame_end": 60,
+      "frame_idx": 60,
+      "time_start_s": 15.0,
+      "time_end_s": 15.0,
+      "image_path": "frame_0060.png",
+      "position_start": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "It's also to the right of the picture.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "path_pose_index_start": 60,
+      "path_pose_index_end": 60,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_cabinet_142_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "picture",
+          "evidence_quote": "to the right of the picture",
+          "subject_object_id": "cabinet_142",
+          "subject_desc_excerpt": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "table_163"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cabinet to the right of the picture Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "frame_start": 60,
+      "frame_end": 60,
+      "frame_idx": 60,
+      "time_start_s": 15.0,
+      "time_end_s": 15.0,
+      "image_path": "frame_0060.png",
+      "position_start": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          0.8308881382605384,
+          0.0,
+          0.5564394861060243
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "We usually call that Mom’s cabinet.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0007_3",
+          "type": "alias",
+          "value": "Mom’s cabinet",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Mom’s cabinet",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          0.8384925593497461,
+          0.0,
+          0.5449130461964666
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          0.8384925593497461,
+          0.0,
+          0.5449130461964666
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "These days, board games take up most of the space in there.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 66,
+      "waypoint_end": 66,
+      "path_pose_index_start": 66,
+      "path_pose_index_end": 66,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0007_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "Sophia stored photo albums",
+            "new": "Now board games take up most of the space",
+            "plausible_speakers": [
+              "eF36g7L6Z9M_p2",
+              "eF36g7L6Z9M_p4"
+            ],
+            "event_id": "eF36g7L6Z9M_dyn_0007_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 66,
+      "frame_end": 66,
+      "frame_idx": 66,
+      "time_start_s": 16.5,
+      "time_end_s": 16.5,
+      "image_path": "frame_0066.png",
+      "position_start": {
+        "position": [
+          -4.2302961349487305,
+          0.12975144386291504,
+          11.856093406677246
+        ],
+        "rotation": [
+          0.0,
+          -0.02497645762070833,
+          0.0,
+          0.999688039622722
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.2302961349487305,
+          0.12975144386291504,
+          11.856093406677246
+        ],
+        "rotation": [
+          0.0,
+          -0.02497645762070833,
+          0.0,
+          0.999688039622722
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I arrive at the right spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "path_pose_index_start": 69,
+      "path_pose_index_end": 69,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "frame_start": 69,
+      "frame_end": 69,
+      "frame_idx": 69,
+      "time_start_s": 17.25,
+      "time_end_s": 17.25,
+      "image_path": "frame_0069.png",
+      "position_start": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "path_pose_index_start": 69,
+      "path_pose_index_end": 69,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 69,
+      "frame_end": 69,
+      "frame_idx": 69,
+      "time_start_s": 17.25,
+      "time_end_s": 17.25,
+      "image_path": "frame_0069.png",
+      "position_start": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "This cabinet holds a lot of family memories for us.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "path_pose_index_start": 69,
+      "path_pose_index_end": 69,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0007_5",
+          "type": "significance",
+          "value": "holds family memories",
+          "person_id": "eF36g7L6Z9M_p2",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_142"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_142",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | holds family memories",
+      "frame_start": 69,
+      "frame_end": 69,
+      "frame_idx": 69,
+      "time_start_s": 17.25,
+      "time_end_s": 17.25,
+      "image_path": "frame_0069.png",
+      "position_start": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Head to the white marble table.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "path_pose_index_start": 69,
+      "path_pose_index_end": 69,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_348_0",
+          "type": "attribute",
+          "key": "color",
+          "value": "white",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "white marble table"
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [
+        "table_348"
+      ],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "white marble table | Visibility timing (episode_info observed_list): at path index 69, table_348 (first in view @ waypoint 82) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 69,
+      "frame_end": 69,
+      "frame_idx": 69,
+      "time_start_s": 17.25,
+      "time_end_s": 17.25,
+      "image_path": "frame_0069.png",
+      "position_start": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Ready for me to continue?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "path_pose_index_start": 69,
+      "path_pose_index_end": 69,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 69,
+      "frame_end": 69,
+      "frame_idx": 69,
+      "time_start_s": 17.25,
+      "time_end_s": 17.25,
+      "image_path": "frame_0069.png",
+      "position_start": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Yes, go ahead!",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "path_pose_index_start": 69,
+      "path_pose_index_end": 69,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 69, table_348 (first in view @ waypoint 82) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 69,
+      "frame_end": 69,
+      "frame_idx": 69,
+      "time_start_s": 17.25,
+      "time_end_s": 17.25,
+      "image_path": "frame_0069.png",
+      "position_start": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "The table is right beside the candle.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "path_pose_index_start": 69,
+      "path_pose_index_end": 69,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_348_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "beside",
+          "object": "candle",
+          "evidence_quote": "located beside the candle",
+          "subject_object_id": "table_348",
+          "subject_desc_excerpt": "white marble table located beside the candle and below the picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_142"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the white marble table located beside the candle and be… near the candle Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 69, table_348 (first in view @ waypoint 82) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 69,
+      "frame_end": 69,
+      "frame_idx": 69,
+      "time_start_s": 17.25,
+      "time_end_s": 17.25,
+      "image_path": "frame_0069.png",
+      "position_start": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.580296039581299,
+          0.12975144386291504,
+          10.50609302520752
+        ],
+        "rotation": [
+          0.0,
+          -0.5564394861060243,
+          0.0,
+          0.8308881382605384
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "We usually call that my marble desk.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 70,
+      "waypoint_end": 70,
+      "path_pose_index_start": 70,
+      "path_pose_index_end": 70,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0004_3",
+          "type": "alias",
+          "value": "my marble desk",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my marble desk | Visibility timing (episode_info observed_list): at path index 70, table_348 (first in view @ waypoint 82) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 70,
+      "frame_end": 70,
+      "frame_idx": 70,
+      "time_start_s": 17.5,
+      "time_end_s": 17.5,
+      "image_path": "frame_0070.png",
+      "position_start": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          -0.3826848090562233,
+          0.0,
+          0.9238789622659463
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.880296230316162,
+          0.12975144386291504,
+          9.806092262268066
+        ],
+        "rotation": [
+          0.0,
+          -0.3826848090562233,
+          0.0,
+          0.9238789622659463
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I arrived at the correct spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "path_pose_index_start": 82,
+      "path_pose_index_end": 82,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "frame_start": 82,
+      "frame_end": 82,
+      "frame_idx": 82,
+      "time_start_s": 20.5,
+      "time_end_s": 20.5,
+      "image_path": "frame_0082.png",
+      "position_start": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Yep, that's it!",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "path_pose_index_start": 82,
+      "path_pose_index_end": 82,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 82,
+      "frame_end": 82,
+      "frame_idx": 82,
+      "time_start_s": 20.5,
+      "time_end_s": 20.5,
+      "image_path": "frame_0082.png",
+      "position_start": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "This is my favorite spot to get creative.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "path_pose_index_start": 82,
+      "path_pose_index_end": 82,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0004_5",
+          "type": "significance",
+          "value": "Mina’s favorite spot to be creative",
+          "person_id": "eF36g7L6Z9M_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p4",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Mina’s favorite spot to be creative",
+      "frame_start": 82,
+      "frame_end": 82,
+      "frame_idx": 82,
+      "time_start_s": 20.5,
+      "time_end_s": 20.5,
+      "image_path": "frame_0082.png",
+      "position_start": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "Go to the coffee table near the armchair.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "path_pose_index_start": 82,
+      "path_pose_index_end": 82,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_296_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "armchair",
+          "evidence_quote": "located near the sofa, armchair",
+          "subject_object_id": "table_296",
+          "subject_desc_excerpt": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [
+        "table_296"
+      ],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the coffee table that is located near the sofa near the armchair Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the sofa, armchair",
+      "frame_start": 82,
+      "frame_end": 82,
+      "frame_idx": 82,
+      "time_start_s": 20.5,
+      "time_end_s": 20.5,
+      "image_path": "frame_0082.png",
+      "position_start": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I start heading over there now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "path_pose_index_start": 82,
+      "path_pose_index_end": 82,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 82,
+      "frame_end": 82,
+      "frame_idx": 82,
+      "time_start_s": 20.5,
+      "time_end_s": 20.5,
+      "image_path": "frame_0082.png",
+      "position_start": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "Yes, go for it.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "path_pose_index_start": 82,
+      "path_pose_index_end": 82,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 82,
+      "frame_end": 82,
+      "frame_idx": 82,
+      "time_start_s": 20.5,
+      "time_end_s": 20.5,
+      "image_path": "frame_0082.png",
+      "position_start": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "That table is near the blanket.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "path_pose_index_start": 82,
+      "path_pose_index_end": 82,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "eF36g7L6Z9M_pf_table_296_3",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "blanket",
+          "evidence_quote": "located near the sofa, armchair, blanket",
+          "subject_object_id": "table_296",
+          "subject_desc_excerpt": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the coffee table that is located near the sofa near the blanket Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the sofa, armchair, blanket",
+      "frame_start": 82,
+      "frame_end": 82,
+      "frame_idx": 82,
+      "time_start_s": 20.5,
+      "time_end_s": 20.5,
+      "image_path": "frame_0082.png",
+      "position_start": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "That’s the family’s emergency table.",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "path_pose_index_start": 82,
+      "path_pose_index_end": 82,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0004_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "That’s the family’s emergency table"
+        }
+      ],
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "That’s the family’s emergency table",
+      "frame_start": 82,
+      "frame_end": 82,
+      "frame_idx": 82,
+      "time_start_s": 20.5,
+      "time_end_s": 20.5,
+      "image_path": "frame_0082.png",
+      "position_start": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "We also call that my snack table.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 84,
+      "waypoint_end": 84,
+      "path_pose_index_start": 84,
+      "path_pose_index_end": 84,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0002_3",
+          "type": "alias",
+          "value": "my snack table",
+          "person_id": null,
+          "speaker_id": "eF36g7L6Z9M_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my snack table",
+      "frame_start": 84,
+      "frame_end": 84,
+      "frame_idx": 84,
+      "time_start_s": 21.0,
+      "time_end_s": 21.0,
+      "image_path": "frame_0084.png",
+      "position_start": {
+        "position": [
+          2.7197036743164062,
+          0.12975144386291504,
+          -1.5439071655273438
+        ],
+        "rotation": [
+          0.0,
+          -0.622551358881715,
+          0.0,
+          0.7825789452537872
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.7197036743164062,
+          0.12975144386291504,
+          -1.5439071655273438
+        ],
+        "rotation": [
+          0.0,
+          -0.622551358881715,
+          0.0,
+          0.7825789452537872
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "I usually sets her tea and books on that table when she visits.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 105,
+      "waypoint_end": 105,
+      "path_pose_index_start": 105,
+      "path_pose_index_end": 105,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0003_2",
+          "type": "routine_use",
+          "value": "sets her tea and books on it while visiting",
+          "person_id": "eF36g7L6Z9M_p5",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "table_296",
+        "table_303"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_303"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_303",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p5",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | sets her tea and books on it while visiting",
+      "frame_start": 105,
+      "frame_end": 105,
+      "frame_idx": 105,
+      "time_start_s": 26.25,
+      "time_end_s": 26.25,
+      "image_path": "frame_0105.png",
+      "position_start": {
+        "position": [
+          0.7197036743164062,
+          0.12975144386291504,
+          1.3560924530029297
+        ],
+        "rotation": [
+          0.0,
+          -0.965344187662364,
+          0.0,
+          0.2609800746158424
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.7197036743164062,
+          0.12975144386291504,
+          1.3560924530029297
+        ],
+        "rotation": [
+          0.0,
+          -0.965344187662364,
+          0.0,
+          0.2609800746158424
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I make it to the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 108,
+      "waypoint_end": 108,
+      "path_pose_index_start": 108,
+      "path_pose_index_end": 108,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_296"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "frame_start": 108,
+      "frame_end": 108,
+      "frame_idx": 108,
+      "time_start_s": 27.0,
+      "time_end_s": 27.0,
+      "image_path": "frame_0108.png",
+      "position_start": {
+        "position": [
+          2.119703769683838,
+          0.12975144386291504,
+          2.5060930252075195
+        ],
+        "rotation": [
+          0.0,
+          -0.8868021440116014,
+          0.0,
+          0.46214928040236875
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.119703769683838,
+          0.12975144386291504,
+          2.5060930252075195
+        ],
+        "rotation": [
+          0.0,
+          -0.8868021440116014,
+          0.0,
+          0.46214928040236875
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "Actually, it’s mainly for the kids’ use.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 82,
+      "waypoint_end": 82,
+      "path_pose_index_start": 82,
+      "path_pose_index_end": 82,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "eF36g7L6Z9M_dyn_0004_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "No, it’s mainly for the kids’ use",
+          "prior_incorrect_summary": "That’s the family’s emergency table"
+        }
+      ],
+      "visible_object_ids": [
+        "table_348"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_348"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_348",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p2",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "That’s the family’s emergency table | No, it’s mainly for the kids’ use | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 82,
+      "frame_end": 82,
+      "frame_idx": 82,
+      "time_start_s": 20.5,
+      "time_end_s": 20.5,
+      "image_path": "frame_0082.png",
+      "position_start": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.2697038650512695,
+          0.12975144386291504,
+          -0.8939070701599121
+        ],
+        "rotation": [
+          0.0,
+          -0.6814516344873573,
+          0.0,
+          0.7318631496765697
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "Looks right to me.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 108,
+      "waypoint_end": 108,
+      "path_pose_index_start": 108,
+      "path_pose_index_end": 108,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_296"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 108,
+      "frame_end": 108,
+      "frame_idx": 108,
+      "time_start_s": 27.0,
+      "time_end_s": 27.0,
+      "image_path": "frame_0108.png",
+      "position_start": {
+        "position": [
+          2.119703769683838,
+          0.12975144386291504,
+          2.5060930252075195
+        ],
+        "rotation": [
+          0.0,
+          -0.8868021440116014,
+          0.0,
+          0.46214928040236875
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.119703769683838,
+          0.12975144386291504,
+          2.5060930252075195
+        ],
+        "rotation": [
+          0.0,
+          -0.8868021440116014,
+          0.0,
+          0.46214928040236875
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "This is where I hang out after school.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 108,
+      "waypoint_end": 108,
+      "path_pose_index_start": 108,
+      "path_pose_index_end": 108,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "eF36g7L6Z9M_sf_0002_5",
+          "type": "significance",
+          "value": "where Noah hangs out after school",
+          "person_id": "eF36g7L6Z9M_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "table_296"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_296"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_296",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "eF36g7L6Z9M_p3",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | where Noah hangs out after school",
+      "frame_start": 108,
+      "frame_end": 108,
+      "frame_idx": 108,
+      "time_start_s": 27.0,
+      "time_end_s": 27.0,
+      "image_path": "frame_0108.png",
+      "position_start": {
+        "position": [
+          2.119703769683838,
+          0.12975144386291504,
+          2.5060930252075195
+        ],
+        "rotation": [
+          0.0,
+          -0.8868021440116014,
+          0.0,
+          0.46214928040236875
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.119703769683838,
+          0.12975144386291504,
+          2.5060930252075195
+        ],
+        "rotation": [
+          0.0,
+          -0.8868021440116014,
+          0.0,
+          0.46214928040236875
+        ]
+      }
+    }
+  ],
+  "surface_validation": {
+    "mode": "all",
+    "rules": {
+      "kind": "rules",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "llm": {
+      "kind": "llm",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      }
+    },
+    "structured": {
+      "kind": "structured",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "combined_issues": [],
+    "combined_summary": {
+      "critical": 0,
+      "warning": 0,
+      "major": 0,
+      "info": 0
+    }
+  },
+  "surface_validation_repair": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "before_summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 1,
+        "info": 0
+      },
+      "after_summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      },
+      "raw_indices": [
+        36
+      ],
+      "expanded_indices": [
+        36
+      ],
+      "regenerated_turns": 1
+    }
+  ],
+  "delayed_dynamic_reorder": {
+    "target_gap": 4,
+    "max_gap": 6,
+    "avoid_correction_turns": true,
+    "moves": [
+      {
+        "correction_id": "eF36g7L6Z9M_dyn_0001_1",
+        "misbelief_index": 12,
+        "old_correction_index": 13,
+        "new_correction_index": 16,
+        "old_gap": 1,
+        "new_gap": 4
+      },
+      {
+        "correction_id": "eF36g7L6Z9M_dyn_0004_1",
+        "misbelief_index": 38,
+        "old_correction_index": 39,
+        "new_correction_index": 42,
+        "old_gap": 1,
+        "new_gap": 4
+      }
+    ]
+  }
+}

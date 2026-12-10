@@ -1,0 +1,5149 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "eF36g7L6Z9M_0_5g",
+ "scene_id": "eF36g7L6Z9M",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: piece of furniture",
+   "instruction_en": "Go to the cabinet that is a piece of furniture.",
+   "object_id": "cabinet_142",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cabinet_142",
+    "position_3d": [
+     -2.96748,
+     0.50786,
+     9.15618
+    ],
+    "semantic_id": 142,
+    "first_observed_pose": {
+     "position": [
+      1.9114562273025513,
+      0.12975144386291504,
+      9.168495178222656
+     ],
+     "rotation": [
+      0.0,
+      0.606359241656274,
+      0.0,
+      0.7951908387664111
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.580296039581299,
+      0.12975144386291504,
+      10.50609302520752
+     ],
+     "rotation": [
+      0.0,
+      -0.5564394861060243,
+      0.0,
+      0.8308881382605384
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.180296421051025,
+      0.12975144386291504,
+      10.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.3826841575192713,
+      0.0,
+      0.9238792321422566
+     ]
+    },
+    "max_coverage": 0.18165690104166668,
+    "label": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "attribute",
+     "evidence_text": "piece of furniture"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_1",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the table",
+   "instruction_en": "Go to the cabinet that you saw on the way to the table.",
+   "object_id": "cabinet_142",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cabinet_142",
+    "position_3d": [
+     -2.96748,
+     0.50786,
+     9.15618
+    ],
+    "semantic_id": 142,
+    "first_observed_pose": {
+     "position": [
+      1.9114562273025513,
+      0.12975144386291504,
+      9.168495178222656
+     ],
+     "rotation": [
+      0.0,
+      0.606359241656274,
+      0.0,
+      0.7951908387664111
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.580296039581299,
+      0.12975144386291504,
+      10.50609302520752
+     ],
+     "rotation": [
+      0.0,
+      -0.5564394861060243,
+      0.0,
+      0.8308881382605384
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.180296421051025,
+      0.12975144386291504,
+      10.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.3826841575192713,
+      0.0,
+      0.9238792321422566
+     ]
+    },
+    "max_coverage": 0.18165690104166668,
+    "label": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Sophia stored photo albums; now board games take up most of the space",
+   "instruction_en": "Go to the cabinet where Sophia used to keep photo albums but now stores mostly board games.",
+   "object_id": "cabinet_142",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cabinet_142",
+    "position_3d": [
+     -2.96748,
+     0.50786,
+     9.15618
+    ],
+    "semantic_id": 142,
+    "first_observed_pose": {
+     "position": [
+      1.9114562273025513,
+      0.12975144386291504,
+      9.168495178222656
+     ],
+     "rotation": [
+      0.0,
+      0.606359241656274,
+      0.0,
+      0.7951908387664111
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.580296039581299,
+      0.12975144386291504,
+      10.50609302520752
+     ],
+     "rotation": [
+      0.0,
+      -0.5564394861060243,
+      0.0,
+      0.8308881382605384
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.180296421051025,
+      0.12975144386291504,
+      10.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.3826841575192713,
+      0.0,
+      0.9238792321422566
+     ]
+    },
+    "max_coverage": 0.18165690104166668,
+    "label": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Sophia stored photo albums; now board games take up most of the space"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: piece of furniture; social: previously Sophia stored photo albums; now board games take up most of the space",
+   "instruction_en": "Go to the cabinet that is a piece of furniture where Sophia previously stored photo albums and now keeps board games.",
+   "object_id": "cabinet_142",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cabinet_142",
+    "position_3d": [
+     -2.96748,
+     0.50786,
+     9.15618
+    ],
+    "semantic_id": 142,
+    "first_observed_pose": {
+     "position": [
+      1.9114562273025513,
+      0.12975144386291504,
+      9.168495178222656
+     ],
+     "rotation": [
+      0.0,
+      0.606359241656274,
+      0.0,
+      0.7951908387664111
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.580296039581299,
+      0.12975144386291504,
+      10.50609302520752
+     ],
+     "rotation": [
+      0.0,
+      -0.5564394861060243,
+      0.0,
+      0.8308881382605384
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.180296421051025,
+      0.12975144386291504,
+      10.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.3826841575192713,
+      0.0,
+      0.9238792321422566
+     ]
+    },
+    "max_coverage": 0.18165690104166668,
+    "label": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "attribute",
+     "evidence_text": "piece of furniture"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Sophia stored photo albums; now board games take up most of the space"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: piece of furniture; episodic: seen on the way to the table",
+   "instruction_en": "Go to the cabinet that is a piece of furniture and was seen on the way to the table.",
+   "object_id": "cabinet_142",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cabinet_142",
+    "position_3d": [
+     -2.96748,
+     0.50786,
+     9.15618
+    ],
+    "semantic_id": 142,
+    "first_observed_pose": {
+     "position": [
+      1.9114562273025513,
+      0.12975144386291504,
+      9.168495178222656
+     ],
+     "rotation": [
+      0.0,
+      0.606359241656274,
+      0.0,
+      0.7951908387664111
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.580296039581299,
+      0.12975144386291504,
+      10.50609302520752
+     ],
+     "rotation": [
+      0.0,
+      -0.5564394861060243,
+      0.0,
+      0.8308881382605384
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.180296421051025,
+      0.12975144386291504,
+      10.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.3826841575192713,
+      0.0,
+      0.9238792321422566
+     ]
+    },
+    "max_coverage": 0.18165690104166668,
+    "label": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "attribute",
+     "evidence_text": "piece of furniture"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: piece of furniture; episodic: seen on the way to the table; social: previously Sophia stored photo albums; now board games take up most of the space",
+   "instruction_en": "Go to the cabinet that is a piece of furniture, was seen on the way to the table, and where Sophia used to keep photo albums but now stores mostly board games.",
+   "object_id": "cabinet_142",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cabinet_142",
+    "position_3d": [
+     -2.96748,
+     0.50786,
+     9.15618
+    ],
+    "semantic_id": 142,
+    "first_observed_pose": {
+     "position": [
+      1.9114562273025513,
+      0.12975144386291504,
+      9.168495178222656
+     ],
+     "rotation": [
+      0.0,
+      0.606359241656274,
+      0.0,
+      0.7951908387664111
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.580296039581299,
+      0.12975144386291504,
+      10.50609302520752
+     ],
+     "rotation": [
+      0.0,
+      -0.5564394861060243,
+      0.0,
+      0.8308881382605384
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.180296421051025,
+      0.12975144386291504,
+      10.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.3826841575192713,
+      0.0,
+      0.9238792321422566
+     ]
+    },
+    "max_coverage": 0.18165690104166668,
+    "label": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "attribute",
+     "evidence_text": "piece of furniture"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Sophia stored photo albums; now board games take up most of the space"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_6",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located below the tray",
+   "instruction_en": "Go to the cabinet located below the tray.",
+   "object_id": "cabinet_142",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cabinet_142",
+    "position_3d": [
+     -2.96748,
+     0.50786,
+     9.15618
+    ],
+    "semantic_id": 142,
+    "first_observed_pose": {
+     "position": [
+      1.9114562273025513,
+      0.12975144386291504,
+      9.168495178222656
+     ],
+     "rotation": [
+      0.0,
+      0.606359241656274,
+      0.0,
+      0.7951908387664111
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.580296039581299,
+      0.12975144386291504,
+      10.50609302520752
+     ],
+     "rotation": [
+      0.0,
+      -0.5564394861060243,
+      0.0,
+      0.8308881382605384
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.180296421051025,
+      0.12975144386291504,
+      10.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.3826841575192713,
+      0.0,
+      0.9238792321422566
+     ]
+    },
+    "max_coverage": 0.18165690104166668,
+    "label": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "relation",
+     "evidence_text": "located below the tray"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_8",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Mina calls it \"Mom’s cabinet\"",
+   "instruction_en": "Go to the cabinet that Mina calls 'Mom’s cabinet'.",
+   "object_id": "cabinet_142",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cabinet_142",
+    "position_3d": [
+     -2.96748,
+     0.50786,
+     9.15618
+    ],
+    "semantic_id": 142,
+    "first_observed_pose": {
+     "position": [
+      1.9114562273025513,
+      0.12975144386291504,
+      9.168495178222656
+     ],
+     "rotation": [
+      0.0,
+      0.606359241656274,
+      0.0,
+      0.7951908387664111
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.580296039581299,
+      0.12975144386291504,
+      10.50609302520752
+     ],
+     "rotation": [
+      0.0,
+      -0.5564394861060243,
+      0.0,
+      0.8308881382605384
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.180296421051025,
+      0.12975144386291504,
+      10.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.3826841575192713,
+      0.0,
+      0.9238792321422566
+     ]
+    },
+    "max_coverage": 0.18165690104166668,
+    "label": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mom’s cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: piece of furniture; social: Mina calls it \"Mom’s cabinet\"",
+   "instruction_en": "Go to the cabinet that is a piece of furniture and is called 'Mom’s cabinet' by Mina.",
+   "object_id": "cabinet_142",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cabinet_142",
+    "position_3d": [
+     -2.96748,
+     0.50786,
+     9.15618
+    ],
+    "semantic_id": 142,
+    "first_observed_pose": {
+     "position": [
+      1.9114562273025513,
+      0.12975144386291504,
+      9.168495178222656
+     ],
+     "rotation": [
+      0.0,
+      0.606359241656274,
+      0.0,
+      0.7951908387664111
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.580296039581299,
+      0.12975144386291504,
+      10.50609302520752
+     ],
+     "rotation": [
+      0.0,
+      -0.5564394861060243,
+      0.0,
+      0.8308881382605384
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.180296421051025,
+      0.12975144386291504,
+      10.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.3826841575192713,
+      0.0,
+      0.9238792321422566
+     ]
+    },
+    "max_coverage": 0.18165690104166668,
+    "label": "cabinet, which is a piece of furniture in a living room. it is located below the tray and to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "attribute",
+     "evidence_text": "piece of furniture"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_142",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mom’s cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: white desk; episodic: we only came across it once",
+   "instruction_en": "Go to the white desk that we only came across once.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "attribute",
+     "evidence_text": "white desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_11",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: white desk; episodic: we only came across it once; social: Mina calls it \"Mina's homework desk\"",
+   "instruction_en": "Go to the white desk that we only came across once and that Mina calls 'Mina's homework desk'.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "attribute",
+     "evidence_text": "white desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's homework desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_12",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: white desk",
+   "instruction_en": "Go to the white desk.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "attribute",
+     "evidence_text": "white desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_13",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the desk we only came across once.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_14",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Mina calls it \"Mina's homework desk\"",
+   "instruction_en": "Go to the desk that Mina calls Mina's homework desk.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's homework desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_15",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: white desk; social: Mina calls it \"Mina's homework desk\"",
+   "instruction_en": "Go to the white desk that Mina calls Mina's homework desk.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "attribute",
+     "evidence_text": "white desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's homework desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction combines perceptual attribute and episodic order cues.",
+   "cue_summary": "perceptual: white desk; episodic: it was the 3rd one we noticed",
+   "instruction_en": "Go to the white desk that was the 3rd one we noticed.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "attribute",
+     "evidence_text": "white desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "order",
+     "evidence_text": "it was the 3rd one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social significance cues.",
+   "cue_summary": "perceptual: white desk; episodic: we only came across it once; social: important to Mina because Mina’s quiet study space",
+   "instruction_en": "Go to the white desk we only came across once, which is important to Mina as her quiet study space.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "attribute",
+     "evidence_text": "white desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "significance",
+     "evidence_text": "important to Mina because Mina’s quiet study space"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_18",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located in front of the cabinet",
+   "instruction_en": "Go to the desk located in front of the cabinet.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "relation",
+     "evidence_text": "located in front of the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_19",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 3rd one we noticed",
+   "instruction_en": "Go to the desk that was the 3rd one we noticed.",
+   "object_id": "desk_542",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "desk_542",
+    "position_3d": [
+     -2.31074,
+     0.40184,
+     -8.17102
+    ],
+    "semantic_id": 542,
+    "first_observed_pose": {
+     "position": [
+      -2.9802961349487305,
+      0.12975144386291504,
+      -5.39390754699707
+     ],
+     "rotation": [
+      0.0,
+      0.05241452497867869,
+      0.0,
+      0.9986254140423523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.3826834323650898,
+      0.0,
+      0.9238795325112867
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.9302961826324463,
+      0.12975144386291504,
+      -6.993907451629639
+     ],
+     "rotation": [
+      0.0,
+      -0.38268344521931597,
+      0.0,
+      0.9238795271868918
+     ]
+    },
+    "max_coverage": 0.15428385416666668,
+    "label": "desk located in front of the cabinet. the desk is described as a white desk with a window in front of it.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 32,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     32,
+     33,
+     34
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_542",
+     "fact_type": "order",
+     "evidence_text": "it was the 3rd one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_20",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: She actually says 'Mom’s dinner table'",
+   "instruction_en": "Go to the table she calls Mom’s dinner table.",
+   "object_id": "table_163",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "table_163",
+    "position_3d": [
+     -2.94847,
+     0.39437,
+     12.10892
+    ],
+    "semantic_id": 163,
+    "first_observed_pose": {
+     "position": [
+      -1.2302961349487305,
+      0.12975144386291504,
+      9.056092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.9417956020479276,
+      0.0,
+      0.3361860258297211
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.8308881382605384,
+      0.0,
+      0.5564394861060243
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.830888151988859,
+      0.0,
+      0.5564394656065821
+     ]
+    },
+    "max_coverage": 0.079306640625,
+    "label": "the long dining table located near the chair.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 58,
+    "last_waypoint_idx": 60,
+    "observed_path_pose_indices": [
+     58,
+     59,
+     60
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "dynamics",
+     "evidence_text": "She actually says 'Mom’s dinner table'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_21",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: the long dining table; social: She actually says 'Mom’s dinner table'",
+   "instruction_en": "Go to the long dining table she calls Mom’s dinner table.",
+   "object_id": "table_163",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "table_163",
+    "position_3d": [
+     -2.94847,
+     0.39437,
+     12.10892
+    ],
+    "semantic_id": 163,
+    "first_observed_pose": {
+     "position": [
+      -1.2302961349487305,
+      0.12975144386291504,
+      9.056092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.9417956020479276,
+      0.0,
+      0.3361860258297211
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.8308881382605384,
+      0.0,
+      0.5564394861060243
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.830888151988859,
+      0.0,
+      0.5564394656065821
+     ]
+    },
+    "max_coverage": 0.079306640625,
+    "label": "the long dining table located near the chair.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 58,
+    "last_waypoint_idx": 60,
+    "observed_path_pose_indices": [
+     58,
+     59,
+     60
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "attribute",
+     "evidence_text": "the long dining table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "dynamics",
+     "evidence_text": "She actually says 'Mom’s dinner table'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_22",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: the long dining table; episodic: seen on the way to the cabinet",
+   "instruction_en": "Go to the long dining table we saw on the way to the cabinet.",
+   "object_id": "table_163",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "table_163",
+    "position_3d": [
+     -2.94847,
+     0.39437,
+     12.10892
+    ],
+    "semantic_id": 163,
+    "first_observed_pose": {
+     "position": [
+      -1.2302961349487305,
+      0.12975144386291504,
+      9.056092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.9417956020479276,
+      0.0,
+      0.3361860258297211
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.8308881382605384,
+      0.0,
+      0.5564394861060243
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.830888151988859,
+      0.0,
+      0.5564394656065821
+     ]
+    },
+    "max_coverage": 0.079306640625,
+    "label": "the long dining table located near the chair.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 58,
+    "last_waypoint_idx": 60,
+    "observed_path_pose_indices": [
+     58,
+     59,
+     60
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "attribute",
+     "evidence_text": "the long dining table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_23",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: the long dining table; episodic: seen on the way to the cabinet; social: She actually says 'Mom’s dinner table'",
+   "instruction_en": "Go to the long dining table we saw on the way to the cabinet, which she calls Mom’s dinner table.",
+   "object_id": "table_163",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "table_163",
+    "position_3d": [
+     -2.94847,
+     0.39437,
+     12.10892
+    ],
+    "semantic_id": 163,
+    "first_observed_pose": {
+     "position": [
+      -1.2302961349487305,
+      0.12975144386291504,
+      9.056092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.9417956020479276,
+      0.0,
+      0.3361860258297211
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.8308881382605384,
+      0.0,
+      0.5564394861060243
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.830888151988859,
+      0.0,
+      0.5564394656065821
+     ]
+    },
+    "max_coverage": 0.079306640625,
+    "label": "the long dining table located near the chair.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 58,
+    "last_waypoint_idx": 60,
+    "observed_path_pose_indices": [
+     58,
+     59,
+     60
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "attribute",
+     "evidence_text": "the long dining table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "dynamics",
+     "evidence_text": "She actually says 'Mom’s dinner table'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_24",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: the long dining table",
+   "instruction_en": "Go to the long dining table.",
+   "object_id": "table_163",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "table_163",
+    "position_3d": [
+     -2.94847,
+     0.39437,
+     12.10892
+    ],
+    "semantic_id": 163,
+    "first_observed_pose": {
+     "position": [
+      -1.2302961349487305,
+      0.12975144386291504,
+      9.056092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.9417956020479276,
+      0.0,
+      0.3361860258297211
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.8308881382605384,
+      0.0,
+      0.5564394861060243
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.830888151988859,
+      0.0,
+      0.5564394656065821
+     ]
+    },
+    "max_coverage": 0.079306640625,
+    "label": "the long dining table located near the chair.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 58,
+    "last_waypoint_idx": 60,
+    "observed_path_pose_indices": [
+     58,
+     59,
+     60
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "attribute",
+     "evidence_text": "the long dining table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Mina calls it \"Mom’s dinner table\"",
+   "instruction_en": "Go to the table that Mina calls Mom’s dinner table.",
+   "object_id": "table_163",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "table_163",
+    "position_3d": [
+     -2.94847,
+     0.39437,
+     12.10892
+    ],
+    "semantic_id": 163,
+    "first_observed_pose": {
+     "position": [
+      -1.2302961349487305,
+      0.12975144386291504,
+      9.056092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.9417956020479276,
+      0.0,
+      0.3361860258297211
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.8308881382605384,
+      0.0,
+      0.5564394861060243
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.830888151988859,
+      0.0,
+      0.5564394656065821
+     ]
+    },
+    "max_coverage": 0.079306640625,
+    "label": "the long dining table located near the chair.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 58,
+    "last_waypoint_idx": 60,
+    "observed_path_pose_indices": [
+     58,
+     59,
+     60
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mom’s dinner table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: the long dining table; social: Mina calls it \"Mom’s dinner table\"",
+   "instruction_en": "Go to the long dining table that Mina calls Mom’s dinner table.",
+   "object_id": "table_163",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "table_163",
+    "position_3d": [
+     -2.94847,
+     0.39437,
+     12.10892
+    ],
+    "semantic_id": 163,
+    "first_observed_pose": {
+     "position": [
+      -1.2302961349487305,
+      0.12975144386291504,
+      9.056092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.9417956020479276,
+      0.0,
+      0.3361860258297211
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.8308881382605384,
+      0.0,
+      0.5564394861060243
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.830888151988859,
+      0.0,
+      0.5564394656065821
+     ]
+    },
+    "max_coverage": 0.079306640625,
+    "label": "the long dining table located near the chair.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 58,
+    "last_waypoint_idx": 60,
+    "observed_path_pose_indices": [
+     58,
+     59,
+     60
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "attribute",
+     "evidence_text": "the long dining table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mom’s dinner table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_28",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: the long dining table; episodic: we only came across it once",
+   "instruction_en": "Go to the long dining table that we only came across once.",
+   "object_id": "table_163",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "table_163",
+    "position_3d": [
+     -2.94847,
+     0.39437,
+     12.10892
+    ],
+    "semantic_id": 163,
+    "first_observed_pose": {
+     "position": [
+      -1.2302961349487305,
+      0.12975144386291504,
+      9.056092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.9417956020479276,
+      0.0,
+      0.3361860258297211
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.8308881382605384,
+      0.0,
+      0.5564394861060243
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.830888151988859,
+      0.0,
+      0.5564394656065821
+     ]
+    },
+    "max_coverage": 0.079306640625,
+    "label": "the long dining table located near the chair.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 58,
+    "last_waypoint_idx": 60,
+    "observed_path_pose_indices": [
+     58,
+     59,
+     60
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "attribute",
+     "evidence_text": "the long dining table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_29",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: the long dining table; episodic: seen on the way to the cabinet; social: Mina calls it \"Mom’s dinner table\"",
+   "instruction_en": "Go to the long dining table that was seen on the way to the cabinet and that Mina calls Mom’s dinner table.",
+   "object_id": "table_163",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "table_163",
+    "position_3d": [
+     -2.94847,
+     0.39437,
+     12.10892
+    ],
+    "semantic_id": 163,
+    "first_observed_pose": {
+     "position": [
+      -1.2302961349487305,
+      0.12975144386291504,
+      9.056092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.9417956020479276,
+      0.0,
+      0.3361860258297211
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.8308881382605384,
+      0.0,
+      0.5564394861060243
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.880296230316162,
+      0.12975144386291504,
+      9.806092262268066
+     ],
+     "rotation": [
+      0.0,
+      0.830888151988859,
+      0.0,
+      0.5564394656065821
+     ]
+    },
+    "max_coverage": 0.079306640625,
+    "label": "the long dining table located near the chair.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 58,
+    "last_waypoint_idx": 60,
+    "observed_path_pose_indices": [
+     58,
+     59,
+     60
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "attribute",
+     "evidence_text": "the long dining table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_163",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mom’s dinner table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_32",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Sophia calls it \"Sophia's snack table\"",
+   "instruction_en": "Go to the table that Sophia calls Sophia's snack table.",
+   "object_id": "table_296",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "table_296",
+    "position_3d": [
+     4.31136,
+     0.23446,
+     4.7036
+    ],
+    "semantic_id": 296,
+    "first_observed_pose": {
+     "position": [
+      1.0697040557861328,
+      0.12975144386291504,
+      7.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.38358628336583955,
+      0.0,
+      0.9235050423325158
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021440116014,
+      0.0,
+      0.46214928040236875
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021548338112,
+      0.0,
+      0.4621492596360066
+     ]
+    },
+    "max_coverage": 0.03714518229166667,
+    "label": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's snack table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_33",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: coffee table; social: Sophia calls it \"Sophia's snack table\"",
+   "instruction_en": "Go to the coffee table that Sophia calls Sophia's snack table.",
+   "object_id": "table_296",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "table_296",
+    "position_3d": [
+     4.31136,
+     0.23446,
+     4.7036
+    ],
+    "semantic_id": 296,
+    "first_observed_pose": {
+     "position": [
+      1.0697040557861328,
+      0.12975144386291504,
+      7.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.38358628336583955,
+      0.0,
+      0.9235050423325158
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021440116014,
+      0.0,
+      0.46214928040236875
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021548338112,
+      0.0,
+      0.4621492596360066
+     ]
+    },
+    "max_coverage": 0.03714518229166667,
+    "label": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "attribute",
+     "evidence_text": "coffee table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's snack table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_34",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: coffee table; episodic: seen on the way to the cabinet",
+   "instruction_en": "Go to the coffee table that was seen on the way to the cabinet.",
+   "object_id": "table_296",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "table_296",
+    "position_3d": [
+     4.31136,
+     0.23446,
+     4.7036
+    ],
+    "semantic_id": 296,
+    "first_observed_pose": {
+     "position": [
+      1.0697040557861328,
+      0.12975144386291504,
+      7.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.38358628336583955,
+      0.0,
+      0.9235050423325158
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021440116014,
+      0.0,
+      0.46214928040236875
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021548338112,
+      0.0,
+      0.4621492596360066
+     ]
+    },
+    "max_coverage": 0.03714518229166667,
+    "label": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "attribute",
+     "evidence_text": "coffee table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: coffee table; episodic: seen on the way to the cabinet; social: Sophia calls it \"Sophia's snack table\"",
+   "instruction_en": "Go to the coffee table that was seen on the way to the cabinet and that Sophia calls Sophia's snack table.",
+   "object_id": "table_296",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "table_296",
+    "position_3d": [
+     4.31136,
+     0.23446,
+     4.7036
+    ],
+    "semantic_id": 296,
+    "first_observed_pose": {
+     "position": [
+      1.0697040557861328,
+      0.12975144386291504,
+      7.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.38358628336583955,
+      0.0,
+      0.9235050423325158
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021440116014,
+      0.0,
+      0.46214928040236875
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021548338112,
+      0.0,
+      0.4621492596360066
+     ]
+    },
+    "max_coverage": 0.03714518229166667,
+    "label": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "attribute",
+     "evidence_text": "coffee table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's snack table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_36",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the sofa",
+   "instruction_en": "Go to the table that is located near the sofa.",
+   "object_id": "table_296",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "table_296",
+    "position_3d": [
+     4.31136,
+     0.23446,
+     4.7036
+    ],
+    "semantic_id": 296,
+    "first_observed_pose": {
+     "position": [
+      1.0697040557861328,
+      0.12975144386291504,
+      7.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.38358628336583955,
+      0.0,
+      0.9235050423325158
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021440116014,
+      0.0,
+      0.46214928040236875
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021548338112,
+      0.0,
+      0.4621492596360066
+     ]
+    },
+    "max_coverage": 0.03714518229166667,
+    "label": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "relation",
+     "evidence_text": "located near the sofa"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_37",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the table that we came across twice.",
+   "object_id": "table_296",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "table_296",
+    "position_3d": [
+     4.31136,
+     0.23446,
+     4.7036
+    ],
+    "semantic_id": 296,
+    "first_observed_pose": {
+     "position": [
+      1.0697040557861328,
+      0.12975144386291504,
+      7.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.38358628336583955,
+      0.0,
+      0.9235050423325158
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021440116014,
+      0.0,
+      0.46214928040236875
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021548338112,
+      0.0,
+      0.4621492596360066
+     ]
+    },
+    "max_coverage": 0.03714518229166667,
+    "label": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_38",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Noah because where Noah hangs out after school",
+   "instruction_en": "Go to the table where Noah hangs out after school.",
+   "object_id": "table_296",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "table_296",
+    "position_3d": [
+     4.31136,
+     0.23446,
+     4.7036
+    ],
+    "semantic_id": 296,
+    "first_observed_pose": {
+     "position": [
+      1.0697040557861328,
+      0.12975144386291504,
+      7.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.38358628336583955,
+      0.0,
+      0.9235050423325158
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021440116014,
+      0.0,
+      0.46214928040236875
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021548338112,
+      0.0,
+      0.4621492596360066
+     ]
+    },
+    "max_coverage": 0.03714518229166667,
+    "label": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "significance",
+     "evidence_text": "important to Noah because where Noah hangs out after school"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_39",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: coffee table; social: important to Noah because where Noah hangs out after school",
+   "instruction_en": "Go to the coffee table where Noah hangs out after school.",
+   "object_id": "table_296",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "table_296",
+    "position_3d": [
+     4.31136,
+     0.23446,
+     4.7036
+    ],
+    "semantic_id": 296,
+    "first_observed_pose": {
+     "position": [
+      1.0697040557861328,
+      0.12975144386291504,
+      7.856093406677246
+     ],
+     "rotation": [
+      0.0,
+      -0.38358628336583955,
+      0.0,
+      0.9235050423325158
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021440116014,
+      0.0,
+      0.46214928040236875
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.119703769683838,
+      0.12975144386291504,
+      2.5060930252075195
+     ],
+     "rotation": [
+      0.0,
+      -0.8868021548338112,
+      0.0,
+      0.4621492596360066
+     ]
+    },
+    "max_coverage": 0.03714518229166667,
+    "label": "coffee table that is located near the sofa, armchair, blanket, side table, and pillow.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "attribute",
+     "evidence_text": "coffee table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_296",
+     "fact_type": "significance",
+     "evidence_text": "important to Noah because where Noah hangs out after school"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_40",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: coffee table; episodic: we only came across it once",
+   "instruction_en": "Go to the coffee table that we only came across once.",
+   "object_id": "table_303",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_303",
+    "position_3d": [
+     1.00581,
+     0.56108,
+     4.63948
+    ],
+    "semantic_id": 303,
+    "label": "coffee table located near the fireplace, chest, mirror, sofa, carpet, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.9653442021175435,
+      0.0,
+      0.2609800211472969
+     ]
+    },
+    "max_coverage": 0.008860677083333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "attribute",
+     "evidence_text": "coffee table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: white marble table; episodic: seen on the way to the cabinet; social: Mina calls it \"Mina's marble desk\"",
+   "instruction_en": "Go to the white marble table seen on the way to the cabinet that Mina calls 'Mina's marble desk'.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "attribute",
+     "evidence_text": "white marble table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's marble desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_43",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the table that we only came across once.",
+   "object_id": "table_303",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_303",
+    "position_3d": [
+     1.00581,
+     0.56108,
+     4.63948
+    ],
+    "semantic_id": 303,
+    "label": "coffee table located near the fireplace, chest, mirror, sofa, carpet, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.9653442021175435,
+      0.0,
+      0.2609800211472969
+     ]
+    },
+    "max_coverage": 0.008860677083333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_44",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Mina calls it \"Mina's marble desk\"",
+   "instruction_en": "Go to the table that Mina calls 'Mina's marble desk'.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's marble desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_45",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: white marble table; social: Mina calls it \"Mina's marble desk\"",
+   "instruction_en": "Go to the white marble table that Mina calls 'Mina's marble desk'.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "attribute",
+     "evidence_text": "white marble table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's marble desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_46",
+   "reason": "The instruction combines perceptual attribute and episodic order cues.",
+   "cue_summary": "perceptual: coffee table; episodic: it was the 6th one we noticed",
+   "instruction_en": "Go to the coffee table that was the 6th one we noticed.",
+   "object_id": "table_303",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_303",
+    "position_3d": [
+     1.00581,
+     0.56108,
+     4.63948
+    ],
+    "semantic_id": 303,
+    "label": "coffee table located near the fireplace, chest, mirror, sofa, carpet, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.9653442021175435,
+      0.0,
+      0.2609800211472969
+     ]
+    },
+    "max_coverage": 0.008860677083333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "attribute",
+     "evidence_text": "coffee table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "order",
+     "evidence_text": "it was the 6th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_47",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: white marble table; episodic: seen on the way to the cabinet; social: important to Mina because Mina’s favorite spot to be creative",
+   "instruction_en": "Go to the white marble table seen on the way to the cabinet that is Mina’s favorite spot to be creative.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "attribute",
+     "evidence_text": "white marble table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "significance",
+     "evidence_text": "important to Mina because Mina’s favorite spot to be creative"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_48",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the fireplace",
+   "instruction_en": "Go to the table that is located near the fireplace.",
+   "object_id": "table_303",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_303",
+    "position_3d": [
+     1.00581,
+     0.56108,
+     4.63948
+    ],
+    "semantic_id": 303,
+    "label": "coffee table located near the fireplace, chest, mirror, sofa, carpet, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.9653442021175435,
+      0.0,
+      0.2609800211472969
+     ]
+    },
+    "max_coverage": 0.008860677083333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "relation",
+     "evidence_text": "located near the fireplace"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_49",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 6th one we noticed",
+   "instruction_en": "Go to the table that was the 6th one we noticed.",
+   "object_id": "table_303",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_303",
+    "position_3d": [
+     1.00581,
+     0.56108,
+     4.63948
+    ],
+    "semantic_id": 303,
+    "label": "coffee table located near the fireplace, chest, mirror, sofa, carpet, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.9653442021175435,
+      0.0,
+      0.2609800211472969
+     ]
+    },
+    "max_coverage": 0.008860677083333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "order",
+     "evidence_text": "it was the 6th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_50",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Mina because Mina’s favorite spot to be creative",
+   "instruction_en": "Go to the table that is Mina’s favorite spot to be creative.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "significance",
+     "evidence_text": "important to Mina because Mina’s favorite spot to be creative"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: white marble table; social: important to Mina because Mina’s favorite spot to be creative",
+   "instruction_en": "Go to the white marble table that is Mina’s favorite spot to be creative.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "attribute",
+     "evidence_text": "white marble table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "significance",
+     "evidence_text": "important to Mina because Mina’s favorite spot to be creative"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_52",
+   "reason": "The instruction combines perceptual attribute and episodic relative-order cues.",
+   "cue_summary": "perceptual: coffee table; episodic: we noticed it earlier or later than the cabinet",
+   "instruction_en": "Go to the coffee table that we noticed earlier or later than the cabinet.",
+   "object_id": "table_303",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_303",
+    "position_3d": [
+     1.00581,
+     0.56108,
+     4.63948
+    ],
+    "semantic_id": 303,
+    "label": "coffee table located near the fireplace, chest, mirror, sofa, carpet, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.9653442021175435,
+      0.0,
+      0.2609800211472969
+     ]
+    },
+    "max_coverage": 0.008860677083333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "relative-order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "attribute",
+     "evidence_text": "coffee table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "relative-order",
+     "evidence_text": "we noticed it earlier or later than the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_53",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: white marble table; episodic: we only came across it once; social: Mina calls it \"Mina's marble desk\"",
+   "instruction_en": "Go to the white marble table that we only came across once and Mina calls 'Mina's marble desk'.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "attribute",
+     "evidence_text": "white marble table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's marble desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_54",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: white marble table",
+   "instruction_en": "Go to the white marble table.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "attribute",
+     "evidence_text": "white marble table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_55",
+   "reason": "The instruction is grounded in the episodic relative-order cue.",
+   "cue_summary": "episodic: we noticed it earlier or later than the cabinet",
+   "instruction_en": "Go to the table that we noticed earlier or later than the cabinet.",
+   "object_id": "table_303",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_303",
+    "position_3d": [
+     1.00581,
+     0.56108,
+     4.63948
+    ],
+    "semantic_id": 303,
+    "label": "coffee table located near the fireplace, chest, mirror, sofa, carpet, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.9653442021175435,
+      0.0,
+      0.2609800211472969
+     ]
+    },
+    "max_coverage": 0.008860677083333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "relative-order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "relative-order",
+     "evidence_text": "we noticed it earlier or later than the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_56",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located beside the candle; social: Mina calls it \"Mina's marble desk\"",
+   "instruction_en": "Go to the table located beside the candle that Mina calls 'Mina's marble desk'.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "relation",
+     "evidence_text": "located beside the candle"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's marble desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_57",
+   "reason": "The instruction combines perceptual relation and episodic frequency cues.",
+   "cue_summary": "perceptual: located near the fireplace; episodic: we only came across it once",
+   "instruction_en": "Go to the table located near the fireplace that we only came across once.",
+   "object_id": "table_303",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_303",
+    "position_3d": [
+     1.00581,
+     0.56108,
+     4.63948
+    ],
+    "semantic_id": 303,
+    "label": "coffee table located near the fireplace, chest, mirror, sofa, carpet, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.9653442021175435,
+      0.0,
+      0.2609800211472969
+     ]
+    },
+    "max_coverage": 0.008860677083333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "relation",
+     "evidence_text": "located near the fireplace"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_58",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social significance cues.",
+   "cue_summary": "perceptual: white marble table; episodic: we only came across it once; social: important to Mina because Mina’s favorite spot to be creative",
+   "instruction_en": "Go to the white marble table that we only came across once and is Mina’s favorite spot to be creative.",
+   "object_id": "table_348",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_348",
+    "position_3d": [
+     3.6997,
+     0.53778,
+     -0.66398
+    ],
+    "semantic_id": 348,
+    "first_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516344873573,
+      0.0,
+      0.7318631496765697
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.2697038650512695,
+      0.12975144386291504,
+      -0.8939070701599121
+     ],
+     "rotation": [
+      0.0,
+      -0.6814516384102546,
+      0.0,
+      0.7318631460238858
+     ]
+    },
+    "max_coverage": 0.009401041666666667,
+    "label": "white marble table located beside the candle and below the picture.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 82,
+    "last_waypoint_idx": 82,
+    "observed_path_pose_indices": [
+     82
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "attribute",
+     "evidence_text": "white marble table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_348",
+     "fact_type": "significance",
+     "evidence_text": "important to Mina because Mina’s favorite spot to be creative"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_59",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: located near the fireplace; episodic: it was the 6th one we noticed",
+   "instruction_en": "Go to the table located near the fireplace that was the 6th one we noticed.",
+   "object_id": "table_303",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_303",
+    "position_3d": [
+     1.00581,
+     0.56108,
+     4.63948
+    ],
+    "semantic_id": 303,
+    "label": "coffee table located near the fireplace, chest, mirror, sofa, carpet, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.965344187662364,
+      0.0,
+      0.2609800746158424
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7197036743164062,
+      0.12975144386291504,
+      1.3560924530029297
+     ],
+     "rotation": [
+      0.0,
+      -0.9653442021175435,
+      0.0,
+      0.2609800211472969
+     ]
+    },
+    "max_coverage": 0.008860677083333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "relation",
+     "evidence_text": "located near the fireplace"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_303",
+     "fact_type": "order",
+     "evidence_text": "it was the 6th one we noticed"
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

@@ -1,0 +1,6011 @@
+{
+  "schema_version": 1,
+  "generator": "generate_metadata_dialogue.py",
+  "episode": "mv2HUxq3B53_0_5g",
+  "scene_id": "mv2HUxq3B53",
+  "episode_id": 0,
+  "episode_dir": "/path/to/benchmark/mv2HUxq3B53_0_5g",
+  "metadata_source": "/path/to/benchmark/mv2HUxq3B53_0_5g/episode_object_social_metadata_with_perceptual.json",
+  "household_person_context": {
+    "person_id_to_display_name": {
+      "mv2HUxq3B53_p1": "Harper",
+      "mv2HUxq3B53_p2": "Santiago",
+      "mv2HUxq3B53_p3": "Yuna",
+      "mv2HUxq3B53_p4": "Leo",
+      "mv2HUxq3B53_p5": "Aiko"
+    },
+    "household_members": [
+      {
+        "person_id": "mv2HUxq3B53_p1",
+        "display_name": "Harper",
+        "role": "mother",
+        "speech_style": "gentle and encouraging"
+      },
+      {
+        "person_id": "mv2HUxq3B53_p2",
+        "display_name": "Santiago",
+        "role": "father",
+        "speech_style": "calm and thoughtful"
+      },
+      {
+        "person_id": "mv2HUxq3B53_p3",
+        "display_name": "Yuna",
+        "role": "daughter",
+        "speech_style": "energetic and chatty"
+      },
+      {
+        "person_id": "mv2HUxq3B53_p4",
+        "display_name": "Leo",
+        "role": "son",
+        "speech_style": "witty and casual"
+      },
+      {
+        "person_id": "mv2HUxq3B53_p5",
+        "display_name": "Aiko",
+        "role": "aunt",
+        "speech_style": "warm and humorous"
+      }
+    ]
+  },
+  "options": {
+    "use_llm": true,
+    "llm_whole_dialogue": true,
+    "llm_model": "gpt-4.1",
+    "max_turns": null,
+    "max_info_turns": 6,
+    "min_info_turns": 2,
+    "include_dynamic": true,
+    "max_dynamic_turns": 8,
+    "min_asides_per_leg": 5,
+    "max_asides_per_leg": 8,
+    "fact_policy": "nav_visual_observed_social",
+    "recall_probability": 0.85,
+    "min_recalls_per_goal": 0,
+    "max_recalls_per_goal": 3,
+    "robot_confirm_probability": 0.0,
+    "goal_robot_clarify_probability": 0.18,
+    "robot_arrival_probability": 1.0,
+    "post_arrival_comment_probability": 0.75,
+    "user_perceptual_detail_probability": 0.6,
+    "episodic_turns_budget": 8,
+    "observed_list_max_turns": 20,
+    "observed_list_require_valid": true,
+    "observed_include_phase1": false,
+    "observed_robot_comment_probability": 0.04,
+    "seed": 42,
+    "max_speakers": 0,
+    "speaker_pool": [
+      "mv2HUxq3B53_p1",
+      "mv2HUxq3B53_p2",
+      "mv2HUxq3B53_p3",
+      "mv2HUxq3B53_p4",
+      "mv2HUxq3B53_p5"
+    ],
+    "save_dialogue_json": false,
+    "save_dialogue_txt": true,
+    "overwrite_dialogue": true,
+    "surface_validate": "all",
+    "surface_validate_repair": true,
+    "surface_validate_repair_max": 3,
+    "llm_usage": {
+      "requests": 11,
+      "prompt_tokens": 27122,
+      "completion_tokens": 1126,
+      "total_tokens": 28248
+    },
+    "llm_usage_estimated_usd": 0.063252
+  },
+  "structured_turns": [
+    {
+      "speaker": "Aiko",
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "table_81"
+      ],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "mentioned_object_ids": [
+        "table_81"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_81_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "armchair",
+          "evidence_quote": "located near the couch, armchair",
+          "subject_object_id": "table_81",
+          "subject_desc_excerpt": "coffee table that is located near the couch, armchair, bar chair, and table lamp.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the coffee table that is located near the couch near the armchair Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the couch, armchair | Visibility timing (episode_info observed_list): at path index 0, table_81 (first in view @ waypoint 3) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_81"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "table_81"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Aiko",
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "mentioned_object_ids": [
+        "table_81"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, table_81 (first in view @ waypoint 3) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_81"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Aiko",
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "mentioned_object_ids": [
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0021_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "primary_user",
+            "old": "Harper uses it",
+            "new": "Aiko does laundry when she stays over",
+            "plausible_speakers": [
+              "mv2HUxq3B53_p5"
+            ],
+            "event_id": "mv2HUxq3B53_dyn_0021_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 3,
+      "waypoint_end": 3,
+      "visible_object_ids": [
+        "carpet_153",
+        "couch_84",
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_153"
+      ],
+      "mentioned_object_ids": [
+        "carpet_153",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0028_2",
+          "type": "routine_use",
+          "value": "practices yoga on it",
+          "person_id": "mv2HUxq3B53_p3",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | practices yoga on it",
+      "content_object_refs": [
+        {
+          "object_id": "carpet_153",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ]
+    },
+    {
+      "speaker": "Leo",
+      "speaker_person_id": "mv2HUxq3B53_p4",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 5,
+      "waypoint_end": 5,
+      "visible_object_ids": [
+        "carpet_152",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_152"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0027_2",
+          "type": "routine_use",
+          "value": "lies here to play board games",
+          "person_id": "mv2HUxq3B53_p4",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | lies here to play board games",
+      "content_object_refs": [
+        {
+          "object_id": "carpet_152",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ]
+    },
+    {
+      "speaker": "Aiko",
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 9,
+      "waypoint_end": 9,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0002_3",
+          "type": "alias",
+          "value": "my reading spot",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p5",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my reading spot",
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 11,
+      "waypoint_end": 11,
+      "visible_object_ids": [
+        "couch_84"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_153"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0028_3",
+          "type": "alias",
+          "value": "my yoga carpet",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | my yoga carpet",
+      "content_object_refs": [
+        {
+          "object_id": "carpet_153",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ]
+    },
+    {
+      "speaker": "Leo",
+      "speaker_person_id": "mv2HUxq3B53_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 11,
+      "waypoint_end": 11,
+      "visible_object_ids": [
+        "couch_84"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_152"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0027_3",
+          "type": "alias",
+          "value": "my cozy rug",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | my cozy rug",
+      "content_object_refs": [
+        {
+          "object_id": "carpet_152",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_1",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Aiko",
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Aiko",
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_1",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0002_5",
+          "type": "significance",
+          "value": "Aiko's favorite place to unwind",
+          "person_id": "mv2HUxq3B53_p5",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Aiko's favorite place to unwind",
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [
+        "table_19"
+      ],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_19_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "lamp",
+          "evidence_quote": "located to the right of the lamp",
+          "subject_object_id": "table_19",
+          "subject_desc_excerpt": "table with a mirror on it. it is located to the right of the lamp.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the table with a mirror on it. it is located to the rig… to the right of the lamp Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located to the right of the lamp",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0002_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "shared_user",
+            "old": "Aiko and Yuna share it",
+            "new": "Yuna uses it by herself now for sketching",
+            "plausible_speakers": [
+              "mv2HUxq3B53_p3"
+            ],
+            "event_id": "mv2HUxq3B53_dyn_0002_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 31,
+      "waypoint_end": 31,
+      "visible_object_ids": [
+        "carpet_153"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0000_3",
+          "type": "alias",
+          "value": "my vanity table",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my vanity table",
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 31,
+      "waypoint_end": 31,
+      "visible_object_ids": [
+        "carpet_153"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_153"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0028_8",
+          "type": "personal_association",
+          "value": "Yuna does morning stretches here daily",
+          "person_id": "mv2HUxq3B53_p3",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Yuna does morning stretches here daily",
+      "content_object_refs": [
+        {
+          "object_id": "carpet_153",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 37,
+      "waypoint_end": 37,
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0000_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Harper calls it the 'makeup counter'"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Harper calls it the 'makeup counter'",
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_2",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_0",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [
+        "table_101"
+      ],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_101_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "large",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "large wooden dining table"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "large wooden dining table",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 37,
+      "waypoint_end": 37,
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0000_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Harper actually says 'my vanity table'",
+          "prior_incorrect_summary": "Harper calls it the 'makeup counter'"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Harper calls it the 'makeup counter' | Harper actually says 'my vanity table' | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_goal_disambiguation_question",
+      "goal_id": "phase1_0",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [
+        "table_101"
+      ],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "table_101",
+          "clarify_about": "relation"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "large wooden dining table located on the shelf to the left of the painting and right of the lamp.",
+      "phase1_nav_bundle_order": 1,
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "user_goal_disambiguation_answer",
+      "goal_id": "phase1_0",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [
+        "table_101"
+      ],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_101_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "on",
+          "object": "shelf",
+          "evidence_quote": "located on the shelf",
+          "subject_object_id": "table_101",
+          "subject_desc_excerpt": "large wooden dining table located on the shelf to the left of the painting and right of the lamp.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the located on the shelf Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_0",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_101_3",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "left_of",
+          "object": "painting",
+          "evidence_quote": "to the left of the painting",
+          "subject_object_id": "table_101",
+          "subject_desc_excerpt": "large wooden dining table located on the shelf to the left of the painting and right of the lamp.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the large wooden dining table located on the shelf to t… to the left of the painting Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "phase1_nav_bundle_order": 3,
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Santiago",
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_0",
+      "waypoint_start": 41,
+      "waypoint_end": 41,
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0003_3",
+          "type": "alias",
+          "value": "mom's dinner table",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | mom's dinner table",
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Santiago",
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_3",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [
+        "washing machine_340"
+      ],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_washing_machine_340_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "clothes dryer",
+          "evidence_quote": "below the clothes dryer",
+          "subject_object_id": "washing machine_340",
+          "subject_desc_excerpt": "washing machine located to the right of the shelf and below the clothes dryer.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the washing machine located to the right of the shelf a… below the clothes dryer Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_3",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Santiago",
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ]
+    },
+    {
+      "speaker": "Santiago",
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0021_3",
+          "type": "alias",
+          "value": "the washer",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the washer",
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_3",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ]
+    },
+    {
+      "speaker": "Santiago",
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ]
+    },
+    {
+      "speaker": "Santiago",
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_3",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0021_5",
+          "type": "significance",
+          "value": "essential for family routines",
+          "person_id": "mv2HUxq3B53_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | essential for family routines",
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_4",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_clothes_594_0",
+          "type": "attribute",
+          "key": "color",
+          "value": "white",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "white robe"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "white robe | Visibility timing (episode_info observed_list): at path index 48, clothes_594 (first in view @ waypoint 63) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_4",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 48, clothes_594 (first in view @ waypoint 63) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_4",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes dryer_339"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes dryer_339",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0020_3",
+          "type": "alias",
+          "value": "our dryer",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_while_visible",
+      "content_desc_hint": "Household nickname or label people use. | our dryer",
+      "content_object_refs": [
+        {
+          "object_id": "clothes dryer_339",
+          "category": "clothes dryer",
+          "short_referent": "the clothes dryer"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "visible_object_ids": [
+        "clothes dryer_339"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes dryer_339"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes dryer_339",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0020_2",
+          "type": "routine_use",
+          "value": "does laundry every Friday",
+          "person_id": "mv2HUxq3B53_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | does laundry every Friday",
+      "content_object_refs": [
+        {
+          "object_id": "clothes dryer_339",
+          "category": "clothes dryer",
+          "short_referent": "the clothes dryer"
+        }
+      ]
+    },
+    {
+      "speaker": "Leo",
+      "speaker_person_id": "mv2HUxq3B53_p4",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "visible_object_ids": [
+        "clothes dryer_339"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes dryer_339"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes dryer_339",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0020_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "Harper does laundry every Friday",
+            "new": "Leo started helping out on weekends",
+            "plausible_speakers": [
+              "mv2HUxq3B53_p4"
+            ],
+            "event_id": "mv2HUxq3B53_dyn_0020_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "clothes dryer_339",
+          "category": "clothes dryer",
+          "short_referent": "the clothes dryer"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_4",
+      "waypoint_start": 51,
+      "waypoint_end": 51,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes dryer_339",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0023_3",
+          "type": "alias",
+          "value": "my cozy robe",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my cozy robe | Visibility timing (episode_info observed_list): at path index 51, clothes_594 (first in view @ waypoint 63) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes dryer_339",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0023_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Yuna calls it 'my robe'"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Yuna calls it 'my robe'",
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_4",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes dryer_339",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes dryer_339",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_4",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes dryer_339",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0023_5",
+          "type": "significance",
+          "value": "Yuna’s comfort item",
+          "person_id": "mv2HUxq3B53_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Yuna’s comfort item",
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "mentioned_object_ids": [
+        "carpet_152",
+        "carpet_153",
+        "clothes dryer_339",
+        "clothes_594",
+        "table_101",
+        "table_19",
+        "table_81",
+        "washing machine_340"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0023_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "She says 'my cozy robe'",
+          "prior_incorrect_summary": "Yuna calls it 'my robe'"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Yuna calls it 'my robe' | She says 'my cozy robe' | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "fps": 4.0,
+    "total_frames": 66,
+    "path_poses": [
+      [
+        -5.3166704177856445,
+        0.050354525446891785,
+        11.381834983825684
+      ],
+      [
+        -4.773249626159668,
+        0.050354525446891785,
+        10.65460205078125
+      ],
+      [
+        -4.6732497215271,
+        0.050354525446891785,
+        10.554601669311523
+      ],
+      [
+        1.3267507553100586,
+        0.050354525446891785,
+        9.65460205078125
+      ],
+      [
+        1.476750373840332,
+        0.050354525446891785,
+        9.504600524902344
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        6.1046013832092285
+      ],
+      [
+        2.5767507553100586,
+        0.050354525446891785,
+        4.154601573944092
+      ],
+      [
+        2.976750373840332,
+        0.050354525446891785,
+        3.754601001739502
+      ],
+      [
+        3.4267501831054688,
+        0.050354525446891785,
+        3.404601573944092
+      ],
+      [
+        4.227739334106445,
+        0.050354525446891785,
+        3.474252462387085
+      ],
+      [
+        3.4267501831054688,
+        0.050354525446891785,
+        3.404601573944092
+      ],
+      [
+        2.1197123527526855,
+        0.050354525446891785,
+        3.8873536586761475
+      ],
+      [
+        2.5767507553100586,
+        0.050354525446891785,
+        4.8546013832092285
+      ],
+      [
+        2.8267507553100586,
+        0.050354525446891785,
+        5.154601573944092
+      ],
+      [
+        2.976750373840332,
+        0.050354525446891785,
+        5.304601192474365
+      ],
+      [
+        3.476750373840332,
+        0.050354525446891785,
+        5.554601192474365
+      ],
+      [
+        4.306059837341309,
+        0.050354525446891785,
+        5.554601192474365
+      ],
+      [
+        3.476750373840332,
+        0.050354525446891785,
+        5.554601192474365
+      ],
+      [
+        2.976750373840332,
+        0.050354525446891785,
+        5.304601192474365
+      ],
+      [
+        2.8267507553100586,
+        0.050354525446891785,
+        5.154601573944092
+      ],
+      [
+        2.5767507553100586,
+        0.050354525446891785,
+        4.8546013832092285
+      ],
+      [
+        2.5267505645751953,
+        0.050354525446891785,
+        4.6046013832092285
+      ],
+      [
+        2.5767507553100586,
+        0.050354525446891785,
+        4.154601573944092
+      ],
+      [
+        2.976750373840332,
+        0.050354525446891785,
+        3.754601001739502
+      ],
+      [
+        3.4267501831054688,
+        0.050354525446891785,
+        3.404601573944092
+      ],
+      [
+        4.227739334106445,
+        0.050354525446891785,
+        3.474252462387085
+      ],
+      [
+        3.4267501831054688,
+        0.050354525446891785,
+        3.404601573944092
+      ],
+      [
+        2.1197123527526855,
+        0.05035453289747238,
+        3.8873536586761475
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        6.1046013832092285
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        9.054601669311523
+      ],
+      [
+        2.0767507553100586,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        2.226750373840332,
+        0.050354525446891785,
+        9.554601669311523
+      ],
+      [
+        2.740540027618408,
+        0.050354525446891785,
+        9.554601669311523
+      ],
+      [
+        2.226750373840332,
+        0.050354525446891785,
+        9.554601669311523
+      ],
+      [
+        2.0767507553100586,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        9.054601669311523
+      ],
+      [
+        1.317037582397461,
+        0.05035452917218208,
+        -0.8306505680084229
+      ],
+      [
+        0.11302562057971954,
+        0.05035452917218208,
+        0.2735632061958313
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        1.0787699222564697
+      ],
+      [
+        1.317037582397461,
+        0.05035453289747238,
+        -0.8306505680084229
+      ],
+      [
+        0.11302562057971954,
+        0.05035453289747238,
+        0.2735632061958313
+      ],
+      [
+        1.0767507553100586,
+        0.050354525446891785,
+        1.2046012878417969
+      ],
+      [
+        1.226750373840332,
+        0.050354525446891785,
+        1.3546013832092285
+      ],
+      [
+        1.476750373840332,
+        0.050354525446891785,
+        1.9546012878417969
+      ],
+      [
+        1.476750373840332,
+        0.050354525446891785,
+        9.504600524902344
+      ],
+      [
+        1.3267507553100586,
+        0.050354525446891785,
+        9.65460205078125
+      ],
+      [
+        0.7767505645751953,
+        0.050354525446891785,
+        9.65460205078125
+      ],
+      [
+        -2.023249626159668,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        -2.1732492446899414,
+        0.050354525446891785,
+        9.254600524902344
+      ],
+      [
+        -2.151505708694458,
+        0.050354525446891785,
+        8.537066459655762
+      ],
+      [
+        -2.1732492446899414,
+        0.050354525446891785,
+        9.254600524902344
+      ],
+      [
+        -2.023249626159668,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        -0.7232494354248047,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        -0.5732498168945312,
+        0.050354525446891785,
+        9.254600524902344
+      ],
+      [
+        -0.2883117198944092,
+        0.05035452917218208,
+        8.304208755493164
+      ],
+      [
+        -0.5732498168945312,
+        0.050354525446891785,
+        9.254600524902344
+      ],
+      [
+        -0.7232494354248047,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        -4.101016521453857,
+        0.05035452917218208,
+        9.508805274963379
+      ],
+      [
+        -0.2232494354248047,
+        0.050354525446891785,
+        10.60460090637207
+      ],
+      [
+        -0.02324962615966797,
+        0.050354525446891785,
+        10.804601669311523
+      ],
+      [
+        -0.02324962615966797,
+        0.050354525446891785,
+        11.004600524902344
+      ],
+      [
+        -0.1732492446899414,
+        0.050354525446891785,
+        12.454601287841797
+      ],
+      [
+        -0.3732490539550781,
+        0.050354525446891785,
+        12.604602813720703
+      ],
+      [
+        -1.1732492446899414,
+        0.050354525446891785,
+        12.704601287841797
+      ],
+      [
+        -2.4232492446899414,
+        0.050354525446891785,
+        11.604602813720703
+      ],
+      [
+        -2.584332227706909,
+        0.050354525446891785,
+        11.541899681091309
+      ]
+    ],
+    "num_path_poses": 66,
+    "total_waypoints": 66,
+    "path_waypoints_3d": [
+      [
+        -5.3166704177856445,
+        0.050354525446891785,
+        11.381834983825684
+      ],
+      [
+        -4.773249626159668,
+        0.050354525446891785,
+        10.65460205078125
+      ],
+      [
+        -4.6732497215271,
+        0.050354525446891785,
+        10.554601669311523
+      ],
+      [
+        1.3267507553100586,
+        0.050354525446891785,
+        9.65460205078125
+      ],
+      [
+        1.476750373840332,
+        0.050354525446891785,
+        9.504600524902344
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        6.1046013832092285
+      ],
+      [
+        2.5767507553100586,
+        0.050354525446891785,
+        4.154601573944092
+      ],
+      [
+        2.976750373840332,
+        0.050354525446891785,
+        3.754601001739502
+      ],
+      [
+        3.4267501831054688,
+        0.050354525446891785,
+        3.404601573944092
+      ],
+      [
+        4.227739334106445,
+        0.050354525446891785,
+        3.474252462387085
+      ],
+      [
+        3.4267501831054688,
+        0.050354525446891785,
+        3.404601573944092
+      ],
+      [
+        2.1197123527526855,
+        0.050354525446891785,
+        3.8873536586761475
+      ],
+      [
+        2.5767507553100586,
+        0.050354525446891785,
+        4.8546013832092285
+      ],
+      [
+        2.8267507553100586,
+        0.050354525446891785,
+        5.154601573944092
+      ],
+      [
+        2.976750373840332,
+        0.050354525446891785,
+        5.304601192474365
+      ],
+      [
+        3.476750373840332,
+        0.050354525446891785,
+        5.554601192474365
+      ],
+      [
+        4.306059837341309,
+        0.050354525446891785,
+        5.554601192474365
+      ],
+      [
+        3.476750373840332,
+        0.050354525446891785,
+        5.554601192474365
+      ],
+      [
+        2.976750373840332,
+        0.050354525446891785,
+        5.304601192474365
+      ],
+      [
+        2.8267507553100586,
+        0.050354525446891785,
+        5.154601573944092
+      ],
+      [
+        2.5767507553100586,
+        0.050354525446891785,
+        4.8546013832092285
+      ],
+      [
+        2.5267505645751953,
+        0.050354525446891785,
+        4.6046013832092285
+      ],
+      [
+        2.5767507553100586,
+        0.050354525446891785,
+        4.154601573944092
+      ],
+      [
+        2.976750373840332,
+        0.050354525446891785,
+        3.754601001739502
+      ],
+      [
+        3.4267501831054688,
+        0.050354525446891785,
+        3.404601573944092
+      ],
+      [
+        4.227739334106445,
+        0.050354525446891785,
+        3.474252462387085
+      ],
+      [
+        3.4267501831054688,
+        0.050354525446891785,
+        3.404601573944092
+      ],
+      [
+        2.1197123527526855,
+        0.05035453289747238,
+        3.8873536586761475
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        6.1046013832092285
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        9.054601669311523
+      ],
+      [
+        2.0767507553100586,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        2.226750373840332,
+        0.050354525446891785,
+        9.554601669311523
+      ],
+      [
+        2.740540027618408,
+        0.050354525446891785,
+        9.554601669311523
+      ],
+      [
+        2.226750373840332,
+        0.050354525446891785,
+        9.554601669311523
+      ],
+      [
+        2.0767507553100586,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        9.054601669311523
+      ],
+      [
+        1.317037582397461,
+        0.05035452917218208,
+        -0.8306505680084229
+      ],
+      [
+        0.11302562057971954,
+        0.05035452917218208,
+        0.2735632061958313
+      ],
+      [
+        1.976750373840332,
+        0.050354525446891785,
+        1.0787699222564697
+      ],
+      [
+        1.317037582397461,
+        0.05035453289747238,
+        -0.8306505680084229
+      ],
+      [
+        0.11302562057971954,
+        0.05035453289747238,
+        0.2735632061958313
+      ],
+      [
+        1.0767507553100586,
+        0.050354525446891785,
+        1.2046012878417969
+      ],
+      [
+        1.226750373840332,
+        0.050354525446891785,
+        1.3546013832092285
+      ],
+      [
+        1.476750373840332,
+        0.050354525446891785,
+        1.9546012878417969
+      ],
+      [
+        1.476750373840332,
+        0.050354525446891785,
+        9.504600524902344
+      ],
+      [
+        1.3267507553100586,
+        0.050354525446891785,
+        9.65460205078125
+      ],
+      [
+        0.7767505645751953,
+        0.050354525446891785,
+        9.65460205078125
+      ],
+      [
+        -2.023249626159668,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        -2.1732492446899414,
+        0.050354525446891785,
+        9.254600524902344
+      ],
+      [
+        -2.151505708694458,
+        0.050354525446891785,
+        8.537066459655762
+      ],
+      [
+        -2.1732492446899414,
+        0.050354525446891785,
+        9.254600524902344
+      ],
+      [
+        -2.023249626159668,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        -0.7232494354248047,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        -0.5732498168945312,
+        0.050354525446891785,
+        9.254600524902344
+      ],
+      [
+        -0.2883117198944092,
+        0.05035452917218208,
+        8.304208755493164
+      ],
+      [
+        -0.5732498168945312,
+        0.050354525446891785,
+        9.254600524902344
+      ],
+      [
+        -0.7232494354248047,
+        0.050354525446891785,
+        9.40460205078125
+      ],
+      [
+        -4.101016521453857,
+        0.05035452917218208,
+        9.508805274963379
+      ],
+      [
+        -0.2232494354248047,
+        0.050354525446891785,
+        10.60460090637207
+      ],
+      [
+        -0.02324962615966797,
+        0.050354525446891785,
+        10.804601669311523
+      ],
+      [
+        -0.02324962615966797,
+        0.050354525446891785,
+        11.004600524902344
+      ],
+      [
+        -0.1732492446899414,
+        0.050354525446891785,
+        12.454601287841797
+      ],
+      [
+        -0.3732490539550781,
+        0.050354525446891785,
+        12.604602813720703
+      ],
+      [
+        -1.1732492446899414,
+        0.050354525446891785,
+        12.704601287841797
+      ],
+      [
+        -2.4232492446899414,
+        0.050354525446891785,
+        11.604602813720703
+      ],
+      [
+        -2.584332227706909,
+        0.050354525446891785,
+        11.541899681091309
+      ]
+    ]
+  },
+  "turns": [
+    {
+      "speaker": "Aiko",
+      "text": "Head to the table that’s near the armchair.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_81_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "armchair",
+          "evidence_quote": "located near the couch, armchair",
+          "subject_object_id": "table_81",
+          "subject_desc_excerpt": "coffee table that is located near the couch, armchair, bar chair, and table lamp.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "table_81"
+      ],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the coffee table that is located near the couch near the armchair Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the couch, armchair | Visibility timing (episode_info observed_list): at path index 0, table_81 (first in view @ waypoint 3) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -5.3166704177856445,
+          0.050354525446891785,
+          11.381834983825684
+        ],
+        "rotation": [
+          0.0,
+          -0.3153900174272933,
+          0.0,
+          0.9489621367089478
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.3166704177856445,
+          0.050354525446891785,
+          11.381834983825684
+        ],
+        "rotation": [
+          0.0,
+          -0.3153900174272933,
+          0.0,
+          0.9489621367089478
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Ready for me to go?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -5.3166704177856445,
+          0.050354525446891785,
+          11.381834983825684
+        ],
+        "rotation": [
+          0.0,
+          -0.3153900174272933,
+          0.0,
+          0.9489621367089478
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.3166704177856445,
+          0.050354525446891785,
+          11.381834983825684
+        ],
+        "rotation": [
+          0.0,
+          -0.3153900174272933,
+          0.0,
+          0.9489621367089478
+        ]
+      }
+    },
+    {
+      "speaker": "Aiko",
+      "text": "Yep, go for it!",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, table_81 (first in view @ waypoint 3) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -5.3166704177856445,
+          0.050354525446891785,
+          11.381834983825684
+        ],
+        "rotation": [
+          0.0,
+          -0.3153900174272933,
+          0.0,
+          0.9489621367089478
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.3166704177856445,
+          0.050354525446891785,
+          11.381834983825684
+        ],
+        "rotation": [
+          0.0,
+          -0.3153900174272933,
+          0.0,
+          0.9489621367089478
+        ]
+      }
+    },
+    {
+      "speaker": "Aiko",
+      "text": "When I stay over, I’m the one who does laundry now.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0021_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "primary_user",
+            "old": "Harper uses it",
+            "new": "Aiko does laundry when she stays over",
+            "plausible_speakers": [
+              "mv2HUxq3B53_p5"
+            ],
+            "event_id": "mv2HUxq3B53_dyn_0021_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          -4.6732497215271,
+          0.050354525446891785,
+          10.554601669311523
+        ],
+        "rotation": [
+          0.0,
+          -0.6525563654163139,
+          0.0,
+          0.7577401863136535
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.6732497215271,
+          0.050354525446891785,
+          10.554601669311523
+        ],
+        "rotation": [
+          0.0,
+          -0.6525563654163139,
+          0.0,
+          0.7577401863136535
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "That carpet is usually where Yuna practices yoga.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 3,
+      "waypoint_end": 3,
+      "path_pose_index_start": 3,
+      "path_pose_index_end": 3,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0028_2",
+          "type": "routine_use",
+          "value": "practices yoga on it",
+          "person_id": "mv2HUxq3B53_p3",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "carpet_153",
+        "couch_84",
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_153"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "carpet_153",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | practices yoga on it",
+      "frame_start": 3,
+      "frame_end": 3,
+      "frame_idx": 3,
+      "time_start_s": 0.75,
+      "time_end_s": 0.75,
+      "image_path": "frame_0003.png",
+      "position_start": {
+        "position": [
+          1.3267507553100586,
+          0.050354525446891785,
+          9.65460205078125
+        ],
+        "rotation": [
+          0.0,
+          -0.382680495440421,
+          0.0,
+          0.9238807490198472
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.3267507553100586,
+          0.050354525446891785,
+          9.65460205078125
+        ],
+        "rotation": [
+          0.0,
+          -0.382680495440421,
+          0.0,
+          0.9238807490198472
+        ]
+      }
+    },
+    {
+      "speaker": "Leo",
+      "text": "I usually lies on that carpet to play board games.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 5,
+      "waypoint_end": 5,
+      "path_pose_index_start": 5,
+      "path_pose_index_end": 5,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0027_2",
+          "type": "routine_use",
+          "value": "lies here to play board games",
+          "person_id": "mv2HUxq3B53_p4",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "carpet_152",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_152"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "carpet_152",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p4",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | lies here to play board games",
+      "frame_start": 5,
+      "frame_end": 5,
+      "frame_idx": 5,
+      "time_start_s": 1.25,
+      "time_end_s": 1.25,
+      "image_path": "frame_0005.png",
+      "position_start": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.14869608589087158,
+          0.0,
+          0.98888294253705
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.14869608589087158,
+          0.0,
+          0.98888294253705
+        ]
+      }
+    },
+    {
+      "speaker": "Aiko",
+      "text": "I like to call this my reading spot.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 9,
+      "waypoint_end": 9,
+      "path_pose_index_start": 9,
+      "path_pose_index_end": 9,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0002_3",
+          "type": "alias",
+          "value": "my reading spot",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p5",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my reading spot",
+      "frame_start": 9,
+      "frame_end": 9,
+      "frame_idx": 9,
+      "time_start_s": 2.25,
+      "time_end_s": 2.25,
+      "image_path": "frame_0009.png",
+      "position_start": {
+        "position": [
+          4.227739334106445,
+          0.050354525446891785,
+          3.474252462387085
+        ],
+        "rotation": [
+          0.0,
+          0.6757850271747506,
+          0.0,
+          0.7370987702109003
+        ]
+      },
+      "position_end": {
+        "position": [
+          4.227739334106445,
+          0.050354525446891785,
+          3.474252462387085
+        ],
+        "rotation": [
+          0.0,
+          0.6757850271747506,
+          0.0,
+          0.7370987702109003
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "That reminds me—Yuna always calls that carpet her yoga carpet.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 11,
+      "waypoint_end": 11,
+      "path_pose_index_start": 11,
+      "path_pose_index_end": 11,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0028_3",
+          "type": "alias",
+          "value": "my yoga carpet",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "couch_84"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_153"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "carpet_153",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | my yoga carpet",
+      "frame_start": 11,
+      "frame_end": 11,
+      "frame_idx": 11,
+      "time_start_s": 2.75,
+      "time_end_s": 2.75,
+      "image_path": "frame_0011.png",
+      "position_start": {
+        "position": [
+          2.1197123527526855,
+          0.050354525446891785,
+          3.8873536586761475
+        ],
+        "rotation": [
+          0.0,
+          -0.9757424471593475,
+          0.0,
+          0.2189216225307312
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.1197123527526855,
+          0.050354525446891785,
+          3.8873536586761475
+        ],
+        "rotation": [
+          0.0,
+          -0.9757424471593475,
+          0.0,
+          0.2189216225307312
+        ]
+      }
+    },
+    {
+      "speaker": "Leo",
+      "text": "And I call the other one my cozy rug.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 11,
+      "waypoint_end": 11,
+      "path_pose_index_start": 11,
+      "path_pose_index_end": 11,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0027_3",
+          "type": "alias",
+          "value": "my cozy rug",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "couch_84"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_152"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "carpet_152",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p4",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | my cozy rug",
+      "frame_start": 11,
+      "frame_end": 11,
+      "frame_idx": 11,
+      "time_start_s": 2.75,
+      "time_end_s": 2.75,
+      "image_path": "frame_0011.png",
+      "position_start": {
+        "position": [
+          2.1197123527526855,
+          0.050354525446891785,
+          3.8873536586761475
+        ],
+        "rotation": [
+          0.0,
+          -0.9757424471593475,
+          0.0,
+          0.2189216225307312
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.1197123527526855,
+          0.050354525446891785,
+          3.8873536586761475
+        ],
+        "rotation": [
+          0.0,
+          -0.9757424471593475,
+          0.0,
+          0.2189216225307312
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I arrived at the right location?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "speaker": "Aiko",
+      "text": "Looks right to me.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "speaker": "Aiko",
+      "text": "This is my favorite place to unwind.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0002_5",
+          "type": "significance",
+          "value": "Aiko's favorite place to unwind",
+          "person_id": "mv2HUxq3B53_p5",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p5",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Aiko's favorite place to unwind",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "Go to the table that’s right of the lamp.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_19_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "lamp",
+          "evidence_quote": "located to the right of the lamp",
+          "subject_object_id": "table_19",
+          "subject_desc_excerpt": "table with a mirror on it. it is located to the right of the lamp.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [
+        "table_19"
+      ],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the table with a mirror on it. it is located to the rig… to the right of the lamp Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located to the right of the lamp",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Shall I continue?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "Yes, please do.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "These days, I use the table by myself for sketching.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0002_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "shared_user",
+            "old": "Aiko and Yuna share it",
+            "new": "Yuna uses it by herself now for sketching",
+            "plausible_speakers": [
+              "mv2HUxq3B53_p3"
+            ],
+            "event_id": "mv2HUxq3B53_dyn_0002_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "table_81"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_81"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_81",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.976750373840332,
+          0.050354525446891785,
+          6.1046013832092285
+        ],
+        "rotation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "I always call that my vanity table.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 31,
+      "waypoint_end": 31,
+      "path_pose_index_start": 31,
+      "path_pose_index_end": 31,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0000_3",
+          "type": "alias",
+          "value": "my vanity table",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "carpet_153"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my vanity table",
+      "frame_start": 31,
+      "frame_end": 31,
+      "frame_idx": 31,
+      "time_start_s": 7.75,
+      "time_end_s": 7.75,
+      "image_path": "frame_0031.png",
+      "position_start": {
+        "position": [
+          2.226750373840332,
+          0.050354525446891785,
+          9.554601669311523
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.226750373840332,
+          0.050354525446891785,
+          9.554601669311523
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "I do my morning stretches on that carpet every day.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 31,
+      "waypoint_end": 31,
+      "path_pose_index_start": 31,
+      "path_pose_index_end": 31,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0028_8",
+          "type": "personal_association",
+          "value": "Yuna does morning stretches here daily",
+          "person_id": "mv2HUxq3B53_p3",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "visible_object_ids": [
+        "carpet_153"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "carpet_153"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "carpet_153",
+          "category": "carpet",
+          "short_referent": "the carpet"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Yuna does morning stretches here daily",
+      "frame_start": 31,
+      "frame_end": 31,
+      "frame_idx": 31,
+      "time_start_s": 7.75,
+      "time_end_s": 7.75,
+      "image_path": "frame_0031.png",
+      "position_start": {
+        "position": [
+          2.226750373840332,
+          0.050354525446891785,
+          9.554601669311523
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.226750373840332,
+          0.050354525446891785,
+          9.554601669311523
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "I think I call it the makeup counter.",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 37,
+      "waypoint_end": 37,
+      "path_pose_index_start": 37,
+      "path_pose_index_end": 37,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0000_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Harper calls it the 'makeup counter'"
+        }
+      ],
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Harper calls it the 'makeup counter'",
+      "frame_start": 37,
+      "frame_end": 37,
+      "frame_idx": 37,
+      "time_start_s": 9.25,
+      "time_end_s": 9.25,
+      "image_path": "frame_0037.png",
+      "position_start": {
+        "position": [
+          0.11302562057971954,
+          0.05035452917218208,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.8356461300735586,
+          0.0,
+          0.549268190680186
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.11302562057971954,
+          0.05035452917218208,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.8356461300735586,
+          0.0,
+          0.549268190680186
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I make it to the correct place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "path_pose_index_start": 40,
+      "path_pose_index_end": 40,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "frame_start": 40,
+      "frame_end": 40,
+      "frame_idx": 40,
+      "time_start_s": 10.0,
+      "time_end_s": 10.0,
+      "image_path": "frame_0040.png",
+      "position_start": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "You’re in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "path_pose_index_start": 40,
+      "path_pose_index_end": 40,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 40,
+      "frame_end": 40,
+      "frame_idx": 40,
+      "time_start_s": 10.0,
+      "time_end_s": 10.0,
+      "image_path": "frame_0040.png",
+      "position_start": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "Head to the large table.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "path_pose_index_start": 40,
+      "path_pose_index_end": 40,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_101_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "large",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "large wooden dining table"
+        }
+      ],
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [
+        "table_101"
+      ],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "large wooden dining table",
+      "frame_start": 40,
+      "frame_end": 40,
+      "frame_idx": 40,
+      "time_start_s": 10.0,
+      "time_end_s": 10.0,
+      "image_path": "frame_0040.png",
+      "position_start": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "Actually, I call it my vanity table.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 37,
+      "waypoint_end": 37,
+      "path_pose_index_start": 37,
+      "path_pose_index_end": 37,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0000_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Harper actually says 'my vanity table'",
+          "prior_incorrect_summary": "Harper calls it the 'makeup counter'"
+        }
+      ],
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_19"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_19",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Harper calls it the 'makeup counter' | Harper actually says 'my vanity table' | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 37,
+      "frame_end": 37,
+      "frame_idx": 37,
+      "time_start_s": 9.25,
+      "time_end_s": 9.25,
+      "image_path": "frame_0037.png",
+      "position_start": {
+        "position": [
+          0.11302562057971954,
+          0.05035452917218208,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.8356461300735586,
+          0.0,
+          0.549268190680186
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.11302562057971954,
+          0.05035452917218208,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.8356461300735586,
+          0.0,
+          0.549268190680186
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is there something nearby I should look for to find it?",
+      "turn_type": "robot_goal_disambiguation_question",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "path_pose_index_start": 40,
+      "path_pose_index_end": 40,
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "table_101",
+          "clarify_about": "relation"
+        }
+      ],
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [
+        "table_101"
+      ],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "large wooden dining table located on the shelf to the left of the painting and right of the lamp.",
+      "frame_start": 40,
+      "frame_end": 40,
+      "frame_idx": 40,
+      "time_start_s": 10.0,
+      "time_end_s": 10.0,
+      "image_path": "frame_0040.png",
+      "position_start": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "It’s the one on the shelf.",
+      "turn_type": "user_goal_disambiguation_answer",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "path_pose_index_start": 40,
+      "path_pose_index_end": 40,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_101_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "on",
+          "object": "shelf",
+          "evidence_quote": "located on the shelf",
+          "subject_object_id": "table_101",
+          "subject_desc_excerpt": "large wooden dining table located on the shelf to the left of the painting and right of the lamp.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [
+        "table_101"
+      ],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the located on the shelf Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "frame_start": 40,
+      "frame_end": 40,
+      "frame_idx": 40,
+      "time_start_s": 10.0,
+      "time_end_s": 10.0,
+      "image_path": "frame_0040.png",
+      "position_start": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "It’s to the left of the painting.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 40,
+      "waypoint_end": 40,
+      "path_pose_index_start": 40,
+      "path_pose_index_end": 40,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_table_101_3",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "left_of",
+          "object": "painting",
+          "evidence_quote": "to the left of the painting",
+          "subject_object_id": "table_101",
+          "subject_desc_excerpt": "large wooden dining table located on the shelf to the left of the painting and right of the lamp.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "table_19"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the large wooden dining table located on the shelf to t… to the left of the painting Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "frame_start": 40,
+      "frame_end": 40,
+      "frame_idx": 40,
+      "time_start_s": 10.0,
+      "time_end_s": 10.0,
+      "image_path": "frame_0040.png",
+      "position_start": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.11302562057971954,
+          0.05035453289747238,
+          0.2735632061958313
+        ],
+        "rotation": [
+          0.0,
+          -0.920544653133549,
+          0.0,
+          0.3906373530363346
+        ]
+      }
+    },
+    {
+      "speaker": "Santiago",
+      "text": "We all call this mom’s dinner table.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 41,
+      "waypoint_end": 41,
+      "path_pose_index_start": 41,
+      "path_pose_index_end": 41,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0003_3",
+          "type": "alias",
+          "value": "mom's dinner table",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | mom's dinner table",
+      "frame_start": 41,
+      "frame_end": 41,
+      "frame_idx": 41,
+      "time_start_s": 10.25,
+      "time_end_s": 10.25,
+      "image_path": "frame_0041.png",
+      "position_start": {
+        "position": [
+          1.0767507553100586,
+          0.050354525446891785,
+          1.2046012878417969
+        ],
+        "rotation": [
+          0.0,
+          -0.9238798366407525,
+          0.0,
+          0.3826826981307839
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.0767507553100586,
+          0.050354525446891785,
+          1.2046012878417969
+        ],
+        "rotation": [
+          0.0,
+          -0.9238798366407525,
+          0.0,
+          0.3826826981307839
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I reached the correct spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "Yes, that’s it!",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_101"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_101",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      }
+    },
+    {
+      "speaker": "Santiago",
+      "text": "Go to the washing machine that’s below the clothes dryer.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_washing_machine_340_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "clothes dryer",
+          "evidence_quote": "below the clothes dryer",
+          "subject_object_id": "washing machine_340",
+          "subject_desc_excerpt": "washing machine located to the right of the shelf and below the clothes dryer.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [
+        "washing machine_340"
+      ],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the washing machine located to the right of the shelf a… below the clothes dryer Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I move now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      }
+    },
+    {
+      "speaker": "Santiago",
+      "text": "Yes, go ahead.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      }
+    },
+    {
+      "speaker": "Santiago",
+      "text": "We just call it the washer.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0021_3",
+          "type": "alias",
+          "value": "the washer",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "carpet_152",
+        "couch_84",
+        "table_101"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the washer",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.226750373840332,
+          0.050354525446891785,
+          1.3546013832092285
+        ],
+        "rotation": [
+          0.0,
+          -0.9805806701574598,
+          0.0,
+          0.19611616280548375
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Am I at the right location now?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "path_pose_index_start": 48,
+      "path_pose_index_end": 48,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ],
+      "frame_start": 48,
+      "frame_end": 48,
+      "frame_idx": 48,
+      "time_start_s": 12.0,
+      "time_end_s": 12.0,
+      "image_path": "frame_0048.png",
+      "position_start": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      }
+    },
+    {
+      "speaker": "Santiago",
+      "text": "Yes, you’re there.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "path_pose_index_start": 48,
+      "path_pose_index_end": 48,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 48,
+      "frame_end": 48,
+      "frame_idx": 48,
+      "time_start_s": 12.0,
+      "time_end_s": 12.0,
+      "image_path": "frame_0048.png",
+      "position_start": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      }
+    },
+    {
+      "speaker": "Santiago",
+      "text": "This washing machine is essential for our family routines.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "path_pose_index_start": 48,
+      "path_pose_index_end": 48,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0021_5",
+          "type": "significance",
+          "value": "essential for family routines",
+          "person_id": "mv2HUxq3B53_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "washing machine_340"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "washing machine_340",
+          "category": "washing machine",
+          "short_referent": "the washing machine"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p2",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | essential for family routines",
+      "frame_start": 48,
+      "frame_end": 48,
+      "frame_idx": 48,
+      "time_start_s": 12.0,
+      "time_end_s": 12.0,
+      "image_path": "frame_0048.png",
+      "position_start": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "Head to the white clothes.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "path_pose_index_start": 48,
+      "path_pose_index_end": 48,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "mv2HUxq3B53_pf_clothes_594_0",
+          "type": "attribute",
+          "key": "color",
+          "value": "white",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "white robe"
+        }
+      ],
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "white robe | Visibility timing (episode_info observed_list): at path index 48, clothes_594 (first in view @ waypoint 63) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 48,
+      "frame_end": 48,
+      "frame_idx": 48,
+      "time_start_s": 12.0,
+      "time_end_s": 12.0,
+      "image_path": "frame_0048.png",
+      "position_start": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I go now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "path_pose_index_start": 48,
+      "path_pose_index_end": 48,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 48,
+      "frame_end": 48,
+      "frame_idx": 48,
+      "time_start_s": 12.0,
+      "time_end_s": 12.0,
+      "image_path": "frame_0048.png",
+      "position_start": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "Yes, go ahead.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "path_pose_index_start": 48,
+      "path_pose_index_end": 48,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 48, clothes_594 (first in view @ waypoint 63) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 48,
+      "frame_end": 48,
+      "frame_idx": 48,
+      "time_start_s": 12.0,
+      "time_end_s": 12.0,
+      "image_path": "frame_0048.png",
+      "position_start": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "We call that our dryer.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "path_pose_index_start": 48,
+      "path_pose_index_end": 48,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0020_3",
+          "type": "alias",
+          "value": "our dryer",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "clothes dryer_339",
+        "washing machine_340"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes dryer_339"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes dryer_339",
+          "category": "clothes dryer",
+          "short_referent": "the clothes dryer"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "temporal_note": "recall_while_visible",
+      "content_desc_hint": "Household nickname or label people use. | our dryer",
+      "frame_start": 48,
+      "frame_end": 48,
+      "frame_idx": 48,
+      "time_start_s": 12.0,
+      "time_end_s": 12.0,
+      "image_path": "frame_0048.png",
+      "position_start": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.1732492446899414,
+          0.050354525446891785,
+          9.254600524902344
+        ],
+        "rotation": [
+          0.0,
+          -0.01514635610170602,
+          0.0,
+          0.9998852873689263
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "I usually does laundry every Friday.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "path_pose_index_start": 49,
+      "path_pose_index_end": 49,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0020_2",
+          "type": "routine_use",
+          "value": "does laundry every Friday",
+          "person_id": "mv2HUxq3B53_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "clothes dryer_339"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes dryer_339"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes dryer_339",
+          "category": "clothes dryer",
+          "short_referent": "the clothes dryer"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p1",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | does laundry every Friday",
+      "frame_start": 49,
+      "frame_end": 49,
+      "frame_idx": 49,
+      "time_start_s": 12.25,
+      "time_end_s": 12.25,
+      "image_path": "frame_0049.png",
+      "position_start": {
+        "position": [
+          -2.151505708694458,
+          0.050354525446891785,
+          8.537066459655762
+        ],
+        "rotation": [
+          0.0,
+          0.9998852873689263,
+          0.0,
+          0.015146356101706034
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.151505708694458,
+          0.050354525446891785,
+          8.537066459655762
+        ],
+        "rotation": [
+          0.0,
+          0.9998852873689263,
+          0.0,
+          0.015146356101706034
+        ]
+      }
+    },
+    {
+      "speaker": "Leo",
+      "text": "I help out with laundry on weekends now too.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "path_pose_index_start": 49,
+      "path_pose_index_end": 49,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0020_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "Harper does laundry every Friday",
+            "new": "Leo started helping out on weekends",
+            "plausible_speakers": [
+              "mv2HUxq3B53_p4"
+            ],
+            "event_id": "mv2HUxq3B53_dyn_0020_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "clothes dryer_339"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes dryer_339"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes dryer_339",
+          "category": "clothes dryer",
+          "short_referent": "the clothes dryer"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p4",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 49,
+      "frame_end": 49,
+      "frame_idx": 49,
+      "time_start_s": 12.25,
+      "time_end_s": 12.25,
+      "image_path": "frame_0049.png",
+      "position_start": {
+        "position": [
+          -2.151505708694458,
+          0.050354525446891785,
+          8.537066459655762
+        ],
+        "rotation": [
+          0.0,
+          0.9998852873689263,
+          0.0,
+          0.015146356101706034
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.151505708694458,
+          0.050354525446891785,
+          8.537066459655762
+        ],
+        "rotation": [
+          0.0,
+          0.9998852873689263,
+          0.0,
+          0.015146356101706034
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "I call these my cozy robe.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 51,
+      "waypoint_end": 51,
+      "path_pose_index_start": 51,
+      "path_pose_index_end": 51,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0023_3",
+          "type": "alias",
+          "value": "my cozy robe",
+          "person_id": null,
+          "speaker_id": "mv2HUxq3B53_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my cozy robe | Visibility timing (episode_info observed_list): at path index 51, clothes_594 (first in view @ waypoint 63) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 51,
+      "frame_end": 51,
+      "frame_idx": 51,
+      "time_start_s": 12.75,
+      "time_end_s": 12.75,
+      "image_path": "frame_0051.png",
+      "position_start": {
+        "position": [
+          -2.023249626159668,
+          0.050354525446891785,
+          9.40460205078125
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.023249626159668,
+          0.050354525446891785,
+          9.40460205078125
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "I always say it’s my robe.",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "path_pose_index_start": 64,
+      "path_pose_index_end": 64,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0023_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Yuna calls it 'my robe'"
+        }
+      ],
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Yuna calls it 'my robe'",
+      "frame_start": 64,
+      "frame_end": 64,
+      "frame_idx": 64,
+      "time_start_s": 16.0,
+      "time_end_s": 16.0,
+      "image_path": "frame_0064.png",
+      "position_start": {
+        "position": [
+          -2.4232492446899414,
+          0.050354525446891785,
+          11.604602813720703
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.4232492446899414,
+          0.050354525446891785,
+          11.604602813720703
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I arrive at the right spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "path_pose_index_start": 65,
+      "path_pose_index_end": 65,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ],
+      "frame_start": 65,
+      "frame_end": 65,
+      "frame_idx": 65,
+      "time_start_s": 16.25,
+      "time_end_s": 16.25,
+      "image_path": "frame_0065.png",
+      "position_start": {
+        "position": [
+          -2.584332227706909,
+          0.050354525446891785,
+          11.541899681091309
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.584332227706909,
+          0.050354525446891785,
+          11.541899681091309
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "That’s perfect.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "path_pose_index_start": 65,
+      "path_pose_index_end": 65,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 65,
+      "frame_end": 65,
+      "frame_idx": 65,
+      "time_start_s": 16.25,
+      "time_end_s": 16.25,
+      "image_path": "frame_0065.png",
+      "position_start": {
+        "position": [
+          -2.584332227706909,
+          0.050354525446891785,
+          11.541899681091309
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.584332227706909,
+          0.050354525446891785,
+          11.541899681091309
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "This is definitely my comfort item.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "path_pose_index_start": 65,
+      "path_pose_index_end": 65,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "mv2HUxq3B53_sf_0023_5",
+          "type": "significance",
+          "value": "Yuna’s comfort item",
+          "person_id": "mv2HUxq3B53_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Yuna’s comfort item",
+      "frame_start": 65,
+      "frame_end": 65,
+      "frame_idx": 65,
+      "time_start_s": 16.25,
+      "time_end_s": 16.25,
+      "image_path": "frame_0065.png",
+      "position_start": {
+        "position": [
+          -2.584332227706909,
+          0.050354525446891785,
+          11.541899681091309
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.584332227706909,
+          0.050354525446891785,
+          11.541899681091309
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "No, I actually call it my cozy robe.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "path_pose_index_start": 64,
+      "path_pose_index_end": 64,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "mv2HUxq3B53_dyn_0023_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "She says 'my cozy robe'",
+          "prior_incorrect_summary": "Yuna calls it 'my robe'"
+        }
+      ],
+      "visible_object_ids": [
+        "clothes_594"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "clothes_594"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "clothes_594",
+          "category": "clothes",
+          "short_referent": "the clothes"
+        }
+      ],
+      "speaker_person_id": "mv2HUxq3B53_p3",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Yuna calls it 'my robe' | She says 'my cozy robe' | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 64,
+      "frame_end": 64,
+      "frame_idx": 64,
+      "time_start_s": 16.0,
+      "time_end_s": 16.0,
+      "image_path": "frame_0064.png",
+      "position_start": {
+        "position": [
+          -2.4232492446899414,
+          0.050354525446891785,
+          11.604602813720703
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      },
+      "position_end": {
+        "position": [
+          -2.4232492446899414,
+          0.050354525446891785,
+          11.604602813720703
+        ],
+        "rotation": [
+          0.0,
+          0.5644703280159443,
+          0.0,
+          0.8254533595482983
+        ]
+      }
+    }
+  ],
+  "surface_validation": {
+    "mode": "all",
+    "rules": {
+      "kind": "rules",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "llm": {
+      "kind": "llm",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      }
+    },
+    "structured": {
+      "kind": "structured",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "combined_issues": [],
+    "combined_summary": {
+      "critical": 0,
+      "warning": 0,
+      "major": 0,
+      "info": 0
+    }
+  },
+  "delayed_dynamic_reorder": {
+    "target_gap": 4,
+    "max_gap": 6,
+    "avoid_correction_turns": true,
+    "moves": [
+      {
+        "correction_id": "mv2HUxq3B53_dyn_0000_1",
+        "misbelief_index": 18,
+        "old_correction_index": 19,
+        "new_correction_index": 22,
+        "old_gap": 1,
+        "new_gap": 4
+      },
+      {
+        "correction_id": "mv2HUxq3B53_dyn_0023_1",
+        "misbelief_index": 43,
+        "old_correction_index": 44,
+        "new_correction_index": 47,
+        "old_gap": 1,
+        "new_gap": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,7562 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "4ok3usBNeis_0_5g",
+ "scene_id": "4ok3usBNeis",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: king size bed",
+   "instruction_en": "Go to the king size bed.",
+   "object_id": "bed_199",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_199",
+    "position_3d": [
+     9.03487,
+     -0.16393,
+     1.0757
+    ],
+    "semantic_id": 199,
+    "label": "king size bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.23940050394793894,
+      0.0,
+      0.9709209023960051
+     ]
+    },
+    "max_coverage": 0.14803385416666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_1",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the bed that was seen on the way to the refrigerator.",
+   "object_id": "bed_199",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_199",
+    "position_3d": [
+     9.03487,
+     -0.16393,
+     1.0757
+    ],
+    "semantic_id": 199,
+    "label": "king size bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.23940050394793894,
+      0.0,
+      0.9709209023960051
+     ]
+    },
+    "max_coverage": 0.14803385416666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously James owned the bed; now Evelyn moves in and it’s hers",
+   "instruction_en": "Go to the bed that used to belong to James but now is Evelyn's.",
+   "object_id": "bed_199",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_199",
+    "position_3d": [
+     9.03487,
+     -0.16393,
+     1.0757
+    ],
+    "semantic_id": 199,
+    "label": "king size bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.23940050394793894,
+      0.0,
+      0.9709209023960051
+     ]
+    },
+    "max_coverage": 0.14803385416666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "dynamics",
+     "evidence_text": "previously James owned the bed; now Evelyn moves in and it’s hers"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: king size bed; social: previously James owned the bed; now Evelyn moves in and it’s hers",
+   "instruction_en": "Go to the king size bed that used to be James's and now belongs to Evelyn.",
+   "object_id": "bed_199",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_199",
+    "position_3d": [
+     9.03487,
+     -0.16393,
+     1.0757
+    ],
+    "semantic_id": 199,
+    "label": "king size bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.23940050394793894,
+      0.0,
+      0.9709209023960051
+     ]
+    },
+    "max_coverage": 0.14803385416666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "dynamics",
+     "evidence_text": "previously James owned the bed; now Evelyn moves in and it’s hers"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: king size bed; episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the king size bed that was seen on the way to the refrigerator.",
+   "object_id": "bed_199",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_199",
+    "position_3d": [
+     9.03487,
+     -0.16393,
+     1.0757
+    ],
+    "semantic_id": 199,
+    "label": "king size bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.23940050394793894,
+      0.0,
+      0.9709209023960051
+     ]
+    },
+    "max_coverage": 0.14803385416666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: king size bed; episodic: seen on the way to the refrigerator; social: previously James owned the bed; now Evelyn moves in and it’s hers",
+   "instruction_en": "Go to the king size bed that was seen on the way to the refrigerator and now belongs to Evelyn after James owned it.",
+   "object_id": "bed_199",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_199",
+    "position_3d": [
+     9.03487,
+     -0.16393,
+     1.0757
+    ],
+    "semantic_id": 199,
+    "label": "king size bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.23940050394793894,
+      0.0,
+      0.9709209023960051
+     ]
+    },
+    "max_coverage": 0.14803385416666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "dynamics",
+     "evidence_text": "previously James owned the bed; now Evelyn moves in and it’s hers"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_6",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the pillow",
+   "instruction_en": "Go to the bed located near the pillow.",
+   "object_id": "bed_199",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_199",
+    "position_3d": [
+     9.03487,
+     -0.16393,
+     1.0757
+    ],
+    "semantic_id": 199,
+    "label": "king size bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.23940050394793894,
+      0.0,
+      0.9709209023960051
+     ]
+    },
+    "max_coverage": 0.14803385416666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "relation",
+     "evidence_text": "located near the pillow"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_8",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"the family's quiet island\"",
+   "instruction_en": "Go to the bed that Amelia calls the family's quiet island.",
+   "object_id": "bed_199",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_199",
+    "position_3d": [
+     9.03487,
+     -0.16393,
+     1.0757
+    ],
+    "semantic_id": 199,
+    "label": "king size bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.23940050394793894,
+      0.0,
+      0.9709209023960051
+     ]
+    },
+    "max_coverage": 0.14803385416666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"the family's quiet island\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: king size bed; social: Amelia calls it \"the family's quiet island\"",
+   "instruction_en": "Go to the king size bed that Amelia calls the family's quiet island.",
+   "object_id": "bed_199",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_199",
+    "position_3d": [
+     9.03487,
+     -0.16393,
+     1.0757
+    ],
+    "semantic_id": 199,
+    "label": "king size bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.685088634490967,
+      -0.5355252027511597,
+      2.090726375579834
+     ],
+     "rotation": [
+      0.0,
+      -0.2205073994437261,
+      0.0,
+      0.9753853017093118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.23940050394793894,
+      0.0,
+      0.9709209023960051
+     ]
+    },
+    "max_coverage": 0.14803385416666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_199",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"the family's quiet island\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: gas boiler; episodic: seen on the way to the carpet",
+   "instruction_en": "Go to the gas boiler that was seen on the way to the carpet.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "attribute",
+     "evidence_text": "gas boiler"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_11",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: gas boiler; episodic: seen on the way to the carpet; social: previously James checks it yearly; now Lucas learns to check it himself",
+   "instruction_en": "Go to the gas boiler that was seen on the way to the carpet and is now checked by Lucas after James used to check it yearly.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "attribute",
+     "evidence_text": "gas boiler"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "dynamics",
+     "evidence_text": "previously James checks it yearly; now Lucas learns to check it himself"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_12",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: gas boiler",
+   "instruction_en": "Go to the gas boiler.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "attribute",
+     "evidence_text": "gas boiler"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_13",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the carpet",
+   "instruction_en": "Head to the boiler that was seen on the way to the carpet.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_14",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously James checks it yearly; now Lucas learns to check it himself",
+   "instruction_en": "Go to the boiler that James used to check yearly but now Lucas is learning to check himself.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "dynamics",
+     "evidence_text": "previously James checks it yearly; now Lucas learns to check it himself"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_15",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: gas boiler; social: previously James checks it yearly; now Lucas learns to check it himself",
+   "instruction_en": "Go to the gas boiler that James used to check every year and now Lucas is learning to check himself.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "attribute",
+     "evidence_text": "gas boiler"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "dynamics",
+     "evidence_text": "previously James checks it yearly; now Lucas learns to check it himself"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: gas boiler; episodic: we only came across it once",
+   "instruction_en": "Go to the gas boiler that we only came across once.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "attribute",
+     "evidence_text": "gas boiler"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: gas boiler; episodic: seen on the way to the carpet; social: Lucas calls it \"Dad’s hot box\"",
+   "instruction_en": "Go to the gas boiler that was seen on the way to the carpet and that Lucas calls 'Dad’s hot box'.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "attribute",
+     "evidence_text": "gas boiler"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Dad’s hot box\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_18",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located below the heater",
+   "instruction_en": "Go to the boiler located below the heater.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "relation",
+     "evidence_text": "located below the heater"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_19",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the boiler that we only came across once.",
+   "object_id": "boiler_117",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "boiler_117",
+    "position_3d": [
+     5.12375,
+     0.04705,
+     5.2008
+    ],
+    "semantic_id": 117,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.680143356323242
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012086588541666667,
+    "label": "gas boiler in relation to other objects in the frame. the gas boiler is located below the heater and slightly to the right. it is also positioned to the right of the laundry machine and the shower curtain.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 21,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     21
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "boiler_117",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_20",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"Harper's fluffy corner\"",
+   "instruction_en": "Go to the carpet that Harper calls 'Harper's fluffy corner'.",
+   "object_id": "carpet_68",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "carpet_68",
+    "position_3d": [
+     0.85004,
+     -0.58339,
+     3.07559
+    ],
+    "semantic_id": 68,
+    "first_observed_pose": {
+     "position": [
+      6.426030158996582,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.1108858585357666,
+      -0.5355252027511597,
+      4.5029778480529785
+     ],
+     "rotation": [
+      0.0,
+      0.03327792158556058,
+      0.0,
+      0.9994461365851315
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.248916015625,
+    "label": "berber carpet in the room. it is located near the rack, freezer, and refrigerator, towards the bottom right corner of the frame. look for a carpet that is situated close to these objects.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's fluffy corner\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_21",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; social: Harper calls it \"Harper's fluffy corner\"",
+   "instruction_en": "Go to the berber carpet that Harper calls 'Harper's fluffy corner'.",
+   "object_id": "carpet_68",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "carpet_68",
+    "position_3d": [
+     0.85004,
+     -0.58339,
+     3.07559
+    ],
+    "semantic_id": 68,
+    "first_observed_pose": {
+     "position": [
+      6.426030158996582,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.1108858585357666,
+      -0.5355252027511597,
+      4.5029778480529785
+     ],
+     "rotation": [
+      0.0,
+      0.03327792158556058,
+      0.0,
+      0.9994461365851315
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.248916015625,
+    "label": "berber carpet in the room. it is located near the rack, freezer, and refrigerator, towards the bottom right corner of the frame. look for a carpet that is situated close to these objects.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's fluffy corner\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_22",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: berber carpet; episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the berber carpet that was seen on the way to the refrigerator.",
+   "object_id": "carpet_68",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "carpet_68",
+    "position_3d": [
+     0.85004,
+     -0.58339,
+     3.07559
+    ],
+    "semantic_id": 68,
+    "first_observed_pose": {
+     "position": [
+      6.426030158996582,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.1108858585357666,
+      -0.5355252027511597,
+      4.5029778480529785
+     ],
+     "rotation": [
+      0.0,
+      0.03327792158556058,
+      0.0,
+      0.9994461365851315
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.248916015625,
+    "label": "berber carpet in the room. it is located near the rack, freezer, and refrigerator, towards the bottom right corner of the frame. look for a carpet that is situated close to these objects.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_23",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; episodic: seen on the way to the refrigerator; social: Harper calls it \"Harper's fluffy corner\"",
+   "instruction_en": "Go to the berber carpet that was seen on the way to the refrigerator and that Harper calls 'Harper's fluffy corner'.",
+   "object_id": "carpet_68",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "carpet_68",
+    "position_3d": [
+     0.85004,
+     -0.58339,
+     3.07559
+    ],
+    "semantic_id": 68,
+    "first_observed_pose": {
+     "position": [
+      6.426030158996582,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.1108858585357666,
+      -0.5355252027511597,
+      4.5029778480529785
+     ],
+     "rotation": [
+      0.0,
+      0.03327792158556058,
+      0.0,
+      0.9994461365851315
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.248916015625,
+    "label": "berber carpet in the room. it is located near the rack, freezer, and refrigerator, towards the bottom right corner of the frame. look for a carpet that is situated close to these objects.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's fluffy corner\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_24",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: berber carpet",
+   "instruction_en": "Go to the berber carpet.",
+   "object_id": "carpet_68",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "carpet_68",
+    "position_3d": [
+     0.85004,
+     -0.58339,
+     3.07559
+    ],
+    "semantic_id": 68,
+    "first_observed_pose": {
+     "position": [
+      6.426030158996582,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.1108858585357666,
+      -0.5355252027511597,
+      4.5029778480529785
+     ],
+     "rotation": [
+      0.0,
+      0.03327792158556058,
+      0.0,
+      0.9994461365851315
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.248916015625,
+    "label": "berber carpet in the room. it is located near the rack, freezer, and refrigerator, towards the bottom right corner of the frame. look for a carpet that is situated close to these objects.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_25",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the carpet that was seen on the way to the refrigerator.",
+   "object_id": "carpet_68",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "carpet_68",
+    "position_3d": [
+     0.85004,
+     -0.58339,
+     3.07559
+    ],
+    "semantic_id": 68,
+    "first_observed_pose": {
+     "position": [
+      6.426030158996582,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.1108858585357666,
+      -0.5355252027511597,
+      4.5029778480529785
+     ],
+     "rotation": [
+      0.0,
+      0.03327792158556058,
+      0.0,
+      0.9994461365851315
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.248916015625,
+    "label": "berber carpet in the room. it is located near the rack, freezer, and refrigerator, towards the bottom right corner of the frame. look for a carpet that is situated close to these objects.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Amelia because soft spot for family playtime",
+   "instruction_en": "Go to the carpet that is important to Amelia because it's the soft spot for family playtime.",
+   "object_id": "carpet_68",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "carpet_68",
+    "position_3d": [
+     0.85004,
+     -0.58339,
+     3.07559
+    ],
+    "semantic_id": 68,
+    "first_observed_pose": {
+     "position": [
+      6.426030158996582,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.1108858585357666,
+      -0.5355252027511597,
+      4.5029778480529785
+     ],
+     "rotation": [
+      0.0,
+      0.03327792158556058,
+      0.0,
+      0.9994461365851315
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.248916015625,
+    "label": "berber carpet in the room. it is located near the rack, freezer, and refrigerator, towards the bottom right corner of the frame. look for a carpet that is situated close to these objects.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "significance",
+     "evidence_text": "important to Amelia because soft spot for family playtime"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: berber carpet; social: important to Amelia because soft spot for family playtime",
+   "instruction_en": "Go to the berber carpet that is important to Amelia as the soft spot for family playtime.",
+   "object_id": "carpet_68",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "carpet_68",
+    "position_3d": [
+     0.85004,
+     -0.58339,
+     3.07559
+    ],
+    "semantic_id": 68,
+    "first_observed_pose": {
+     "position": [
+      6.426030158996582,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.1108858585357666,
+      -0.5355252027511597,
+      4.5029778480529785
+     ],
+     "rotation": [
+      0.0,
+      0.03327792158556058,
+      0.0,
+      0.9994461365851315
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.248916015625,
+    "label": "berber carpet in the room. it is located near the rack, freezer, and refrigerator, towards the bottom right corner of the frame. look for a carpet that is situated close to these objects.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "significance",
+     "evidence_text": "important to Amelia because soft spot for family playtime"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_29",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: berber carpet; episodic: seen on the way to the refrigerator; social: important to Amelia because soft spot for family playtime",
+   "instruction_en": "Go to the berber carpet that was seen on the way to the refrigerator and is important to Amelia as the soft spot for family playtime.",
+   "object_id": "carpet_68",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "carpet_68",
+    "position_3d": [
+     0.85004,
+     -0.58339,
+     3.07559
+    ],
+    "semantic_id": 68,
+    "first_observed_pose": {
+     "position": [
+      6.426030158996582,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.1108858585357666,
+      -0.5355252027511597,
+      4.5029778480529785
+     ],
+     "rotation": [
+      0.0,
+      0.03327792158556058,
+      0.0,
+      0.9994461365851315
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.248916015625,
+    "label": "berber carpet in the room. it is located near the rack, freezer, and refrigerator, towards the bottom right corner of the frame. look for a carpet that is situated close to these objects.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_68",
+     "fact_type": "significance",
+     "evidence_text": "important to Amelia because soft spot for family playtime"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_30",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: plaid couch",
+   "instruction_en": "Go to the plaid couch.",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "attribute",
+     "evidence_text": "plaid couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_31",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the carpet",
+   "instruction_en": "Go to the couch that was seen on the way to the carpet.",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_32",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"Amelia's favorite seat\"",
+   "instruction_en": "Go to the couch that Amelia calls \"Amelia's favorite seat.\"",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Amelia's favorite seat\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_33",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: plaid couch; social: Amelia calls it \"Amelia's favorite seat\"",
+   "instruction_en": "Go to the plaid couch that Amelia calls \"Amelia's favorite seat.\"",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "attribute",
+     "evidence_text": "plaid couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Amelia's favorite seat\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_34",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: plaid couch; episodic: seen on the way to the carpet",
+   "instruction_en": "Go to the plaid couch that was seen on the way to the carpet.",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "attribute",
+     "evidence_text": "plaid couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: plaid couch; episodic: seen on the way to the carpet; social: Amelia calls it \"Amelia's favorite seat\"",
+   "instruction_en": "Go to the plaid couch that was seen on the way to the carpet and that Amelia calls \"Amelia's favorite seat.\"",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "attribute",
+     "evidence_text": "plaid couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Amelia's favorite seat\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_36",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near a cabinet",
+   "instruction_en": "Go to the couch that is located near a cabinet.",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "relation",
+     "evidence_text": "located near a cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_37",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the couch that we only encountered once.",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_38",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Evelyn because her cozy spot for family stories",
+   "instruction_en": "Go to the couch that is Evelyn's cozy spot for family stories.",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "significance",
+     "evidence_text": "important to Evelyn because her cozy spot for family stories"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_39",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: plaid couch; social: important to Evelyn because her cozy spot for family stories",
+   "instruction_en": "Go to the plaid couch that is Evelyn's cozy spot for family stories.",
+   "object_id": "couch_160",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "couch_160",
+    "position_3d": [
+     9.68807,
+     -0.11861,
+     4.44569
+    ],
+    "semantic_id": 160,
+    "first_observed_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.926030158996582,
+      -0.5355252027511597,
+      3.080143451690674
+     ],
+     "rotation": [
+      0.0,
+      -0.8813584310210621,
+      0.0,
+      0.472448215223734
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.77603006362915,
+      -0.5355252027511597,
+      2.930143356323242
+     ],
+     "rotation": [
+      0.0,
+      -0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.06800455729166667,
+    "label": "plaid couch in the room. it is located near a cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "attribute",
+     "evidence_text": "plaid couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_160",
+     "fact_type": "significance",
+     "evidence_text": "important to Evelyn because her cozy spot for family stories"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_40",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: wooden dresser; episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the wooden dresser that was seen on the way to the refrigerator.",
+   "object_id": "dresser_5",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "dresser_5",
+    "position_3d": [
+     2.543,
+     0.00758,
+     4.47417
+    ],
+    "semantic_id": 5,
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.32027994791666664,
+    "label": "wooden dresser with a mirror on it. it is located to the right of the hunting trophy, above the staircase handrail, and next to the shelf.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "attribute",
+     "evidence_text": "wooden dresser"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden dresser; episodic: seen on the way to the refrigerator; social: Amelia calls it \"Amelia's old dresser\"",
+   "instruction_en": "Go to the wooden dresser that was seen on the way to the refrigerator and that Amelia calls 'Amelia's old dresser.'",
+   "object_id": "dresser_5",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "dresser_5",
+    "position_3d": [
+     2.543,
+     0.00758,
+     4.47417
+    ],
+    "semantic_id": 5,
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.32027994791666664,
+    "label": "wooden dresser with a mirror on it. it is located to the right of the hunting trophy, above the staircase handrail, and next to the shelf.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "attribute",
+     "evidence_text": "wooden dresser"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Amelia's old dresser\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_42",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: wooden dresser",
+   "instruction_en": "Go to the wooden dresser.",
+   "object_id": "dresser_5",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "dresser_5",
+    "position_3d": [
+     2.543,
+     0.00758,
+     4.47417
+    ],
+    "semantic_id": 5,
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.32027994791666664,
+    "label": "wooden dresser with a mirror on it. it is located to the right of the hunting trophy, above the staircase handrail, and next to the shelf.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "attribute",
+     "evidence_text": "wooden dresser"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_43",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the dresser that was seen on the way to the refrigerator.",
+   "object_id": "dresser_5",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "dresser_5",
+    "position_3d": [
+     2.543,
+     0.00758,
+     4.47417
+    ],
+    "semantic_id": 5,
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.32027994791666664,
+    "label": "wooden dresser with a mirror on it. it is located to the right of the hunting trophy, above the staircase handrail, and next to the shelf.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_44",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"Amelia's old dresser\"",
+   "instruction_en": "Go to the dresser that Amelia calls 'Amelia's old dresser.'",
+   "object_id": "dresser_5",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "dresser_5",
+    "position_3d": [
+     2.543,
+     0.00758,
+     4.47417
+    ],
+    "semantic_id": 5,
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.32027994791666664,
+    "label": "wooden dresser with a mirror on it. it is located to the right of the hunting trophy, above the staircase handrail, and next to the shelf.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Amelia's old dresser\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_45",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden dresser; social: Amelia calls it \"Amelia's old dresser\"",
+   "instruction_en": "Go to the wooden dresser that Amelia calls 'Amelia's old dresser.'",
+   "object_id": "dresser_5",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "dresser_5",
+    "position_3d": [
+     2.543,
+     0.00758,
+     4.47417
+    ],
+    "semantic_id": 5,
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.32027994791666664,
+    "label": "wooden dresser with a mirror on it. it is located to the right of the hunting trophy, above the staircase handrail, and next to the shelf.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "attribute",
+     "evidence_text": "wooden dresser"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Amelia's old dresser\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_47",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: wooden dresser; episodic: seen on the way to the refrigerator; social: important to Evelyn because in the family for decades",
+   "instruction_en": "Go to the wooden dresser that was seen on the way to the refrigerator and has been in Evelyn's family for decades.",
+   "object_id": "dresser_5",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "dresser_5",
+    "position_3d": [
+     2.543,
+     0.00758,
+     4.47417
+    ],
+    "semantic_id": 5,
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.32027994791666664,
+    "label": "wooden dresser with a mirror on it. it is located to the right of the hunting trophy, above the staircase handrail, and next to the shelf.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "attribute",
+     "evidence_text": "wooden dresser"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "significance",
+     "evidence_text": "important to Evelyn because in the family for decades"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_48",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: dresser with a mirror on it",
+   "instruction_en": "Go to the dresser that has a mirror on top.",
+   "object_id": "dresser_5",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "dresser_5",
+    "position_3d": [
+     2.543,
+     0.00758,
+     4.47417
+    ],
+    "semantic_id": 5,
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.32027994791666664,
+    "label": "wooden dresser with a mirror on it. it is located to the right of the hunting trophy, above the staircase handrail, and next to the shelf.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_5",
+     "fact_type": "relation",
+     "evidence_text": "dresser with a mirror on it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_50",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Evelyn calls it \"James’s big freezer\"",
+   "instruction_en": "Go to the freezer that Evelyn refers to as \"James’s big freezer.\"",
+   "object_id": "freezer_2",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_2",
+    "position_3d": [
+     1.13531,
+     -0.21143,
+     5.9484
+    ],
+    "semantic_id": 2,
+    "label": "freezer, which is a chest freezer, located on a shelf towards the left side of the room.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.13390950520833333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"James’s big freezer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: a chest freezer; social: Evelyn calls it \"James’s big freezer\"",
+   "instruction_en": "Go to the chest freezer that Evelyn calls \"James’s big freezer.\"",
+   "object_id": "freezer_2",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_2",
+    "position_3d": [
+     1.13531,
+     -0.21143,
+     5.9484
+    ],
+    "semantic_id": 2,
+    "label": "freezer, which is a chest freezer, located on a shelf towards the left side of the room.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.13390950520833333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "attribute",
+     "evidence_text": "a chest freezer"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"James’s big freezer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_52",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: a chest freezer; episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the chest freezer that was seen on the way to the refrigerator.",
+   "object_id": "freezer_2",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_2",
+    "position_3d": [
+     1.13531,
+     -0.21143,
+     5.9484
+    ],
+    "semantic_id": 2,
+    "label": "freezer, which is a chest freezer, located on a shelf towards the left side of the room.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.13390950520833333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "attribute",
+     "evidence_text": "a chest freezer"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_53",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: a chest freezer; episodic: seen on the way to the refrigerator; social: Evelyn calls it \"James’s big freezer\"",
+   "instruction_en": "Go to the chest freezer that was seen on the way to the refrigerator and that Evelyn calls \"James’s big freezer.\"",
+   "object_id": "freezer_2",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_2",
+    "position_3d": [
+     1.13531,
+     -0.21143,
+     5.9484
+    ],
+    "semantic_id": 2,
+    "label": "freezer, which is a chest freezer, located on a shelf towards the left side of the room.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.13390950520833333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "attribute",
+     "evidence_text": "a chest freezer"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"James’s big freezer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_54",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: a chest freezer",
+   "instruction_en": "Go to the chest freezer.",
+   "object_id": "freezer_2",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_2",
+    "position_3d": [
+     1.13531,
+     -0.21143,
+     5.9484
+    ],
+    "semantic_id": 2,
+    "label": "freezer, which is a chest freezer, located on a shelf towards the left side of the room.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.13390950520833333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "attribute",
+     "evidence_text": "a chest freezer"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_56",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously James and Sora use it; now Harper starts storing art supplies inside",
+   "instruction_en": "Go to the freezer that used to be used by James and Sora but now Harper stores art supplies in it.",
+   "object_id": "freezer_3",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_3",
+    "position_3d": [
+     2.27004,
+     -0.14911,
+     5.99663
+    ],
+    "semantic_id": 3,
+    "label": "chest freezer in the room. the freezer is located near the shelf, bag, and box.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.07632486979166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "dynamics",
+     "evidence_text": "previously James and Sora use it; now Harper starts storing art supplies inside"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_57",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located on a shelf; social: Evelyn calls it \"James’s big freezer\"",
+   "instruction_en": "Go to the freezer located on a shelf that Evelyn calls \"James’s big freezer.\"",
+   "object_id": "freezer_2",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_2",
+    "position_3d": [
+     1.13531,
+     -0.21143,
+     5.9484
+    ],
+    "semantic_id": 2,
+    "label": "freezer, which is a chest freezer, located on a shelf towards the left side of the room.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.13390950520833333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "relation",
+     "evidence_text": "located on a shelf"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"James’s big freezer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_60",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located on a shelf",
+   "instruction_en": "Go to the freezer that is located on a shelf.",
+   "object_id": "freezer_2",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_2",
+    "position_3d": [
+     1.13531,
+     -0.21143,
+     5.9484
+    ],
+    "semantic_id": 2,
+    "label": "freezer, which is a chest freezer, located on a shelf towards the left side of the room.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.13390950520833333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_2",
+     "fact_type": "relation",
+     "evidence_text": "located on a shelf"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_62",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Sora calls it \"the backup freezer\"",
+   "instruction_en": "Go to the freezer that Sora calls the backup freezer.",
+   "object_id": "freezer_3",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_3",
+    "position_3d": [
+     2.27004,
+     -0.14911,
+     5.99663
+    ],
+    "semantic_id": 3,
+    "label": "chest freezer in the room. the freezer is located near the shelf, bag, and box.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.07632486979166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"the backup freezer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_63",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: chest freezer in the room; social: previously James and Sora use it; now Harper starts storing art supplies inside",
+   "instruction_en": "Go to the chest freezer in the room that was used by James and Sora before Harper started storing art supplies inside.",
+   "object_id": "freezer_3",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_3",
+    "position_3d": [
+     2.27004,
+     -0.14911,
+     5.99663
+    ],
+    "semantic_id": 3,
+    "label": "chest freezer in the room. the freezer is located near the shelf, bag, and box.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.07632486979166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "attribute",
+     "evidence_text": "chest freezer in the room"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "dynamics",
+     "evidence_text": "previously James and Sora use it; now Harper starts storing art supplies inside"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_64",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: chest freezer in the room; episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the chest freezer in the room that you saw on the way to the refrigerator.",
+   "object_id": "freezer_3",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_3",
+    "position_3d": [
+     2.27004,
+     -0.14911,
+     5.99663
+    ],
+    "semantic_id": 3,
+    "label": "chest freezer in the room. the freezer is located near the shelf, bag, and box.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.07632486979166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "attribute",
+     "evidence_text": "chest freezer in the room"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_65",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: chest freezer in the room; episodic: seen on the way to the refrigerator; social: previously James and Sora use it; now Harper starts storing art supplies inside",
+   "instruction_en": "Go to the chest freezer in the room that you saw on the way to the refrigerator, which was used by James and Sora before Harper started storing art supplies inside.",
+   "object_id": "freezer_3",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_3",
+    "position_3d": [
+     2.27004,
+     -0.14911,
+     5.99663
+    ],
+    "semantic_id": 3,
+    "label": "chest freezer in the room. the freezer is located near the shelf, bag, and box.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.07632486979166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "attribute",
+     "evidence_text": "chest freezer in the room"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "dynamics",
+     "evidence_text": "previously James and Sora use it; now Harper starts storing art supplies inside"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_66",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: chest freezer in the room",
+   "instruction_en": "Go to the chest freezer in the room.",
+   "object_id": "freezer_3",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_3",
+    "position_3d": [
+     2.27004,
+     -0.14911,
+     5.99663
+    ],
+    "semantic_id": 3,
+    "label": "chest freezer in the room. the freezer is located near the shelf, bag, and box.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.07632486979166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "attribute",
+     "evidence_text": "chest freezer in the room"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_68",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"James’s catchall\"",
+   "instruction_en": "Go to the rack that Amelia calls James’s catchall.",
+   "object_id": "rack_67",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_67",
+    "position_3d": [
+     -0.46652,
+     -0.05944,
+     1.49864
+    ],
+    "semantic_id": 67,
+    "label": "wooden rack with a picture of a deer on it. it is located near a picture frame, a carpet, a picture, and a refrigerator.",
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.06303385416666667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     6,
+     7,
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"James’s catchall\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_69",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: chest freezer in the room; social: Sora calls it \"the backup freezer\"",
+   "instruction_en": "Go to the chest freezer in the room that Sora calls the backup freezer.",
+   "object_id": "freezer_3",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "freezer_3",
+    "position_3d": [
+     2.27004,
+     -0.14911,
+     5.99663
+    ],
+    "semantic_id": 3,
+    "label": "chest freezer in the room. the freezer is located near the shelf, bag, and box.",
+    "first_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      0.9669435135322806,
+      0.0,
+      0.2549906697074394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0760302543640137,
+      -0.5355252027511597,
+      3.9801435470581055
+     ],
+     "rotation": [
+      0.0,
+      -0.9994461620139456,
+      0.0,
+      0.033277157865328325
+     ]
+    },
+    "max_coverage": 0.07632486979166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     9
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "attribute",
+     "evidence_text": "chest freezer in the room"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "freezer_3",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"the backup freezer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_71",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden rack; episodic: seen on the way to the refrigerator; social: Amelia calls it \"James’s catchall\"",
+   "instruction_en": "Go to the wooden rack that you saw on the way to the refrigerator, which Amelia calls James’s catchall.",
+   "object_id": "rack_67",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_67",
+    "position_3d": [
+     -0.46652,
+     -0.05944,
+     1.49864
+    ],
+    "semantic_id": 67,
+    "label": "wooden rack with a picture of a deer on it. it is located near a picture frame, a carpet, a picture, and a refrigerator.",
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.06303385416666667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     6,
+     7,
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "attribute",
+     "evidence_text": "wooden rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"James’s catchall\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_72",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: wooden rack",
+   "instruction_en": "Go to the wooden rack.",
+   "object_id": "rack_67",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_67",
+    "position_3d": [
+     -0.46652,
+     -0.05944,
+     1.49864
+    ],
+    "semantic_id": 67,
+    "label": "wooden rack with a picture of a deer on it. it is located near a picture frame, a carpet, a picture, and a refrigerator.",
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.06303385416666667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     6,
+     7,
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "attribute",
+     "evidence_text": "wooden rack"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_74",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Lucas calls it \"Grandma’s deer shelf\"",
+   "instruction_en": "Go to the rack that Lucas calls 'Grandma’s deer shelf.'",
+   "object_id": "rack_9",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_9",
+    "position_3d": [
+     3.09249,
+     0.36053,
+     -0.42359
+    ],
+    "semantic_id": 9,
+    "label": "wooden shelf with a deer head on it. it is located near a chair, picture frame, blinds, a record player, and a speaker.",
+    "first_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      0.13617237966412896,
+      0.0,
+      0.9906851583710177
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.045856119791666664,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     8,
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Grandma’s deer shelf\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_75",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden rack; social: Amelia calls it \"James’s catchall\"",
+   "instruction_en": "Go to the wooden rack that Amelia calls 'James’s catchall.'",
+   "object_id": "rack_67",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_67",
+    "position_3d": [
+     -0.46652,
+     -0.05944,
+     1.49864
+    ],
+    "semantic_id": 67,
+    "label": "wooden rack with a picture of a deer on it. it is located near a picture frame, a carpet, a picture, and a refrigerator.",
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.06303385416666667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     6,
+     7,
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "attribute",
+     "evidence_text": "wooden rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"James’s catchall\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_76",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: wooden rack; episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the wooden rack you saw on the way to the refrigerator.",
+   "object_id": "rack_67",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_67",
+    "position_3d": [
+     -0.46652,
+     -0.05944,
+     1.49864
+    ],
+    "semantic_id": 67,
+    "label": "wooden rack with a picture of a deer on it. it is located near a picture frame, a carpet, a picture, and a refrigerator.",
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.06303385416666667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     6,
+     7,
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "attribute",
+     "evidence_text": "wooden rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_78",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: rack with a picture of a deer on it",
+   "instruction_en": "Go to the rack with a picture of a deer on it.",
+   "object_id": "rack_67",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_67",
+    "position_3d": [
+     -0.46652,
+     -0.05944,
+     1.49864
+    ],
+    "semantic_id": 67,
+    "label": "wooden rack with a picture of a deer on it. it is located near a picture frame, a carpet, a picture, and a refrigerator.",
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.06303385416666667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     6,
+     7,
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "relation",
+     "evidence_text": "rack with a picture of a deer on it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_80",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Amelia used it most; now Lucas handles the groceries",
+   "instruction_en": "Go to the refrigerator that Amelia used most before, but now Lucas handles the groceries.",
+   "object_id": "refrigerator_4",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "refrigerator_4",
+    "position_3d": [
+     -0.09807,
+     0.30891,
+     5.89077
+    ],
+    "semantic_id": 4,
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      -0.9906851583710178,
+      0.0,
+      0.13617237966412887
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.06340169270833333,
+    "label": "refrigerator with a white door and a deer head on top of it. it is located to the right of the picture frame and below the picture. the freezer is situated to the left of the refrigerator.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     6,
+     9
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Amelia used it most; now Lucas handles the groceries"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_81",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: rack with a picture of a deer on it; social: Amelia calls it \"James’s catchall\"",
+   "instruction_en": "Go to the rack with a picture of a deer on it that Amelia calls 'James’s catchall.'",
+   "object_id": "rack_67",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_67",
+    "position_3d": [
+     -0.46652,
+     -0.05944,
+     1.49864
+    ],
+    "semantic_id": 67,
+    "label": "wooden rack with a picture of a deer on it. it is located near a picture frame, a carpet, a picture, and a refrigerator.",
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.06303385416666667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     6,
+     7,
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "relation",
+     "evidence_text": "rack with a picture of a deer on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_67",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"James’s catchall\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_82",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: wooden shelf; episodic: seen on the way to the refrigerator",
+   "instruction_en": "Go to the wooden shelf you saw on the way to the refrigerator.",
+   "object_id": "rack_9",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_9",
+    "position_3d": [
+     3.09249,
+     0.36053,
+     -0.42359
+    ],
+    "semantic_id": 9,
+    "label": "wooden shelf with a deer head on it. it is located near a chair, picture frame, blinds, a record player, and a speaker.",
+    "first_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      0.13617237966412896,
+      0.0,
+      0.9906851583710177
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.045856119791666664,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     8,
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "attribute",
+     "evidence_text": "wooden shelf"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_83",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden shelf; episodic: seen on the way to the refrigerator; social: Lucas calls it \"Grandma’s deer shelf\"",
+   "instruction_en": "Go to the wooden shelf you saw on the way to the refrigerator that Lucas calls 'Grandma’s deer shelf.'",
+   "object_id": "rack_9",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_9",
+    "position_3d": [
+     3.09249,
+     0.36053,
+     -0.42359
+    ],
+    "semantic_id": 9,
+    "label": "wooden shelf with a deer head on it. it is located near a chair, picture frame, blinds, a record player, and a speaker.",
+    "first_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      0.13617237966412896,
+      0.0,
+      0.9906851583710177
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.045856119791666664,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     8,
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "attribute",
+     "evidence_text": "wooden shelf"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the refrigerator"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Grandma’s deer shelf\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_84",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: wooden shelf",
+   "instruction_en": "Go to the wooden shelf.",
+   "object_id": "rack_9",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_9",
+    "position_3d": [
+     3.09249,
+     0.36053,
+     -0.42359
+    ],
+    "semantic_id": 9,
+    "label": "wooden shelf with a deer head on it. it is located near a chair, picture frame, blinds, a record player, and a speaker.",
+    "first_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      0.13617237966412896,
+      0.0,
+      0.9906851583710177
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.045856119791666664,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     8,
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "attribute",
+     "evidence_text": "wooden shelf"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_86",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: James calls it \"Amelia’s fridge\"",
+   "instruction_en": "Go to the refrigerator that James calls Amelia’s fridge.",
+   "object_id": "refrigerator_4",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "refrigerator_4",
+    "position_3d": [
+     -0.09807,
+     0.30891,
+     5.89077
+    ],
+    "semantic_id": 4,
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      -0.9906851583710178,
+      0.0,
+      0.13617237966412887
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.06340169270833333,
+    "label": "refrigerator with a white door and a deer head on top of it. it is located to the right of the picture frame and below the picture. the freezer is situated to the left of the refrigerator.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     6,
+     9
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "shared-reference",
+     "evidence_text": "James calls it \"Amelia’s fridge\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_87",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden shelf; social: Lucas calls it \"Grandma’s deer shelf\"",
+   "instruction_en": "Go to the wooden shelf that Lucas calls Grandma’s deer shelf.",
+   "object_id": "rack_9",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_9",
+    "position_3d": [
+     3.09249,
+     0.36053,
+     -0.42359
+    ],
+    "semantic_id": 9,
+    "label": "wooden shelf with a deer head on it. it is located near a chair, picture frame, blinds, a record player, and a speaker.",
+    "first_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      0.13617237966412896,
+      0.0,
+      0.9906851583710177
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.045856119791666664,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     8,
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "attribute",
+     "evidence_text": "wooden shelf"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Grandma’s deer shelf\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_90",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: shelf with a deer head on it",
+   "instruction_en": "Go to the shelf with a deer head on it.",
+   "object_id": "rack_9",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_9",
+    "position_3d": [
+     3.09249,
+     0.36053,
+     -0.42359
+    ],
+    "semantic_id": 9,
+    "label": "wooden shelf with a deer head on it. it is located near a chair, picture frame, blinds, a record player, and a speaker.",
+    "first_observed_pose": {
+     "position": [
+      2.5260300636291504,
+      -0.5355252027511597,
+      3.0301432609558105
+     ],
+     "rotation": [
+      0.0,
+      0.13617237966412896,
+      0.0,
+      0.9906851583710177
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.05215722322463989,
+      -0.5355252027511597,
+      5.305383682250977
+     ],
+     "rotation": [
+      0.0,
+      -0.09640877169505419,
+      0.0,
+      0.9953418250733016
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.8500400185585022,
+      -0.5833899974822998,
+      3.075589895248413
+     ],
+     "rotation": [
+      0.0,
+      0.01474066143198605,
+      0.0,
+      0.9998913505479221
+     ]
+    },
+    "max_coverage": 0.045856119791666664,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     8,
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_9",
+     "fact_type": "relation",
+     "evidence_text": "shelf with a deer head on it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_92",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Amelia because central to meal planning",
+   "instruction_en": "Go to the refrigerator that is important to Amelia because it’s central to meal planning.",
+   "object_id": "refrigerator_4",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "refrigerator_4",
+    "position_3d": [
+     -0.09807,
+     0.30891,
+     5.89077
+    ],
+    "semantic_id": 4,
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      -0.9906851583710178,
+      0.0,
+      0.13617237966412887
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.06340169270833333,
+    "label": "refrigerator with a white door and a deer head on top of it. it is located to the right of the picture frame and below the picture. the freezer is situated to the left of the refrigerator.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     6,
+     9
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "significance",
+     "evidence_text": "important to Amelia because central to meal planning"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_93",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: refrigerator with a white door; social: previously Amelia used it most; now Lucas handles the groceries",
+   "instruction_en": "Go to the refrigerator with a white door that was previously used most by Amelia and now Lucas handles the groceries.",
+   "object_id": "refrigerator_4",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "refrigerator_4",
+    "position_3d": [
+     -0.09807,
+     0.30891,
+     5.89077
+    ],
+    "semantic_id": 4,
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      -0.9906851583710178,
+      0.0,
+      0.13617237966412887
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.06340169270833333,
+    "label": "refrigerator with a white door and a deer head on top of it. it is located to the right of the picture frame and below the picture. the freezer is situated to the left of the refrigerator.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     6,
+     9
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "attribute",
+     "evidence_text": "refrigerator with a white door"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Amelia used it most; now Lucas handles the groceries"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_94",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: refrigerator with a white door; episodic: seen on the way to the carpet",
+   "instruction_en": "Go to the refrigerator with a white door that was seen on the way to the carpet.",
+   "object_id": "refrigerator_4",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "refrigerator_4",
+    "position_3d": [
+     -0.09807,
+     0.30891,
+     5.89077
+    ],
+    "semantic_id": 4,
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      -0.9906851583710178,
+      0.0,
+      0.13617237966412887
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.06340169270833333,
+    "label": "refrigerator with a white door and a deer head on top of it. it is located to the right of the picture frame and below the picture. the freezer is situated to the left of the refrigerator.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     6,
+     9
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "attribute",
+     "evidence_text": "refrigerator with a white door"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_95",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: refrigerator with a white door; episodic: seen on the way to the carpet; social: previously Amelia used it most; now Lucas handles the groceries",
+   "instruction_en": "Go to the refrigerator with a white door that was seen on the way to the carpet and was previously used most by Amelia but now Lucas handles the groceries.",
+   "object_id": "refrigerator_4",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "refrigerator_4",
+    "position_3d": [
+     -0.09807,
+     0.30891,
+     5.89077
+    ],
+    "semantic_id": 4,
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      -0.9906851583710178,
+      0.0,
+      0.13617237966412887
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.06340169270833333,
+    "label": "refrigerator with a white door and a deer head on top of it. it is located to the right of the picture frame and below the picture. the freezer is situated to the left of the refrigerator.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     6,
+     9
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "attribute",
+     "evidence_text": "refrigerator with a white door"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Amelia used it most; now Lucas handles the groceries"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_96",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: refrigerator with a white door",
+   "instruction_en": "Go to the refrigerator with a white door.",
+   "object_id": "refrigerator_4",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "refrigerator_4",
+    "position_3d": [
+     -0.09807,
+     0.30891,
+     5.89077
+    ],
+    "semantic_id": 4,
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      -0.9906851583710178,
+      0.0,
+      0.13617237966412887
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.06340169270833333,
+    "label": "refrigerator with a white door and a deer head on top of it. it is located to the right of the picture frame and below the picture. the freezer is situated to the left of the refrigerator.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     6,
+     9
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "attribute",
+     "evidence_text": "refrigerator with a white door"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_97",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the carpet",
+   "instruction_en": "Go to the refrigerator that was seen on the way to the carpet.",
+   "object_id": "refrigerator_4",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "refrigerator_4",
+    "position_3d": [
+     -0.09807,
+     0.30891,
+     5.89077
+    ],
+    "semantic_id": 4,
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      -0.9906851583710178,
+      0.0,
+      0.13617237966412887
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.06340169270833333,
+    "label": "refrigerator with a white door and a deer head on top of it. it is located to the right of the picture frame and below the picture. the freezer is situated to the left of the refrigerator.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     6,
+     9
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the carpet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_98",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: refrigerator with a white door; social: James calls it \"Amelia’s fridge\"",
+   "instruction_en": "Go to the refrigerator with a white door that James calls \"Amelia’s fridge.\"",
+   "object_id": "refrigerator_4",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "refrigerator_4",
+    "position_3d": [
+     -0.09807,
+     0.30891,
+     5.89077
+    ],
+    "semantic_id": 4,
+    "first_observed_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.099792718887329,
+      -0.5355252027511597,
+      1.5089499950408936
+     ],
+     "rotation": [
+      0.0,
+      -0.9906851583710178,
+      0.0,
+      0.13617237966412887
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.0760302543640137,
+      -0.5355252027511597,
+      3.180143356323242
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.06340169270833333,
+    "label": "refrigerator with a white door and a deer head on top of it. it is located to the right of the picture frame and below the picture. the freezer is situated to the left of the refrigerator.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 9,
+    "observed_path_pose_indices": [
+     6,
+     9
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "attribute",
+     "evidence_text": "refrigerator with a white door"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "refrigerator_4",
+     "fact_type": "shared-reference",
+     "evidence_text": "James calls it \"Amelia’s fridge\""
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

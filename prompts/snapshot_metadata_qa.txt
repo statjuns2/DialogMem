@@ -1,0 +1,30 @@
+# Snapshot-metadata prompt
+
+The snapshot-metadata probe attaches each object's ground-truth metadata to the 3D-Mem snapshot(s) that contain it, so every snapshot carries a metadata block for its objects while the snapshot-selection interface is unchanged.
+Note that this probe both grounds the metadata to the right snapshots and organizes it into structured object-level facts, as discussed in the main text.
+It reuses the 3D-Mem QA and navigation prompts and appends the metadata block below after each snapshot's object labels; the model still selects among all snapshots.
+The QA prompt is shown here, and the navigation prompt appends the same per-snapshot block to the 3D-Mem navigation prompt.
+
+SYSTEM:
+You are an embodied memory agent. You already explored an indoor scene and built a 3D scene memory from RGB-D observations. Answer the user's question using only the provided memory snapshots, object labels, egocentric views, and dialogue memory. If the evidence is insufficient, answer 'unknown'.
+
+USER:
+Question: <question>
+Dialogue memory from phase 1:
+<phase-1 dialogue, if available>
+Most recent egocentric view: [IMAGE]
+Memory snapshots. Each snapshot is followed by the detected object classes. Detector labels may be noisy, so use the images as well.
+Snapshot 0 [IMAGE]
+Objects: <object labels>
+Object memory (metadata) for this snapshot:
+Target object: <object category>
+Description: <perceptual description>
+Episodic summary: <episodic summary>
+Social facts:
+- <social fact>
+Dynamic facts:
+- <dynamic update or correction>
+Episodic facts:
+- <episodic fact>
+...
+Return only the final short answer. Do not mention snapshot numbers, object ids, or internal metadata.

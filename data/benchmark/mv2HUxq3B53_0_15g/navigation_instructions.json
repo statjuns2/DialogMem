@@ -1,0 +1,7822 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "mv2HUxq3B53_0_15g",
+ "scene_id": "mv2HUxq3B53",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: jacuzzi tub",
+   "instruction_en": "Go to the jacuzzi tub.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "attribute",
+     "evidence_text": "jacuzzi tub"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_1",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 8th one we noticed",
+   "instruction_en": "Go to the clothes that were the 8th thing we noticed.",
+   "object_id": "clothes_594",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "clothes_594",
+    "position_3d": [
+     -2.63027,
+     1.04403,
+     11.22033
+    ],
+    "semantic_id": 594,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.41192998286345556,
+      0.0,
+      0.9112155009755449
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      -0.8254533595482983,
+      0.0,
+      0.5644703280159443
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.5355859375,
+    "label": "white robe hanging on a rack. to locate the target object, refer to the support beam located on the left side. the clothes are within the region bounded by the support beam and the closet area for hanging clothes.",
+    "room_id": "room_15",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     22,
+     23,
+     24
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_594",
+     "fact_type": "order",
+     "evidence_text": "it was the 8th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"Harper's spa tub\"",
+   "instruction_en": "Go to the bathtub that Harper calls Harper's spa tub.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's spa tub\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: jacuzzi tub; social: Harper calls it \"Harper's spa tub\"",
+   "instruction_en": "Go to the jacuzzi tub that Harper calls Harper's spa tub.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "attribute",
+     "evidence_text": "jacuzzi tub"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's spa tub\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: jacuzzi tub; episodic: seen on the way to the table",
+   "instruction_en": "Go to the jacuzzi tub that was seen on the way to the table.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "attribute",
+     "evidence_text": "jacuzzi tub"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: jacuzzi tub; episodic: seen on the way to the table; social: Harper calls it \"Harper's spa tub\"",
+   "instruction_en": "Go to the jacuzzi tub that was seen on the way to the table and that Harper calls Harper's spa tub.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "attribute",
+     "evidence_text": "jacuzzi tub"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's spa tub\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_6",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located next to the towel bar",
+   "instruction_en": "Go to the bathtub located next to the towel bar.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "relation",
+     "evidence_text": "located next to the towel bar"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_7",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 3rd one we noticed",
+   "instruction_en": "Go to the couch that was the 3rd thing we noticed.",
+   "object_id": "couch_84",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_84",
+    "position_3d": [
+     3.89104,
+     0.48495,
+     7.55614
+    ],
+    "semantic_id": 84,
+    "label": "the white couch with blue pillows. it is located to the left of a table and a table lamp and towards the bottom of a painting.",
+    "first_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.476750373840332,
+      0.050354525446891785,
+      9.504600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.07294131261877385,
+      0.0,
+      0.997336234633762
+     ]
+    },
+    "max_coverage": 0.12419596354166666,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_84",
+     "fact_type": "order",
+     "evidence_text": "it was the 3rd one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_8",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the table",
+   "instruction_en": "Go to the bathtub seen on the way to the table.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Harper because Harper’s relaxation zone",
+   "instruction_en": "Go to the bathtub that is important to Harper because it’s Harper’s relaxation zone.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "significance",
+     "evidence_text": "important to Harper because Harper’s relaxation zone"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Aiko sits here; now chat to Yuna started using it for painting sessions",
+   "instruction_en": "Go to the carpet where Aiko used to sit and now Yuna uses it for painting sessions.",
+   "object_id": "carpet_567",
+   "goal_id": "phase1_12",
+   "target_metadata": {
+    "object_id": "carpet_567",
+    "position_3d": [
+     4.16214,
+     0.01715,
+     14.94475
+    ],
+    "semantic_id": 567,
+    "first_observed_pose": {
+     "position": [
+      0.3267507553100586,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5767507553100586,
+      0.050354525446891785,
+      12.204601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7358822867326472,
+      0.0,
+      0.6771094889847062
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.626750946044922,
+      0.050354525446891785,
+      13.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.910633133012718,
+      0.0,
+      0.4132157996246533
+     ]
+    },
+    "max_coverage": 0.13934244791666667,
+    "label": "carpet located beside the circular sofa and armchair.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 207,
+    "last_waypoint_idx": 209,
+    "observed_path_pose_indices": [
+     207,
+     208,
+     209
+    ],
+    "goal_id": "phase1_12"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Aiko sits here; now chat to Yuna started using it for painting sessions"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_11",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: jacuzzi tub; social: important to Harper because Harper’s relaxation zone",
+   "instruction_en": "Go to the jacuzzi tub that is important to Harper because it’s Harper’s relaxation zone.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "attribute",
+     "evidence_text": "jacuzzi tub"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "significance",
+     "evidence_text": "important to Harper because Harper’s relaxation zone"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_12",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: wooden cabinet; episodic: seen on the way to the table",
+   "instruction_en": "Go to the wooden cabinet that you passed on the way to the table.",
+   "object_id": "cabinet_402",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cabinet_402",
+    "position_3d": [
+     -10.2827,
+     0.46478,
+     8.05069
+    ],
+    "semantic_id": 402,
+    "first_observed_pose": {
+     "position": [
+      -5.823249340057373,
+      0.050354525446891785,
+      8.90460205078125
+     ],
+     "rotation": [
+      0.0,
+      0.5695934955560121,
+      0.0,
+      0.8219265477037977
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051470153928,
+      0.0,
+      0.7900013156338626
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051451522744,
+      0.0,
+      0.7900013170797936
+     ]
+    },
+    "max_coverage": 0.033486328125,
+    "label": "wooden cabinet with a flat screen tv on it. the cabinet is located to the right of the tv and below the curtain.",
+    "room_id": "room_9",
+    "first_waypoint_idx": 56,
+    "last_waypoint_idx": 57,
+    "observed_path_pose_indices": [
+     56,
+     57
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_13",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden cabinet; episodic: seen on the way to the table; social: Leo calls it \"Leo's game drawer\"",
+   "instruction_en": "Go to the wooden cabinet you passed on the way to the table, which Leo calls 'Leo's game drawer.'",
+   "object_id": "cabinet_402",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cabinet_402",
+    "position_3d": [
+     -10.2827,
+     0.46478,
+     8.05069
+    ],
+    "semantic_id": 402,
+    "first_observed_pose": {
+     "position": [
+      -5.823249340057373,
+      0.050354525446891785,
+      8.90460205078125
+     ],
+     "rotation": [
+      0.0,
+      0.5695934955560121,
+      0.0,
+      0.8219265477037977
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051470153928,
+      0.0,
+      0.7900013156338626
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051451522744,
+      0.0,
+      0.7900013170797936
+     ]
+    },
+    "max_coverage": 0.033486328125,
+    "label": "wooden cabinet with a flat screen tv on it. the cabinet is located to the right of the tv and below the curtain.",
+    "room_id": "room_9",
+    "first_waypoint_idx": 56,
+    "last_waypoint_idx": 57,
+    "observed_path_pose_indices": [
+     56,
+     57
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"Leo's game drawer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_14",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: wooden cabinet",
+   "instruction_en": "Go to the wooden cabinet.",
+   "object_id": "cabinet_402",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cabinet_402",
+    "position_3d": [
+     -10.2827,
+     0.46478,
+     8.05069
+    ],
+    "semantic_id": 402,
+    "first_observed_pose": {
+     "position": [
+      -5.823249340057373,
+      0.050354525446891785,
+      8.90460205078125
+     ],
+     "rotation": [
+      0.0,
+      0.5695934955560121,
+      0.0,
+      0.8219265477037977
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051470153928,
+      0.0,
+      0.7900013156338626
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051451522744,
+      0.0,
+      0.7900013170797936
+     ]
+    },
+    "max_coverage": 0.033486328125,
+    "label": "wooden cabinet with a flat screen tv on it. the cabinet is located to the right of the tv and below the curtain.",
+    "room_id": "room_9",
+    "first_waypoint_idx": 56,
+    "last_waypoint_idx": 57,
+    "observed_path_pose_indices": [
+     56,
+     57
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_15",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 14th one we noticed",
+   "instruction_en": "Go to the table that was the 14th one we noticed.",
+   "object_id": "table_129",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_129",
+    "position_3d": [
+     -2.21081,
+     0.75998,
+     3.05646
+    ],
+    "semantic_id": 129,
+    "label": "the area where the table is located. the table is situated near the refrigerator and shelf. look for a table with granite counter tops and stainless steel appliances.",
+    "first_observed_pose": {
+     "position": [
+      -1.9023346900939941,
+      0.050354525446891785,
+      4.889233112335205
+     ],
+     "rotation": [
+      0.0,
+      -0.34391276661081177,
+      0.0,
+      0.9390016022148724
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.9023346900939941,
+      0.050354525446891785,
+      4.889233112335205
+     ],
+     "rotation": [
+      0.0,
+      -0.34391276661081177,
+      0.0,
+      0.9390016022148724
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.9023346900939941,
+      0.050354525446891785,
+      4.889233112335205
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.0145703125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 90,
+    "last_waypoint_idx": 90,
+    "observed_path_pose_indices": [
+     90
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_129",
+     "fact_type": "order",
+     "evidence_text": "it was the 14th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the bathtub that we only came across once.",
+   "object_id": "bathtub_310",
+   "goal_id": "phase1_14",
+   "target_metadata": {
+    "object_id": "bathtub_310",
+    "position_3d": [
+     6.50739,
+     0.40282,
+     -1.47449
+    ],
+    "semantic_id": 310,
+    "first_observed_pose": {
+     "position": [
+      4.427402019500732,
+      0.050354525446891785,
+      -3.1394612789154053
+     ],
+     "rotation": [
+      0.0,
+      -0.983253959010504,
+      0.0,
+      0.18224064335424797
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.03754025963453974,
+      0.0,
+      0.9992951160225749
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      -0.037540261165946644,
+      0.0,
+      0.9992951159650449
+     ]
+    },
+    "max_coverage": 0.08357747395833333,
+    "label": "jacuzzi tub in relation to other objects in the scene. the bathtub is located next to the towel bar, which is positioned towards the right side of the frame.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 247,
+    "last_waypoint_idx": 264,
+    "observed_path_pose_indices": [
+     247,
+     264
+    ],
+    "goal_id": "phase1_14"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_310",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Leo calls it \"Leo's game drawer\"",
+   "instruction_en": "Go to the cabinet Leo calls 'Leo's game drawer.'",
+   "object_id": "cabinet_402",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cabinet_402",
+    "position_3d": [
+     -10.2827,
+     0.46478,
+     8.05069
+    ],
+    "semantic_id": 402,
+    "first_observed_pose": {
+     "position": [
+      -5.823249340057373,
+      0.050354525446891785,
+      8.90460205078125
+     ],
+     "rotation": [
+      0.0,
+      0.5695934955560121,
+      0.0,
+      0.8219265477037977
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051470153928,
+      0.0,
+      0.7900013156338626
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051451522744,
+      0.0,
+      0.7900013170797936
+     ]
+    },
+    "max_coverage": 0.033486328125,
+    "label": "wooden cabinet with a flat screen tv on it. the cabinet is located to the right of the tv and below the curtain.",
+    "room_id": "room_9",
+    "first_waypoint_idx": 56,
+    "last_waypoint_idx": 57,
+    "observed_path_pose_indices": [
+     56,
+     57
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"Leo's game drawer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_18",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: She actually says 'the tea table'",
+   "instruction_en": "Go to the table she actually calls 'the tea table.'",
+   "object_id": "table_180",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "table_180",
+    "position_3d": [
+     0.22396,
+     0.58162,
+     1.9628
+    ],
+    "semantic_id": 180,
+    "first_observed_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      -0.38268490083064216,
+      0.0,
+      0.9238789242515719
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      -0.38268490083064216,
+      0.0,
+      0.9238789242515719
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.6232490539550781,
+      0.050354525446891785,
+      3.404601573944092
+     ],
+     "rotation": [
+      0.0,
+      -0.5941018291849307,
+      0.0,
+      0.8043898411585763
+     ]
+    },
+    "max_coverage": 0.022389322916666666,
+    "label": "wooden table that is located in front of the shelf, next to the teapot, and near the telephone.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 91,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     91,
+     92
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_180",
+     "fact_type": "dynamics",
+     "evidence_text": "She actually says 'the tea table'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_19",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden cabinet; social: Leo calls it \"Leo's game drawer\"",
+   "instruction_en": "Go to the wooden cabinet that Leo calls 'Leo's game drawer.'",
+   "object_id": "cabinet_402",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cabinet_402",
+    "position_3d": [
+     -10.2827,
+     0.46478,
+     8.05069
+    ],
+    "semantic_id": 402,
+    "first_observed_pose": {
+     "position": [
+      -5.823249340057373,
+      0.050354525446891785,
+      8.90460205078125
+     ],
+     "rotation": [
+      0.0,
+      0.5695934955560121,
+      0.0,
+      0.8219265477037977
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051470153928,
+      0.0,
+      0.7900013156338626
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051451522744,
+      0.0,
+      0.7900013170797936
+     ]
+    },
+    "max_coverage": 0.033486328125,
+    "label": "wooden cabinet with a flat screen tv on it. the cabinet is located to the right of the tv and below the curtain.",
+    "room_id": "room_9",
+    "first_waypoint_idx": 56,
+    "last_waypoint_idx": 57,
+    "observed_path_pose_indices": [
+     56,
+     57
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"Leo's game drawer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_20",
+   "reason": "This instruction specifies the cabinet as wooden and notes that it was encountered two times, directly expressing both the perceptual and episodic cue facts.",
+   "cue_summary": "perceptual: wooden cabinet; episodic: we came across it twice",
+   "instruction_en": "Go to the wooden cabinet that we passed twice.",
+   "object_id": "cabinet_402",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cabinet_402",
+    "position_3d": [
+     -10.2827,
+     0.46478,
+     8.05069
+    ],
+    "semantic_id": 402,
+    "first_observed_pose": {
+     "position": [
+      -5.823249340057373,
+      0.050354525446891785,
+      8.90460205078125
+     ],
+     "rotation": [
+      0.0,
+      0.5695934955560121,
+      0.0,
+      0.8219265477037977
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051470153928,
+      0.0,
+      0.7900013156338626
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051451522744,
+      0.0,
+      0.7900013170797936
+     ]
+    },
+    "max_coverage": 0.033486328125,
+    "label": "wooden cabinet with a flat screen tv on it. the cabinet is located to the right of the tv and below the curtain.",
+    "room_id": "room_9",
+    "first_waypoint_idx": 56,
+    "last_waypoint_idx": 57,
+    "observed_path_pose_indices": [
+     56,
+     57
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_21",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: wooden cabinet; episodic: seen on the way to the table; social: important to Leo because Leo’s game stash",
+   "instruction_en": "Go to the wooden cabinet you passed on the way to the table, which is important to Leo because it holds Leo’s game stash.",
+   "object_id": "cabinet_402",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cabinet_402",
+    "position_3d": [
+     -10.2827,
+     0.46478,
+     8.05069
+    ],
+    "semantic_id": 402,
+    "first_observed_pose": {
+     "position": [
+      -5.823249340057373,
+      0.050354525446891785,
+      8.90460205078125
+     ],
+     "rotation": [
+      0.0,
+      0.5695934955560121,
+      0.0,
+      0.8219265477037977
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051470153928,
+      0.0,
+      0.7900013156338626
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051451522744,
+      0.0,
+      0.7900013170797936
+     ]
+    },
+    "max_coverage": 0.033486328125,
+    "label": "wooden cabinet with a flat screen tv on it. the cabinet is located to the right of the tv and below the curtain.",
+    "room_id": "room_9",
+    "first_waypoint_idx": 56,
+    "last_waypoint_idx": 57,
+    "observed_path_pose_indices": [
+     56,
+     57
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "significance",
+     "evidence_text": "important to Leo because Leo’s game stash"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_22",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: cabinet with a flat screen tv on it",
+   "instruction_en": "Go to the cabinet with a flat screen TV on it.",
+   "object_id": "cabinet_402",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cabinet_402",
+    "position_3d": [
+     -10.2827,
+     0.46478,
+     8.05069
+    ],
+    "semantic_id": 402,
+    "first_observed_pose": {
+     "position": [
+      -5.823249340057373,
+      0.050354525446891785,
+      8.90460205078125
+     ],
+     "rotation": [
+      0.0,
+      0.5695934955560121,
+      0.0,
+      0.8219265477037977
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051470153928,
+      0.0,
+      0.7900013156338626
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051451522744,
+      0.0,
+      0.7900013170797936
+     ]
+    },
+    "max_coverage": 0.033486328125,
+    "label": "wooden cabinet with a flat screen tv on it. the cabinet is located to the right of the tv and below the curtain.",
+    "room_id": "room_9",
+    "first_waypoint_idx": 56,
+    "last_waypoint_idx": 57,
+    "observed_path_pose_indices": [
+     56,
+     57
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "relation",
+     "evidence_text": "cabinet with a flat screen tv on it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_23",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 2nd one we noticed",
+   "instruction_en": "Go to the table that was the 2nd one we noticed.",
+   "object_id": "table_81",
+   "goal_id": "phase1_9",
+   "target_metadata": {
+    "object_id": "table_81",
+    "position_3d": [
+     2.74054,
+     0.37696,
+     8.96515
+    ],
+    "semantic_id": 81,
+    "first_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5267505645751953,
+      0.050354525446891785,
+      10.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.35948837955244295,
+      0.0,
+      0.9331495619496152
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.3826804972917326,
+      0.0,
+      0.9238807482530158
+     ]
+    },
+    "max_coverage": 0.14404296875,
+    "label": "coffee table that is located near the couch, armchair, bar chair, and table lamp.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_9"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_81",
+     "fact_type": "order",
+     "evidence_text": "it was the 2nd one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_25",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Santiago calls it \"Santiago's document cabinet\"",
+   "instruction_en": "Go to the cabinet that Santiago calls Santiago's document cabinet.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "shared-reference",
+     "evidence_text": "Santiago calls it \"Santiago's document cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Santiago puts his coffee here every morning; now Leo uses it for puzzles in the afternoons",
+   "instruction_en": "Go to the table where Santiago used to put his coffee every morning and now Leo uses it for puzzles in the afternoons.",
+   "object_id": "table_79",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "table_79",
+    "position_3d": [
+     5.78438,
+     0.37444,
+     6.69152
+    ],
+    "semantic_id": 79,
+    "first_observed_pose": {
+     "position": [
+      7.738434791564941,
+      0.05035453289747238,
+      5.192333698272705
+     ],
+     "rotation": [
+      0.0,
+      0.9361096900104505,
+      0.0,
+      0.3517081862404376
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.976750373840332,
+      0.050354525446891785,
+      2.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9999852320919178,
+      0.0,
+      0.005434666325859124
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      7.738434791564941,
+      0.05035453289747238,
+      5.192333698272705
+     ],
+     "rotation": [
+      0.0,
+      0.9361096832287039,
+      0.0,
+      0.351708204290795
+     ]
+    },
+    "max_coverage": 0.05347330729166667,
+    "label": "the coffee table located near the armchair and the couch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 37,
+    "last_waypoint_idx": 37,
+    "observed_path_pose_indices": [
+     37
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_79",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Santiago puts his coffee here every morning; now Leo uses it for puzzles in the afternoons"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: placed next to the curtain; social: Santiago calls it \"Santiago's document cabinet\"",
+   "instruction_en": "Go to the cabinet placed next to the curtain that Santiago calls Santiago's document cabinet.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "relation",
+     "evidence_text": "placed next to the curtain"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "shared-reference",
+     "evidence_text": "Santiago calls it \"Santiago's document cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_28",
+   "reason": "The instruction combines perceptual relation and episodic frequency cues.",
+   "cue_summary": "perceptual: placed next to the curtain; episodic: we only came across it once",
+   "instruction_en": "Go to the cabinet placed next to the curtain that we only came across once.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "relation",
+     "evidence_text": "placed next to the curtain"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_29",
+   "reason": "The instruction combines perceptual relation, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: placed next to the curtain; episodic: we only came across it once; social: Santiago calls it \"Santiago's document cabinet\"",
+   "instruction_en": "Go to the cabinet placed next to the curtain that we only came across once and Santiago calls Santiago's document cabinet.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "relation",
+     "evidence_text": "placed next to the curtain"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "shared-reference",
+     "evidence_text": "Santiago calls it \"Santiago's document cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_30",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: placed next to the curtain",
+   "instruction_en": "Go to the cabinet placed next to the curtain.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "relation",
+     "evidence_text": "placed next to the curtain"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_31",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the cabinet that we came across twice.",
+   "object_id": "cabinet_402",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cabinet_402",
+    "position_3d": [
+     -10.2827,
+     0.46478,
+     8.05069
+    ],
+    "semantic_id": 402,
+    "first_observed_pose": {
+     "position": [
+      -5.823249340057373,
+      0.050354525446891785,
+      8.90460205078125
+     ],
+     "rotation": [
+      0.0,
+      0.5695934955560121,
+      0.0,
+      0.8219265477037977
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051470153928,
+      0.0,
+      0.7900013156338626
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -6.223249435424805,
+      0.050354525446891785,
+      8.754600524902344
+     ],
+     "rotation": [
+      0.0,
+      0.6131051451522744,
+      0.0,
+      0.7900013170797936
+     ]
+    },
+    "max_coverage": 0.033486328125,
+    "label": "wooden cabinet with a flat screen tv on it. the cabinet is located to the right of the tv and below the curtain.",
+    "room_id": "room_9",
+    "first_waypoint_idx": 56,
+    "last_waypoint_idx": 57,
+    "observed_path_pose_indices": [
+     56,
+     57
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_402",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_32",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Santiago because holds family records",
+   "instruction_en": "Go to the cabinet that is important to Santiago because it holds family records.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "significance",
+     "evidence_text": "important to Santiago because holds family records"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_33",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: They say 'the washing machine' as a shared alias",
+   "instruction_en": "Go to the washing machine, which they refer to as the washing machine.",
+   "object_id": "washing machine_340",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "washing machine_340",
+    "position_3d": [
+     -1.54055,
+     0.54269,
+     8.55558
+    ],
+    "semantic_id": 340,
+    "label": "washing machine located to the right of the shelf and below the clothes dryer.",
+    "first_observed_pose": {
+     "position": [
+      -4.773249626159668,
+      0.050354525446891785,
+      10.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.38268233101616633,
+      0.0,
+      0.9238799887041786
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.6732497215271,
+      0.050354525446891785,
+      10.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.6525563654163139,
+      0.0,
+      0.7577401863136535
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.193046875,
+    "room_id": "room_7",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "washing machine_340",
+     "fact_type": "dynamics",
+     "evidence_text": "They say 'the washing machine' as a shared alias"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_34",
+   "reason": "The instruction combines perceptual relation and social significance cues.",
+   "cue_summary": "perceptual: placed next to the curtain; social: important to Santiago because holds family records",
+   "instruction_en": "Go to the cabinet placed next to the curtain that is important to Santiago because it holds family records.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "relation",
+     "evidence_text": "placed next to the curtain"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "significance",
+     "evidence_text": "important to Santiago because holds family records"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: placed next to the curtain; episodic: it was the 12th one we noticed",
+   "instruction_en": "Go to the cabinet placed next to the curtain that was the 12th one we noticed.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "relation",
+     "evidence_text": "placed next to the curtain"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "order",
+     "evidence_text": "it was the 12th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_36",
+   "reason": "The instruction combines perceptual relation, episodic frequency, and social significance cues.",
+   "cue_summary": "perceptual: placed next to the curtain; episodic: we only came across it once; social: important to Santiago because holds family records",
+   "instruction_en": "Go to the cabinet next to the curtain that we only saw once and is important to Santiago because it holds family records.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "frequency",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "relation",
+     "evidence_text": "placed next to the curtain"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "significance",
+     "evidence_text": "important to Santiago because holds family records"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_37",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: serves as a dresser",
+   "instruction_en": "Go to the cabinet that serves as a dresser.",
+   "object_id": "cabinet_562",
+   "goal_id": "phase1_13",
+   "target_metadata": {
+    "object_id": "cabinet_562",
+    "position_3d": [
+     4.44996,
+     0.48448,
+     11.92404
+    ],
+    "semantic_id": 562,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.661803278184261,
+      0.0,
+      0.7496775446714179
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359544621665,
+      0.0,
+      0.6963153737153036
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359561722679,
+      0.0,
+      0.6963153719525949
+     ]
+    },
+    "max_coverage": 0.20642578125,
+    "label": "the cabinet located next to the mirror. the cabinet serves as a dresser with a flat screen tv on top of it.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 27,
+    "observed_path_pose_indices": [
+     26,
+     27
+    ],
+    "goal_id": "phase1_13"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "attribute",
+     "evidence_text": "serves as a dresser"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_38",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the cabinet that we only came across once.",
+   "object_id": "cabinet_465",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "cabinet_465",
+    "position_3d": [
+     -10.17175,
+     0.46919,
+     16.1482
+    ],
+    "semantic_id": 465,
+    "first_observed_pose": {
+     "position": [
+      -8.873250007629395,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.9570923453643017,
+      0.0,
+      0.28978309551293774
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816732522512,
+      0.0,
+      0.08261336779083181
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -9.073249816894531,
+      0.050354525446891785,
+      12.254602432250977
+     ],
+     "rotation": [
+      0.0,
+      0.9965816718520307,
+      0.0,
+      0.08261338468197169
+     ]
+    },
+    "max_coverage": 0.014140625,
+    "label": "cabinet with a flat screen tv on it.  to locate the cabinet, first look for the curtain. then, move towards the curtain and continue in the same direction, you will find the cabinet. the cabinet is placed next to the curtain, towards the opposite side of the tv.",
+    "room_id": "room_11",
+    "first_waypoint_idx": 73,
+    "last_waypoint_idx": 74,
+    "observed_path_pose_indices": [
+     73,
+     74
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_465",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_39",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"Harper's dresser\"",
+   "instruction_en": "Go to the cabinet that Harper calls Harper's dresser.",
+   "object_id": "cabinet_562",
+   "goal_id": "phase1_13",
+   "target_metadata": {
+    "object_id": "cabinet_562",
+    "position_3d": [
+     4.44996,
+     0.48448,
+     11.92404
+    ],
+    "semantic_id": 562,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.661803278184261,
+      0.0,
+      0.7496775446714179
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359544621665,
+      0.0,
+      0.6963153737153036
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359561722679,
+      0.0,
+      0.6963153719525949
+     ]
+    },
+    "max_coverage": 0.20642578125,
+    "label": "the cabinet located next to the mirror. the cabinet serves as a dresser with a flat screen tv on top of it.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 27,
+    "observed_path_pose_indices": [
+     26,
+     27
+    ],
+    "goal_id": "phase1_13"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's dresser\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_40",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: serves as a dresser; social: Harper calls it \"Harper's dresser\"",
+   "instruction_en": "Go to the cabinet that serves as a dresser and is called Harper's dresser by Harper.",
+   "object_id": "cabinet_562",
+   "goal_id": "phase1_13",
+   "target_metadata": {
+    "object_id": "cabinet_562",
+    "position_3d": [
+     4.44996,
+     0.48448,
+     11.92404
+    ],
+    "semantic_id": 562,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.661803278184261,
+      0.0,
+      0.7496775446714179
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359544621665,
+      0.0,
+      0.6963153737153036
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359561722679,
+      0.0,
+      0.6963153719525949
+     ]
+    },
+    "max_coverage": 0.20642578125,
+    "label": "the cabinet located next to the mirror. the cabinet serves as a dresser with a flat screen tv on top of it.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 27,
+    "observed_path_pose_indices": [
+     26,
+     27
+    ],
+    "goal_id": "phase1_13"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "attribute",
+     "evidence_text": "serves as a dresser"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's dresser\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: serves as a dresser; episodic: seen on the way to the table",
+   "instruction_en": "Go to the cabinet that serves as a dresser and was seen on the way to the table.",
+   "object_id": "cabinet_562",
+   "goal_id": "phase1_13",
+   "target_metadata": {
+    "object_id": "cabinet_562",
+    "position_3d": [
+     4.44996,
+     0.48448,
+     11.92404
+    ],
+    "semantic_id": 562,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.661803278184261,
+      0.0,
+      0.7496775446714179
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359544621665,
+      0.0,
+      0.6963153737153036
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359561722679,
+      0.0,
+      0.6963153719525949
+     ]
+    },
+    "max_coverage": 0.20642578125,
+    "label": "the cabinet located next to the mirror. the cabinet serves as a dresser with a flat screen tv on top of it.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 27,
+    "observed_path_pose_indices": [
+     26,
+     27
+    ],
+    "goal_id": "phase1_13"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "attribute",
+     "evidence_text": "serves as a dresser"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_42",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: serves as a dresser; episodic: seen on the way to the table; social: Harper calls it \"Harper's dresser\"",
+   "instruction_en": "Go to the cabinet that serves as a dresser, was seen on the way to the table, and is called Harper's dresser by Harper.",
+   "object_id": "cabinet_562",
+   "goal_id": "phase1_13",
+   "target_metadata": {
+    "object_id": "cabinet_562",
+    "position_3d": [
+     4.44996,
+     0.48448,
+     11.92404
+    ],
+    "semantic_id": 562,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.661803278184261,
+      0.0,
+      0.7496775446714179
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359544621665,
+      0.0,
+      0.6963153737153036
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359561722679,
+      0.0,
+      0.6963153719525949
+     ]
+    },
+    "max_coverage": 0.20642578125,
+    "label": "the cabinet located next to the mirror. the cabinet serves as a dresser with a flat screen tv on top of it.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 27,
+    "observed_path_pose_indices": [
+     26,
+     27
+    ],
+    "goal_id": "phase1_13"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "attribute",
+     "evidence_text": "serves as a dresser"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's dresser\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_43",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located next to the mirror",
+   "instruction_en": "Go to the cabinet located next to the mirror.",
+   "object_id": "cabinet_562",
+   "goal_id": "phase1_13",
+   "target_metadata": {
+    "object_id": "cabinet_562",
+    "position_3d": [
+     4.44996,
+     0.48448,
+     11.92404
+    ],
+    "semantic_id": 562,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.661803278184261,
+      0.0,
+      0.7496775446714179
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359544621665,
+      0.0,
+      0.6963153737153036
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359561722679,
+      0.0,
+      0.6963153719525949
+     ]
+    },
+    "max_coverage": 0.20642578125,
+    "label": "the cabinet located next to the mirror. the cabinet serves as a dresser with a flat screen tv on top of it.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 27,
+    "observed_path_pose_indices": [
+     26,
+     27
+    ],
+    "goal_id": "phase1_13"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "relation",
+     "evidence_text": "located next to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_45",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Harper because keeps family mementos safe",
+   "instruction_en": "Go to the cabinet that is important to Harper because it keeps family mementos safe.",
+   "object_id": "cabinet_562",
+   "goal_id": "phase1_13",
+   "target_metadata": {
+    "object_id": "cabinet_562",
+    "position_3d": [
+     4.44996,
+     0.48448,
+     11.92404
+    ],
+    "semantic_id": 562,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.661803278184261,
+      0.0,
+      0.7496775446714179
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359544621665,
+      0.0,
+      0.6963153737153036
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359561722679,
+      0.0,
+      0.6963153719525949
+     ]
+    },
+    "max_coverage": 0.20642578125,
+    "label": "the cabinet located next to the mirror. the cabinet serves as a dresser with a flat screen tv on top of it.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 27,
+    "observed_path_pose_indices": [
+     26,
+     27
+    ],
+    "goal_id": "phase1_13"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "significance",
+     "evidence_text": "important to Harper because keeps family mementos safe"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_46",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: serves as a dresser; social: important to Harper because keeps family mementos safe",
+   "instruction_en": "Go to the cabinet that serves as a dresser and is important to Harper because it keeps family mementos safe.",
+   "object_id": "cabinet_562",
+   "goal_id": "phase1_13",
+   "target_metadata": {
+    "object_id": "cabinet_562",
+    "position_3d": [
+     4.44996,
+     0.48448,
+     11.92404
+    ],
+    "semantic_id": 562,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.661803278184261,
+      0.0,
+      0.7496775446714179
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359544621665,
+      0.0,
+      0.6963153737153036
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.5767507553100586,
+      0.050354525446891785,
+      12.454601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7177359561722679,
+      0.0,
+      0.6963153719525949
+     ]
+    },
+    "max_coverage": 0.20642578125,
+    "label": "the cabinet located next to the mirror. the cabinet serves as a dresser with a flat screen tv on top of it.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 27,
+    "observed_path_pose_indices": [
+     26,
+     27
+    ],
+    "goal_id": "phase1_13"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "attribute",
+     "evidence_text": "serves as a dresser"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_562",
+     "fact_type": "significance",
+     "evidence_text": "important to Harper because keeps family mementos safe"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_48",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; episodic: seen on the way to the table; social: Harper calls it \"Harper's cozy rug\"",
+   "instruction_en": "Go to the berber carpet that Harper calls \"Harper's cozy rug\" and that you passed on the way to the table.",
+   "object_id": "carpet_152",
+   "goal_id": "phase1_10",
+   "target_metadata": {
+    "object_id": "carpet_152",
+    "position_3d": [
+     4.5481,
+     0.00304,
+     4.41837
+    ],
+    "semantic_id": 152,
+    "first_observed_pose": {
+     "position": [
+      1.226750373840332,
+      0.050354525446891785,
+      1.3546013832092285
+     ],
+     "rotation": [
+      0.0,
+      -0.9805806701574598,
+      0.0,
+      0.19611616280548375
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.976750373840332,
+      0.050354525446891785,
+      1.5046014785766602
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.426751136779785,
+      0.050354525446891785,
+      6.304601192474365
+     ],
+     "rotation": [
+      0.0,
+      0.28978486415875937,
+      0.0,
+      0.9570918098617758
+     ]
+    },
+    "max_coverage": 0.199345703125,
+    "label": "berber carpet located in the proximity of the couch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_10"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_152",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_152",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_152",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's cozy rug\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"Harper's cozy rug\"",
+   "instruction_en": "Go to the carpet that Harper calls \"Harper's cozy rug.\"",
+   "object_id": "carpet_152",
+   "goal_id": "phase1_10",
+   "target_metadata": {
+    "object_id": "carpet_152",
+    "position_3d": [
+     4.5481,
+     0.00304,
+     4.41837
+    ],
+    "semantic_id": 152,
+    "first_observed_pose": {
+     "position": [
+      1.226750373840332,
+      0.050354525446891785,
+      1.3546013832092285
+     ],
+     "rotation": [
+      0.0,
+      -0.9805806701574598,
+      0.0,
+      0.19611616280548375
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.976750373840332,
+      0.050354525446891785,
+      1.5046014785766602
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.426751136779785,
+      0.050354525446891785,
+      6.304601192474365
+     ],
+     "rotation": [
+      0.0,
+      0.28978486415875937,
+      0.0,
+      0.9570918098617758
+     ]
+    },
+    "max_coverage": 0.199345703125,
+    "label": "berber carpet located in the proximity of the couch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_10"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_152",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's cozy rug\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_52",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; social: Harper calls it \"Harper's cozy rug\"",
+   "instruction_en": "Go to the berber carpet that Harper calls \"Harper's cozy rug.\"",
+   "object_id": "carpet_152",
+   "goal_id": "phase1_10",
+   "target_metadata": {
+    "object_id": "carpet_152",
+    "position_3d": [
+     4.5481,
+     0.00304,
+     4.41837
+    ],
+    "semantic_id": 152,
+    "first_observed_pose": {
+     "position": [
+      1.226750373840332,
+      0.050354525446891785,
+      1.3546013832092285
+     ],
+     "rotation": [
+      0.0,
+      -0.9805806701574598,
+      0.0,
+      0.19611616280548375
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.976750373840332,
+      0.050354525446891785,
+      1.5046014785766602
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.426751136779785,
+      0.050354525446891785,
+      6.304601192474365
+     ],
+     "rotation": [
+      0.0,
+      0.28978486415875937,
+      0.0,
+      0.9570918098617758
+     ]
+    },
+    "max_coverage": 0.199345703125,
+    "label": "berber carpet located in the proximity of the couch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_10"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_152",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_152",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's cozy rug\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_55",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located in the proximity of the couch",
+   "instruction_en": "Go to the carpet located near the couch.",
+   "object_id": "carpet_152",
+   "goal_id": "phase1_10",
+   "target_metadata": {
+    "object_id": "carpet_152",
+    "position_3d": [
+     4.5481,
+     0.00304,
+     4.41837
+    ],
+    "semantic_id": 152,
+    "first_observed_pose": {
+     "position": [
+      1.226750373840332,
+      0.050354525446891785,
+      1.3546013832092285
+     ],
+     "rotation": [
+      0.0,
+      -0.9805806701574598,
+      0.0,
+      0.19611616280548375
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.976750373840332,
+      0.050354525446891785,
+      1.5046014785766602
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.426751136779785,
+      0.050354525446891785,
+      6.304601192474365
+     ],
+     "rotation": [
+      0.0,
+      0.28978486415875937,
+      0.0,
+      0.9570918098617758
+     ]
+    },
+    "max_coverage": 0.199345703125,
+    "label": "berber carpet located in the proximity of the couch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_10"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_152",
+     "fact_type": "relation",
+     "evidence_text": "located in the proximity of the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_57",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"Harper's yoga carpet\"",
+   "instruction_en": "Go to the carpet that Harper calls \"Harper's yoga carpet.\"",
+   "object_id": "carpet_153",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_153",
+    "position_3d": [
+     4.79958,
+     0.04108,
+     8.28147
+    ],
+    "semantic_id": 153,
+    "label": "berber carpet located near the couch, table, armchair, step, mirror, shelf, table lamp, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.226750373840332,
+      0.050354525446891785,
+      9.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.0978125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_153",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's yoga carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_58",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; social: Harper calls it \"Harper's yoga carpet\"",
+   "instruction_en": "Go to the berber carpet that Harper calls \"Harper's yoga carpet.\"",
+   "object_id": "carpet_153",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_153",
+    "position_3d": [
+     4.79958,
+     0.04108,
+     8.28147
+    ],
+    "semantic_id": 153,
+    "label": "berber carpet located near the couch, table, armchair, step, mirror, shelf, table lamp, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.226750373840332,
+      0.050354525446891785,
+      9.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.0978125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_153",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_153",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's yoga carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_60",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; episodic: seen on the way to the table; social: Harper calls it \"Harper's yoga carpet\"",
+   "instruction_en": "Go to the berber carpet that Harper calls her yoga carpet, which you saw on the way to the table.",
+   "object_id": "carpet_153",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_153",
+    "position_3d": [
+     4.79958,
+     0.04108,
+     8.28147
+    ],
+    "semantic_id": 153,
+    "label": "berber carpet located near the couch, table, armchair, step, mirror, shelf, table lamp, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.226750373840332,
+      0.050354525446891785,
+      9.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.0978125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_153",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_153",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_153",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's yoga carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_63",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Aiko calls it \"the round carpet\"",
+   "instruction_en": "Go to the carpet that Aiko calls the round carpet.",
+   "object_id": "carpet_567",
+   "goal_id": "phase1_12",
+   "target_metadata": {
+    "object_id": "carpet_567",
+    "position_3d": [
+     4.16214,
+     0.01715,
+     14.94475
+    ],
+    "semantic_id": 567,
+    "first_observed_pose": {
+     "position": [
+      0.3267507553100586,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5767507553100586,
+      0.050354525446891785,
+      12.204601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7358822867326472,
+      0.0,
+      0.6771094889847062
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.626750946044922,
+      0.050354525446891785,
+      13.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.910633133012718,
+      0.0,
+      0.4132157996246533
+     ]
+    },
+    "max_coverage": 0.13934244791666667,
+    "label": "carpet located beside the circular sofa and armchair.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 207,
+    "last_waypoint_idx": 209,
+    "observed_path_pose_indices": [
+     207,
+     208,
+     209
+    ],
+    "goal_id": "phase1_12"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "shared-reference",
+     "evidence_text": "Aiko calls it \"the round carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_64",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the couch; social: Harper calls it \"Harper's yoga carpet\"",
+   "instruction_en": "Go to the carpet near the couch that Harper calls her yoga carpet.",
+   "object_id": "carpet_153",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_153",
+    "position_3d": [
+     4.79958,
+     0.04108,
+     8.28147
+    ],
+    "semantic_id": 153,
+    "label": "berber carpet located near the couch, table, armchair, step, mirror, shelf, table lamp, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.226750373840332,
+      0.050354525446891785,
+      9.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.0978125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_153",
+     "fact_type": "relation",
+     "evidence_text": "located near the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_153",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's yoga carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_67",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the couch",
+   "instruction_en": "Go to the carpet located near the couch.",
+   "object_id": "carpet_153",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_153",
+    "position_3d": [
+     4.79958,
+     0.04108,
+     8.28147
+    ],
+    "semantic_id": 153,
+    "label": "berber carpet located near the couch, table, armchair, step, mirror, shelf, table lamp, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.226750373840332,
+      0.050354525446891785,
+      9.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.0978125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_153",
+     "fact_type": "relation",
+     "evidence_text": "located near the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_69",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Aiko because Aiko’s hangout spot",
+   "instruction_en": "Go to the carpet that is important to Aiko because it is Aiko’s hangout spot.",
+   "object_id": "carpet_567",
+   "goal_id": "phase1_12",
+   "target_metadata": {
+    "object_id": "carpet_567",
+    "position_3d": [
+     4.16214,
+     0.01715,
+     14.94475
+    ],
+    "semantic_id": 567,
+    "first_observed_pose": {
+     "position": [
+      0.3267507553100586,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5767507553100586,
+      0.050354525446891785,
+      12.204601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7358822867326472,
+      0.0,
+      0.6771094889847062
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.626750946044922,
+      0.050354525446891785,
+      13.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.910633133012718,
+      0.0,
+      0.4132157996246533
+     ]
+    },
+    "max_coverage": 0.13934244791666667,
+    "label": "carpet located beside the circular sofa and armchair.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 207,
+    "last_waypoint_idx": 209,
+    "observed_path_pose_indices": [
+     207,
+     208,
+     209
+    ],
+    "goal_id": "phase1_12"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "significance",
+     "evidence_text": "important to Aiko because Aiko’s hangout spot"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_70",
+   "reason": "The instruction combines perceptual relation and social dynamics cues.",
+   "cue_summary": "perceptual: located beside the circular sofa; social: previously Aiko sits here; now chat to Yuna started using it for painting sessions",
+   "instruction_en": "Go to the carpet beside the circular sofa that Aiko used to sit on, but now Yuna uses for painting sessions.",
+   "object_id": "carpet_567",
+   "goal_id": "phase1_12",
+   "target_metadata": {
+    "object_id": "carpet_567",
+    "position_3d": [
+     4.16214,
+     0.01715,
+     14.94475
+    ],
+    "semantic_id": 567,
+    "first_observed_pose": {
+     "position": [
+      0.3267507553100586,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5767507553100586,
+      0.050354525446891785,
+      12.204601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7358822867326472,
+      0.0,
+      0.6771094889847062
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.626750946044922,
+      0.050354525446891785,
+      13.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.910633133012718,
+      0.0,
+      0.4132157996246533
+     ]
+    },
+    "max_coverage": 0.13934244791666667,
+    "label": "carpet located beside the circular sofa and armchair.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 207,
+    "last_waypoint_idx": 209,
+    "observed_path_pose_indices": [
+     207,
+     208,
+     209
+    ],
+    "goal_id": "phase1_12"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "relation",
+     "evidence_text": "located beside the circular sofa"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Aiko sits here; now chat to Yuna started using it for painting sessions"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_71",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: located beside the circular sofa; episodic: seen on the way to the table",
+   "instruction_en": "Go to the carpet beside the circular sofa that you saw on the way to the table.",
+   "object_id": "carpet_567",
+   "goal_id": "phase1_12",
+   "target_metadata": {
+    "object_id": "carpet_567",
+    "position_3d": [
+     4.16214,
+     0.01715,
+     14.94475
+    ],
+    "semantic_id": 567,
+    "first_observed_pose": {
+     "position": [
+      0.3267507553100586,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5767507553100586,
+      0.050354525446891785,
+      12.204601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7358822867326472,
+      0.0,
+      0.6771094889847062
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.626750946044922,
+      0.050354525446891785,
+      13.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.910633133012718,
+      0.0,
+      0.4132157996246533
+     ]
+    },
+    "max_coverage": 0.13934244791666667,
+    "label": "carpet located beside the circular sofa and armchair.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 207,
+    "last_waypoint_idx": 209,
+    "observed_path_pose_indices": [
+     207,
+     208,
+     209
+    ],
+    "goal_id": "phase1_12"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "relation",
+     "evidence_text": "located beside the circular sofa"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_72",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: located beside the circular sofa; episodic: seen on the way to the table; social: previously Aiko sits here; now chat to Yuna started using it for painting sessions",
+   "instruction_en": "Go to the carpet beside the circular sofa that was spotted on the way to the table, where Aiko used to sit but now Yuna has started using it for painting sessions.",
+   "object_id": "carpet_567",
+   "goal_id": "phase1_12",
+   "target_metadata": {
+    "object_id": "carpet_567",
+    "position_3d": [
+     4.16214,
+     0.01715,
+     14.94475
+    ],
+    "semantic_id": 567,
+    "first_observed_pose": {
+     "position": [
+      0.3267507553100586,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5767507553100586,
+      0.050354525446891785,
+      12.204601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7358822867326472,
+      0.0,
+      0.6771094889847062
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.626750946044922,
+      0.050354525446891785,
+      13.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.910633133012718,
+      0.0,
+      0.4132157996246533
+     ]
+    },
+    "max_coverage": 0.13934244791666667,
+    "label": "carpet located beside the circular sofa and armchair.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 207,
+    "last_waypoint_idx": 209,
+    "observed_path_pose_indices": [
+     207,
+     208,
+     209
+    ],
+    "goal_id": "phase1_12"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "relation",
+     "evidence_text": "located beside the circular sofa"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Aiko sits here; now chat to Yuna started using it for painting sessions"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_73",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located beside the circular sofa",
+   "instruction_en": "Go to the carpet located beside the circular sofa.",
+   "object_id": "carpet_567",
+   "goal_id": "phase1_12",
+   "target_metadata": {
+    "object_id": "carpet_567",
+    "position_3d": [
+     4.16214,
+     0.01715,
+     14.94475
+    ],
+    "semantic_id": 567,
+    "first_observed_pose": {
+     "position": [
+      0.3267507553100586,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5767507553100586,
+      0.050354525446891785,
+      12.204601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7358822867326472,
+      0.0,
+      0.6771094889847062
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.626750946044922,
+      0.050354525446891785,
+      13.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.910633133012718,
+      0.0,
+      0.4132157996246533
+     ]
+    },
+    "max_coverage": 0.13934244791666667,
+    "label": "carpet located beside the circular sofa and armchair.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 207,
+    "last_waypoint_idx": 209,
+    "observed_path_pose_indices": [
+     207,
+     208,
+     209
+    ],
+    "goal_id": "phase1_12"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "relation",
+     "evidence_text": "located beside the circular sofa"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_75",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"the family's dryer\"",
+   "instruction_en": "Go to the clothes dryer that Harper refers to as the family's dryer.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the family's dryer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_76",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located beside the circular sofa; social: Aiko calls it \"the round carpet\"",
+   "instruction_en": "Go to the carpet beside the circular sofa that Aiko calls the round carpet.",
+   "object_id": "carpet_567",
+   "goal_id": "phase1_12",
+   "target_metadata": {
+    "object_id": "carpet_567",
+    "position_3d": [
+     4.16214,
+     0.01715,
+     14.94475
+    ],
+    "semantic_id": 567,
+    "first_observed_pose": {
+     "position": [
+      0.3267507553100586,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5767507553100586,
+      0.050354525446891785,
+      12.204601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7358822867326472,
+      0.0,
+      0.6771094889847062
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.626750946044922,
+      0.050354525446891785,
+      13.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.910633133012718,
+      0.0,
+      0.4132157996246533
+     ]
+    },
+    "max_coverage": 0.13934244791666667,
+    "label": "carpet located beside the circular sofa and armchair.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 207,
+    "last_waypoint_idx": 209,
+    "observed_path_pose_indices": [
+     207,
+     208,
+     209
+    ],
+    "goal_id": "phase1_12"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "relation",
+     "evidence_text": "located beside the circular sofa"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "shared-reference",
+     "evidence_text": "Aiko calls it \"the round carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_77",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: located below the washing machine; episodic: seen on the way to the table",
+   "instruction_en": "Go to the clothes dryer below the washing machine that you saw on the way to the table.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "relation",
+     "evidence_text": "located below the washing machine"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_78",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: located below the washing machine; episodic: seen on the way to the table; social: Harper calls it \"the family's dryer\"",
+   "instruction_en": "Go to the clothes dryer below the washing machine that you saw on the way to the table and that Harper calls the family's dryer.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "relation",
+     "evidence_text": "located below the washing machine"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the family's dryer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_79",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located below the washing machine",
+   "instruction_en": "Go to the clothes dryer located below the washing machine.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "relation",
+     "evidence_text": "located below the washing machine"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_80",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the carpet we came across twice.",
+   "object_id": "carpet_567",
+   "goal_id": "phase1_12",
+   "target_metadata": {
+    "object_id": "carpet_567",
+    "position_3d": [
+     4.16214,
+     0.01715,
+     14.94475
+    ],
+    "semantic_id": 567,
+    "first_observed_pose": {
+     "position": [
+      0.3267507553100586,
+      0.050354525446891785,
+      11.954601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.5767507553100586,
+      0.050354525446891785,
+      12.204601287841797
+     ],
+     "rotation": [
+      0.0,
+      -0.7358822867326472,
+      0.0,
+      0.6771094889847062
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.626750946044922,
+      0.050354525446891785,
+      13.554601669311523
+     ],
+     "rotation": [
+      0.0,
+      -0.910633133012718,
+      0.0,
+      0.4132157996246533
+     ]
+    },
+    "max_coverage": 0.13934244791666667,
+    "label": "carpet located beside the circular sofa and armchair.",
+    "room_id": "room_13",
+    "first_waypoint_idx": 207,
+    "last_waypoint_idx": 209,
+    "observed_path_pose_indices": [
+     207,
+     208,
+     209
+    ],
+    "goal_id": "phase1_12"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_567",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_81",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"the big oven\"",
+   "instruction_en": "Go to the oven and stove that Harper calls the big oven.",
+   "object_id": "oven and stove_119",
+   "goal_id": "phase1_7",
+   "target_metadata": {
+    "object_id": "oven and stove_119",
+    "position_3d": [
+     -2.5066,
+     0.53364,
+     4.927
+    ],
+    "semantic_id": 119,
+    "first_observed_pose": {
+     "position": [
+      -0.6232490539550781,
+      0.050354525446891785,
+      3.404601573944092
+     ],
+     "rotation": [
+      0.0,
+      0.923878924251572,
+      0.0,
+      0.38268490083064205
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327410490387,
+      0.0,
+      0.22982173907220974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327413796571,
+      0.0,
+      0.22982173767213043
+     ]
+    },
+    "max_coverage": 0.07571940104166666,
+    "label": "stainless steel oven and stove located on a table within the room.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 88,
+    "last_waypoint_idx": 89,
+    "observed_path_pose_indices": [
+     88,
+     89
+    ],
+    "goal_id": "phase1_7"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the big oven\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_82",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located below the washing machine; social: Harper calls it \"the family's dryer\"",
+   "instruction_en": "Go to the clothes dryer below the washing machine that Harper calls the family's dryer.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "relation",
+     "evidence_text": "located below the washing machine"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the family's dryer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_83",
+   "reason": "The instruction combines perceptual relation and episodic frequency cues.",
+   "cue_summary": "perceptual: located below the washing machine; episodic: we only came across it once",
+   "instruction_en": "Go to the clothes dryer located below the washing machine that we only came across once.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "relation",
+     "evidence_text": "located below the washing machine"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_84",
+   "reason": "The instruction combines perceptual relation, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: located below the washing machine; episodic: we only came across it once; social: Harper calls it \"the family's dryer\"",
+   "instruction_en": "Go to the family's dryer, which Harper calls it, found below the washing machine and only encountered once.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "relation",
+     "evidence_text": "located below the washing machine"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the family's dryer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_85",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: white robe",
+   "instruction_en": "Go to the white robe.",
+   "object_id": "clothes_594",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "clothes_594",
+    "position_3d": [
+     -2.63027,
+     1.04403,
+     11.22033
+    ],
+    "semantic_id": 594,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.41192998286345556,
+      0.0,
+      0.9112155009755449
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      -0.8254533595482983,
+      0.0,
+      0.5644703280159443
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.5355859375,
+    "label": "white robe hanging on a rack. to locate the target object, refer to the support beam located on the left side. the clothes are within the region bounded by the support beam and the closet area for hanging clothes.",
+    "room_id": "room_15",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     22,
+     23,
+     24
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_594",
+     "fact_type": "attribute",
+     "evidence_text": "white robe"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_86",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the table",
+   "instruction_en": "Go to the clothes dryer that was seen on the way to the table.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_87",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"the cleaning station\"",
+   "instruction_en": "Go to the cleaning station, as Harper calls the sink cabinet.",
+   "object_id": "sink cabinet_289",
+   "goal_id": "phase1_11",
+   "target_metadata": {
+    "object_id": "sink cabinet_289",
+    "position_3d": [
+     3.35343,
+     0.62081,
+     -2.21951
+    ],
+    "semantic_id": 289,
+    "first_observed_pose": {
+     "position": [
+      6.3767499923706055,
+      0.050354525446891785,
+      1.5046014785766602
+     ],
+     "rotation": [
+      0.0,
+      0.4718571170399697,
+      0.0,
+      0.8816750314592834
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.926751136779785,
+      0.050354525446891785,
+      0.4046010971069336
+     ],
+     "rotation": [
+      0.0,
+      0.27958800385647004,
+      0.0,
+      0.9601200696264789
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      0.18224064128735915,
+      0.0,
+      0.9832539593935904
+     ]
+    },
+    "max_coverage": 0.06280598958333333,
+    "label": "sink cabinet. it is located next to the mirror on the left side, between the flower vase on the right and the lamp slightly further towards the top.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 140,
+    "last_waypoint_idx": 140,
+    "observed_path_pose_indices": [
+     140
+    ],
+    "goal_id": "phase1_11"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "sink cabinet_289",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the cleaning station\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_88",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: stainless steel oven and stove; social: Harper calls it \"the big oven\"",
+   "instruction_en": "Go to the stainless steel oven and stove that Harper calls the big oven.",
+   "object_id": "oven and stove_119",
+   "goal_id": "phase1_7",
+   "target_metadata": {
+    "object_id": "oven and stove_119",
+    "position_3d": [
+     -2.5066,
+     0.53364,
+     4.927
+    ],
+    "semantic_id": 119,
+    "first_observed_pose": {
+     "position": [
+      -0.6232490539550781,
+      0.050354525446891785,
+      3.404601573944092
+     ],
+     "rotation": [
+      0.0,
+      0.923878924251572,
+      0.0,
+      0.38268490083064205
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327410490387,
+      0.0,
+      0.22982173907220974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327413796571,
+      0.0,
+      0.22982173767213043
+     ]
+    },
+    "max_coverage": 0.07571940104166666,
+    "label": "stainless steel oven and stove located on a table within the room.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 88,
+    "last_waypoint_idx": 89,
+    "observed_path_pose_indices": [
+     88,
+     89
+    ],
+    "goal_id": "phase1_7"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "attribute",
+     "evidence_text": "stainless steel oven and stove"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the big oven\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_89",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: located below the washing machine; episodic: it was the 16th one we noticed",
+   "instruction_en": "Go to the clothes dryer located below the washing machine, which was the 16th thing we noticed.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "relation",
+     "evidence_text": "located below the washing machine"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "order",
+     "evidence_text": "it was the 16th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_90",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: stainless steel oven and stove; episodic: seen on the way to the table; social: Harper calls it \"the big oven\"",
+   "instruction_en": "Go to the stainless steel oven and stove, seen on the way to the table, that Harper calls the big oven.",
+   "object_id": "oven and stove_119",
+   "goal_id": "phase1_7",
+   "target_metadata": {
+    "object_id": "oven and stove_119",
+    "position_3d": [
+     -2.5066,
+     0.53364,
+     4.927
+    ],
+    "semantic_id": 119,
+    "first_observed_pose": {
+     "position": [
+      -0.6232490539550781,
+      0.050354525446891785,
+      3.404601573944092
+     ],
+     "rotation": [
+      0.0,
+      0.923878924251572,
+      0.0,
+      0.38268490083064205
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327410490387,
+      0.0,
+      0.22982173907220974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327413796571,
+      0.0,
+      0.22982173767213043
+     ]
+    },
+    "max_coverage": 0.07571940104166666,
+    "label": "stainless steel oven and stove located on a table within the room.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 88,
+    "last_waypoint_idx": 89,
+    "observed_path_pose_indices": [
+     88,
+     89
+    ],
+    "goal_id": "phase1_7"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "attribute",
+     "evidence_text": "stainless steel oven and stove"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the big oven\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_91",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: hanging on a rack",
+   "instruction_en": "Go to the clothes hanging on a rack.",
+   "object_id": "clothes_594",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "clothes_594",
+    "position_3d": [
+     -2.63027,
+     1.04403,
+     11.22033
+    ],
+    "semantic_id": 594,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.41192998286345556,
+      0.0,
+      0.9112155009755449
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      -0.8254533595482983,
+      0.0,
+      0.5644703280159443
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.5355859375,
+    "label": "white robe hanging on a rack. to locate the target object, refer to the support beam located on the left side. the clothes are within the region bounded by the support beam and the closet area for hanging clothes.",
+    "room_id": "room_15",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     22,
+     23,
+     24
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_594",
+     "fact_type": "relation",
+     "evidence_text": "hanging on a rack"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_92",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the clothes dryer that we only came across once.",
+   "object_id": "clothes dryer_339",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "clothes dryer_339",
+    "position_3d": [
+     -1.55755,
+     0.53937,
+     7.72958
+    ],
+    "semantic_id": 339,
+    "first_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.015146401393607296,
+      0.0,
+      0.9998852866828394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.1732492446899414,
+      0.050354525446891785,
+      9.254600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.01514640190939453,
+      0.0,
+      0.9998852866750262
+     ]
+    },
+    "max_coverage": 0.044000651041666665,
+    "label": "clothes dryer, which is located below the washing machine and to the right of the ironing board.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 105,
+    "last_waypoint_idx": 105,
+    "observed_path_pose_indices": [
+     105
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes dryer_339",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_93",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Harper because keeps family organized",
+   "instruction_en": "Go to the sink cabinet that is important to Harper because it keeps the family organized.",
+   "object_id": "sink cabinet_289",
+   "goal_id": "phase1_11",
+   "target_metadata": {
+    "object_id": "sink cabinet_289",
+    "position_3d": [
+     3.35343,
+     0.62081,
+     -2.21951
+    ],
+    "semantic_id": 289,
+    "first_observed_pose": {
+     "position": [
+      6.3767499923706055,
+      0.050354525446891785,
+      1.5046014785766602
+     ],
+     "rotation": [
+      0.0,
+      0.4718571170399697,
+      0.0,
+      0.8816750314592834
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.926751136779785,
+      0.050354525446891785,
+      0.4046010971069336
+     ],
+     "rotation": [
+      0.0,
+      0.27958800385647004,
+      0.0,
+      0.9601200696264789
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.576750755310059,
+      0.050354525446891785,
+      -0.14539861679077148
+     ],
+     "rotation": [
+      0.0,
+      0.18224064128735915,
+      0.0,
+      0.9832539593935904
+     ]
+    },
+    "max_coverage": 0.06280598958333333,
+    "label": "sink cabinet. it is located next to the mirror on the left side, between the flower vase on the right and the lamp slightly further towards the top.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 140,
+    "last_waypoint_idx": 140,
+    "observed_path_pose_indices": [
+     140
+    ],
+    "goal_id": "phase1_11"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "sink cabinet_289",
+     "fact_type": "significance",
+     "evidence_text": "important to Harper because keeps family organized"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_94",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located on a table; social: Harper calls it \"the big oven\"",
+   "instruction_en": "Go to the oven and stove located on a table that Harper calls the big oven.",
+   "object_id": "oven and stove_119",
+   "goal_id": "phase1_7",
+   "target_metadata": {
+    "object_id": "oven and stove_119",
+    "position_3d": [
+     -2.5066,
+     0.53364,
+     4.927
+    ],
+    "semantic_id": 119,
+    "first_observed_pose": {
+     "position": [
+      -0.6232490539550781,
+      0.050354525446891785,
+      3.404601573944092
+     ],
+     "rotation": [
+      0.0,
+      0.923878924251572,
+      0.0,
+      0.38268490083064205
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327410490387,
+      0.0,
+      0.22982173907220974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327413796571,
+      0.0,
+      0.22982173767213043
+     ]
+    },
+    "max_coverage": 0.07571940104166666,
+    "label": "stainless steel oven and stove located on a table within the room.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 88,
+    "last_waypoint_idx": 89,
+    "observed_path_pose_indices": [
+     88,
+     89
+    ],
+    "goal_id": "phase1_7"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "relation",
+     "evidence_text": "located on a table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the big oven\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_95",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: white robe; episodic: seen on the way to the table",
+   "instruction_en": "Go to the white robe that was seen on the way to the table.",
+   "object_id": "clothes_594",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "clothes_594",
+    "position_3d": [
+     -2.63027,
+     1.04403,
+     11.22033
+    ],
+    "semantic_id": 594,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.41192998286345556,
+      0.0,
+      0.9112155009755449
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      -0.8254533595482983,
+      0.0,
+      0.5644703280159443
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.5355859375,
+    "label": "white robe hanging on a rack. to locate the target object, refer to the support beam located on the left side. the clothes are within the region bounded by the support beam and the closet area for hanging clothes.",
+    "room_id": "room_15",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     22,
+     23,
+     24
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_594",
+     "fact_type": "attribute",
+     "evidence_text": "white robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_594",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_96",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: stainless steel oven and stove; episodic: we came across it twice; social: Harper calls it \"the big oven\"",
+   "instruction_en": "Go to the stainless steel oven and stove that we passed twice and that Harper refers to as the big oven.",
+   "object_id": "oven and stove_119",
+   "goal_id": "phase1_7",
+   "target_metadata": {
+    "object_id": "oven and stove_119",
+    "position_3d": [
+     -2.5066,
+     0.53364,
+     4.927
+    ],
+    "semantic_id": 119,
+    "first_observed_pose": {
+     "position": [
+      -0.6232490539550781,
+      0.050354525446891785,
+      3.404601573944092
+     ],
+     "rotation": [
+      0.0,
+      0.923878924251572,
+      0.0,
+      0.38268490083064205
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327410490387,
+      0.0,
+      0.22982173907220974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.773249626159668,
+      0.050354525446891785,
+      3.5546011924743652
+     ],
+     "rotation": [
+      0.0,
+      0.9732327413796571,
+      0.0,
+      0.22982173767213043
+     ]
+    },
+    "max_coverage": 0.07571940104166666,
+    "label": "stainless steel oven and stove located on a table within the room.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 88,
+    "last_waypoint_idx": 89,
+    "observed_path_pose_indices": [
+     88,
+     89
+    ],
+    "goal_id": "phase1_7"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "attribute",
+     "evidence_text": "stainless steel oven and stove"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_119",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the big oven\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_97",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: the white couch",
+   "instruction_en": "Go to the white couch.",
+   "object_id": "couch_84",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_84",
+    "position_3d": [
+     3.89104,
+     0.48495,
+     7.55614
+    ],
+    "semantic_id": 84,
+    "label": "the white couch with blue pillows. it is located to the left of a table and a table lamp and towards the bottom of a painting.",
+    "first_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.3267507553100586,
+      0.050354525446891785,
+      9.65460205078125
+     ],
+     "rotation": [
+      0.0,
+      -0.382680495440421,
+      0.0,
+      0.9238807490198472
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.476750373840332,
+      0.050354525446891785,
+      9.504600524902344
+     ],
+     "rotation": [
+      0.0,
+      -0.07294131261877385,
+      0.0,
+      0.997336234633762
+     ]
+    },
+    "max_coverage": 0.12419596354166666,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_84",
+     "fact_type": "attribute",
+     "evidence_text": "the white couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_98",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the table",
+   "instruction_en": "Go to the clothes that were seen on the way to the table.",
+   "object_id": "clothes_594",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "clothes_594",
+    "position_3d": [
+     -2.63027,
+     1.04403,
+     11.22033
+    ],
+    "semantic_id": 594,
+    "first_observed_pose": {
+     "position": [
+      -1.1732492446899414,
+      0.050354525446891785,
+      12.704601287841797
+     ],
+     "rotation": [
+      0.0,
+      0.41192998286345556,
+      0.0,
+      0.9112155009755449
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      -0.8254533595482983,
+      0.0,
+      0.5644703280159443
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.584332227706909,
+      0.050354525446891785,
+      11.541899681091309
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.5355859375,
+    "label": "white robe hanging on a rack. to locate the target object, refer to the support beam located on the left side. the clothes are within the region bounded by the support beam and the closet area for hanging clothes.",
+    "room_id": "room_15",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     22,
+     23,
+     24
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_594",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_99",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Yuna calls it \"mom's dinner table\"",
+   "instruction_en": "Go to the table that Yuna calls mom's dinner table.",
+   "object_id": "table_101",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "table_101",
+    "position_3d": [
+     4.30606,
+     0.38043,
+     4.52543
+    ],
+    "semantic_id": 101,
+    "label": "large wooden dining table located on the shelf to the left of the painting and right of the lamp.",
+    "first_observed_pose": {
+     "position": [
+      1.226750373840332,
+      0.050354525446891785,
+      1.3546013832092285
+     ],
+     "rotation": [
+      0.0,
+      -0.9805806701574598,
+      0.0,
+      0.19611616280548375
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.226750373840332,
+      0.050354525446891785,
+      1.3546013832092285
+     ],
+     "rotation": [
+      0.0,
+      -0.9805806701574598,
+      0.0,
+      0.19611616280548375
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.126750946044922,
+      0.050354525446891785,
+      5.954601764678955
+     ],
+     "rotation": [
+      0.0,
+      -0.6603137381336183,
+      0.0,
+      0.7509898582750685
+     ]
+    },
+    "max_coverage": 0.07174153645833334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "table_101",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"mom's dinner table\""
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

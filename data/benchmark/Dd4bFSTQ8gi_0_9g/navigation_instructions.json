@@ -1,0 +1,6890 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "Dd4bFSTQ8gi_0_9g",
+ "scene_id": "Dd4bFSTQ8gi",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: white cabinet",
+   "instruction_en": "Go to the white bathroom cabinet.",
+   "object_id": "bathroom cabinet_351",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_351",
+    "position_3d": [
+     -2.32484,
+     0.51125,
+     2.88773
+    ],
+    "semantic_id": 351,
+    "first_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.285295009613037,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.1387011673395791,
+      0.0,
+      0.9903342800179332
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012242838541666667,
+    "label": "bathroom cabinet, which is located near the sink. the bathroom cabinet is a white cabinet with a mirror above it.",
+    "room_id": "room_8",
+    "first_waypoint_idx": 80,
+    "last_waypoint_idx": 80,
+    "observed_path_pose_indices": [
+     80
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "attribute",
+     "evidence_text": "white cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_1",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 12th one we noticed",
+   "instruction_en": "Go to the bed that was the 12th thing we noticed.",
+   "object_id": "bed_311",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_311",
+    "position_3d": [
+     -0.69007,
+     0.53171,
+     6.42442
+    ],
+    "semantic_id": 311,
+    "label": "the queen-sized bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7647051811218262,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.9238792456904517,
+      0.0,
+      0.38268412481110575
+     ]
+    },
+    "max_coverage": 0.057216796875,
+    "room_id": "room_6",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_311",
+     "fact_type": "order",
+     "evidence_text": "it was the 12th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Olivia because Olivia makes sure it's always stocked",
+   "instruction_en": "Go to the bathroom cabinet that Olivia always keeps stocked.",
+   "object_id": "bathroom cabinet_351",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_351",
+    "position_3d": [
+     -2.32484,
+     0.51125,
+     2.88773
+    ],
+    "semantic_id": 351,
+    "first_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.285295009613037,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.1387011673395791,
+      0.0,
+      0.9903342800179332
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012242838541666667,
+    "label": "bathroom cabinet, which is located near the sink. the bathroom cabinet is a white cabinet with a mirror above it.",
+    "room_id": "room_8",
+    "first_waypoint_idx": 80,
+    "last_waypoint_idx": 80,
+    "observed_path_pose_indices": [
+     80
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "significance",
+     "evidence_text": "important to Olivia because Olivia makes sure it's always stocked"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: white cabinet; social: important to Olivia because Olivia makes sure it's always stocked",
+   "instruction_en": "Go to the white bathroom cabinet that Olivia always keeps stocked.",
+   "object_id": "bathroom cabinet_351",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_351",
+    "position_3d": [
+     -2.32484,
+     0.51125,
+     2.88773
+    ],
+    "semantic_id": 351,
+    "first_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.285295009613037,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.1387011673395791,
+      0.0,
+      0.9903342800179332
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012242838541666667,
+    "label": "bathroom cabinet, which is located near the sink. the bathroom cabinet is a white cabinet with a mirror above it.",
+    "room_id": "room_8",
+    "first_waypoint_idx": 80,
+    "last_waypoint_idx": 80,
+    "observed_path_pose_indices": [
+     80
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "attribute",
+     "evidence_text": "white cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "significance",
+     "evidence_text": "important to Olivia because Olivia makes sure it's always stocked"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: white cabinet; episodic: seen on the way to the rug",
+   "instruction_en": "Go to the white bathroom cabinet you saw on the way to the rug.",
+   "object_id": "bathroom cabinet_351",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_351",
+    "position_3d": [
+     -2.32484,
+     0.51125,
+     2.88773
+    ],
+    "semantic_id": 351,
+    "first_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.285295009613037,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.1387011673395791,
+      0.0,
+      0.9903342800179332
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012242838541666667,
+    "label": "bathroom cabinet, which is located near the sink. the bathroom cabinet is a white cabinet with a mirror above it.",
+    "room_id": "room_8",
+    "first_waypoint_idx": 80,
+    "last_waypoint_idx": 80,
+    "observed_path_pose_indices": [
+     80
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "attribute",
+     "evidence_text": "white cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: white cabinet; episodic: seen on the way to the rug; social: important to Olivia because Olivia makes sure it's always stocked",
+   "instruction_en": "Go to the white bathroom cabinet you saw on the way to the rug that Olivia always keeps stocked.",
+   "object_id": "bathroom cabinet_351",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_351",
+    "position_3d": [
+     -2.32484,
+     0.51125,
+     2.88773
+    ],
+    "semantic_id": 351,
+    "first_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.285295009613037,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.1387011673395791,
+      0.0,
+      0.9903342800179332
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012242838541666667,
+    "label": "bathroom cabinet, which is located near the sink. the bathroom cabinet is a white cabinet with a mirror above it.",
+    "room_id": "room_8",
+    "first_waypoint_idx": 80,
+    "last_waypoint_idx": 80,
+    "observed_path_pose_indices": [
+     80
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "attribute",
+     "evidence_text": "white cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "significance",
+     "evidence_text": "important to Olivia because Olivia makes sure it's always stocked"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_7",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 7th one we noticed",
+   "instruction_en": "Go to the couch that was the 7th thing we noticed.",
+   "object_id": "couch_171",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_171",
+    "position_3d": [
+     3.16511,
+     0.40458,
+     3.02359
+    ],
+    "semantic_id": 171,
+    "label": "couch that is located near the painting, pillow, and rug. it is a brown couch with blue pillows.",
+    "first_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      2.1048426628112793
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798366397856,
+      0.0,
+      0.38268269813311806
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      2.1048426628112793
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798310549354,
+      0.0,
+      0.3826827116161692
+     ]
+    },
+    "max_coverage": 0.12530598958333333,
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 11,
+    "observed_path_pose_indices": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     11
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_171",
+     "fact_type": "order",
+     "evidence_text": "it was the 7th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Sora calls it \"Sora's purple bed\"",
+   "instruction_en": "Go to the bed Sora calls Sora's purple bed.",
+   "object_id": "bed_280",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_280",
+    "position_3d": [
+     3.60785,
+     0.48284,
+     6.44795
+    ],
+    "semantic_id": 280,
+    "label": "bed with a purple comforter. it is located above the pillow and to the right of the painting.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.5758999586105347,
+      0.06882309913635254,
+      5.454843044281006
+     ],
+     "rotation": [
+      0.0,
+      -0.6765303134999529,
+      0.0,
+      0.7364147845580339
+     ]
+    },
+    "max_coverage": 0.18932942708333333,
+    "room_id": "room_5",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"Sora's purple bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Olivia kept her skincare in it; now James uses it for his shaving kit",
+   "instruction_en": "Go to the bathroom cabinet that Olivia used for her skincare and now James uses for his shaving kit.",
+   "object_id": "bathroom cabinet_384",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bathroom cabinet_384",
+    "position_3d": [
+     -3.18727,
+     0.42711,
+     2.90344
+    ],
+    "semantic_id": 384,
+    "label": "bathroom cabinet. it is located near the sink. it is also next to the mirror. look for a white bathroom cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.998729723712953,
+      0.0,
+      0.05038788517340892
+     ]
+    },
+    "max_coverage": 0.09579427083333333,
+    "room_id": "room_9",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     30
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Olivia kept her skincare in it; now James uses it for his shaving kit"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_11",
+   "reason": "The instruction combines perceptual relation and social significance cues.",
+   "cue_summary": "perceptual: located near the sink; social: important to Olivia because Olivia makes sure it's always stocked",
+   "instruction_en": "Go to the bathroom cabinet near the sink that Olivia always keeps stocked.",
+   "object_id": "bathroom cabinet_351",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_351",
+    "position_3d": [
+     -2.32484,
+     0.51125,
+     2.88773
+    ],
+    "semantic_id": 351,
+    "first_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.285295009613037,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.1387011673395791,
+      0.0,
+      0.9903342800179332
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012242838541666667,
+    "label": "bathroom cabinet, which is located near the sink. the bathroom cabinet is a white cabinet with a mirror above it.",
+    "room_id": "room_8",
+    "first_waypoint_idx": 80,
+    "last_waypoint_idx": 80,
+    "observed_path_pose_indices": [
+     80
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "relation",
+     "evidence_text": "located near the sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "significance",
+     "evidence_text": "important to Olivia because Olivia makes sure it's always stocked"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_12",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: white cabinet; episodic: we came across it twice",
+   "instruction_en": "Go to the white cabinet that we passed by twice.",
+   "object_id": "bathroom cabinet_351",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_351",
+    "position_3d": [
+     -2.32484,
+     0.51125,
+     2.88773
+    ],
+    "semantic_id": 351,
+    "first_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.285295009613037,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.1387011673395791,
+      0.0,
+      0.9903342800179332
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012242838541666667,
+    "label": "bathroom cabinet, which is located near the sink. the bathroom cabinet is a white cabinet with a mirror above it.",
+    "room_id": "room_8",
+    "first_waypoint_idx": 80,
+    "last_waypoint_idx": 80,
+    "observed_path_pose_indices": [
+     80
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "attribute",
+     "evidence_text": "white cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_13",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: white bathroom cabinet; episodic: seen on the way to the rug; social: previously Olivia kept her skincare in it; now James uses it for his shaving kit",
+   "instruction_en": "Head to the white bathroom cabinet seen on the way to the rug, which Olivia used for her skincare before James started keeping his shaving kit there.",
+   "object_id": "bathroom cabinet_384",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bathroom cabinet_384",
+    "position_3d": [
+     -3.18727,
+     0.42711,
+     2.90344
+    ],
+    "semantic_id": 384,
+    "label": "bathroom cabinet. it is located near the sink. it is also next to the mirror. look for a white bathroom cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.998729723712953,
+      0.0,
+      0.05038788517340892
+     ]
+    },
+    "max_coverage": 0.09579427083333333,
+    "room_id": "room_9",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     30
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "attribute",
+     "evidence_text": "white bathroom cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Olivia kept her skincare in it; now James uses it for his shaving kit"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_14",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: white bathroom cabinet",
+   "instruction_en": "Go to the white bathroom cabinet.",
+   "object_id": "bathroom cabinet_384",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bathroom cabinet_384",
+    "position_3d": [
+     -3.18727,
+     0.42711,
+     2.90344
+    ],
+    "semantic_id": 384,
+    "label": "bathroom cabinet. it is located near the sink. it is also next to the mirror. look for a white bathroom cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.998729723712953,
+      0.0,
+      0.05038788517340892
+     ]
+    },
+    "max_coverage": 0.09579427083333333,
+    "room_id": "room_9",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     30
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "attribute",
+     "evidence_text": "white bathroom cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_15",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 6th one we noticed",
+   "instruction_en": "Go to the couch that was the 6th one we noticed.",
+   "object_id": "couch_9",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "couch_9",
+    "position_3d": [
+     9.51637,
+     0.33281,
+     -4.90075
+    ],
+    "semantic_id": 9,
+    "first_observed_pose": {
+     "position": [
+      6.770902156829834,
+      0.05839775875210762,
+      -4.4860148429870605
+     ],
+     "rotation": [
+      0.0,
+      -0.8351091607375948,
+      0.0,
+      0.5500842568663006
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.014705657958984,
+      0.06882309913635254,
+      -5.945157051086426
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.014705657958984,
+      0.06882309913635254,
+      -5.945157051086426
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.123203125,
+    "label": "light blue couch located to the right of the lamp and above the pillow.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_9",
+     "fact_type": "order",
+     "evidence_text": "it was the 6th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the bathroom cabinet that we came across twice.",
+   "object_id": "bathroom cabinet_351",
+   "goal_id": "phase1_6",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_351",
+    "position_3d": [
+     -2.32484,
+     0.51125,
+     2.88773
+    ],
+    "semantic_id": 351,
+    "first_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.285295009613037,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.1387011673395791,
+      0.0,
+      0.9903342800179332
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage": 0.012242838541666667,
+    "label": "bathroom cabinet, which is located near the sink. the bathroom cabinet is a white cabinet with a mirror above it.",
+    "room_id": "room_8",
+    "first_waypoint_idx": 80,
+    "last_waypoint_idx": 80,
+    "observed_path_pose_indices": [
+     80
+    ],
+    "goal_id": "phase1_6"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_351",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Ava calls it \"Ava's guest bed\"",
+   "instruction_en": "Go to the bed that Ava calls Ava's guest bed.",
+   "object_id": "bed_335",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_335",
+    "position_3d": [
+     -3.81167,
+     0.71911,
+     6.43744
+    ],
+    "semantic_id": 335,
+    "label": "king size bed located near the pillow and painting. the bed should be positioned below the pillow and to the right of the painting in the view.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436283961537913,
+      0.0,
+      0.3310067219441678
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436284119750473,
+      0.0,
+      0.33100667684119384
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "room_id": "room_7",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 31,
+    "observed_path_pose_indices": [
+     30,
+     31
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Ava's guest bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_18",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: It's called 'the berber carpet by the bed'",
+   "instruction_en": "Go to the carpet known as the berber carpet by the bed.",
+   "object_id": "carpet_272",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_272",
+    "position_3d": [
+     3.22081,
+     0.02883,
+     5.62909
+    ],
+    "semantic_id": 272,
+    "label": "berber carpet located near the painting and bed.",
+    "first_observed_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077623107617,
+      0.0,
+      0.12218159334729925
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958892010114547,
+      0.0,
+      0.6054423008952614
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958891969071923,
+      0.0,
+      0.6054423062905536
+     ]
+    },
+    "max_coverage": 0.12107421875,
+    "room_id": "room_5",
+    "first_waypoint_idx": 63,
+    "last_waypoint_idx": 65,
+    "observed_path_pose_indices": [
+     63,
+     64,
+     65
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_272",
+     "fact_type": "dynamics",
+     "evidence_text": "It's called 'the berber carpet by the bed'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_19",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: white bathroom cabinet; social: previously Olivia kept her skincare in it; now James uses it for his shaving kit",
+   "instruction_en": "Go to the white bathroom cabinet that was once used by Olivia for her skincare and now holds James's shaving kit.",
+   "object_id": "bathroom cabinet_384",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bathroom cabinet_384",
+    "position_3d": [
+     -3.18727,
+     0.42711,
+     2.90344
+    ],
+    "semantic_id": 384,
+    "label": "bathroom cabinet. it is located near the sink. it is also next to the mirror. look for a white bathroom cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.998729723712953,
+      0.0,
+      0.05038788517340892
+     ]
+    },
+    "max_coverage": 0.09579427083333333,
+    "room_id": "room_9",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     30
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "attribute",
+     "evidence_text": "white bathroom cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Olivia kept her skincare in it; now James uses it for his shaving kit"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_20",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: white bathroom cabinet; episodic: seen on the way to the rug",
+   "instruction_en": "Go to the white bathroom cabinet you saw on the way to the rug.",
+   "object_id": "bathroom cabinet_384",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bathroom cabinet_384",
+    "position_3d": [
+     -3.18727,
+     0.42711,
+     2.90344
+    ],
+    "semantic_id": 384,
+    "label": "bathroom cabinet. it is located near the sink. it is also next to the mirror. look for a white bathroom cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.998729723712953,
+      0.0,
+      0.05038788517340892
+     ]
+    },
+    "max_coverage": 0.09579427083333333,
+    "room_id": "room_9",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     30
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "attribute",
+     "evidence_text": "white bathroom cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_21",
+   "reason": "This instruction combines the cabinet's color, the fact it was only encountered once, and the change from Olivia's skincare to James's shaving kit as described in the cues.",
+   "cue_summary": "perceptual: white bathroom cabinet; episodic: we only came across it once; social: previously Olivia kept her skincare in it; now James uses it for his shaving kit",
+   "instruction_en": "Go to the white bathroom cabinet that we only saw once, which Olivia used for her skincare before James started keeping his shaving kit there.",
+   "object_id": "bathroom cabinet_384",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bathroom cabinet_384",
+    "position_3d": [
+     -3.18727,
+     0.42711,
+     2.90344
+    ],
+    "semantic_id": 384,
+    "label": "bathroom cabinet. it is located near the sink. it is also next to the mirror. look for a white bathroom cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.998729723712953,
+      0.0,
+      0.05038788517340892
+     ]
+    },
+    "max_coverage": 0.09579427083333333,
+    "room_id": "room_9",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     30
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "attribute",
+     "evidence_text": "white bathroom cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Olivia kept her skincare in it; now James uses it for his shaving kit"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_23",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 22nd one we noticed",
+   "instruction_en": "Go to the kitchen lower cabinet that was the 22nd one we noticed.",
+   "object_id": "kitchen lower cabinet_184",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_184",
+    "position_3d": [
+     3.51685,
+     0.49101,
+     -2.69995
+    ],
+    "semantic_id": 184,
+    "label": "kitchen lower cabinet, which is a cabinet located below the upper cabinets in the kitchen. look for it in the region where the kitchen countertop items are, towards the left side.",
+    "first_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      0.0,
+      -0.44721376609820257,
+      0.0,
+      0.8944271057007733
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      0.0,
+      -0.20303250475335932,
+      0.0,
+      0.9791719981768153
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.964704990386963,
+      0.06882309913635254,
+      -2.195157051086426
+     ],
+     "rotation": [
+      0.0,
+      -0.737976136369344,
+      0.0,
+      0.6748268090031511
+     ]
+    },
+    "max_coverage": 0.19558268229166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 76,
+    "last_waypoint_idx": 90,
+    "observed_path_pose_indices": [
+     76,
+     77,
+     90
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_184",
+     "fact_type": "order",
+     "evidence_text": "it was the 22nd one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_25",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Sora calls it \"the gossip bench\"",
+   "instruction_en": "Go to the bench that Sora calls the gossip bench.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"the gossip bench\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction combines perceptual relation and social dynamics cues.",
+   "cue_summary": "perceptual: located near the sink; social: previously Olivia kept her skincare in it; now James uses it for his shaving kit",
+   "instruction_en": "Go to the bathroom cabinet near the sink that was previously used by Olivia for her skincare and is now used by James for his shaving kit.",
+   "object_id": "bathroom cabinet_384",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bathroom cabinet_384",
+    "position_3d": [
+     -3.18727,
+     0.42711,
+     2.90344
+    ],
+    "semantic_id": 384,
+    "label": "bathroom cabinet. it is located near the sink. it is also next to the mirror. look for a white bathroom cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.998729723712953,
+      0.0,
+      0.05038788517340892
+     ]
+    },
+    "max_coverage": 0.09579427083333333,
+    "room_id": "room_9",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     30
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "relation",
+     "evidence_text": "located near the sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Olivia kept her skincare in it; now James uses it for his shaving kit"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: bed with a purple comforter; episodic: seen on the way to the rug",
+   "instruction_en": "Go to the bed with a purple comforter that was seen on the way to the rug.",
+   "object_id": "bed_280",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_280",
+    "position_3d": [
+     3.60785,
+     0.48284,
+     6.44795
+    ],
+    "semantic_id": 280,
+    "label": "bed with a purple comforter. it is located above the pillow and to the right of the painting.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.5758999586105347,
+      0.06882309913635254,
+      5.454843044281006
+     ],
+     "rotation": [
+      0.0,
+      -0.6765303134999529,
+      0.0,
+      0.7364147845580339
+     ]
+    },
+    "max_coverage": 0.18932942708333333,
+    "room_id": "room_5",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "attribute",
+     "evidence_text": "bed with a purple comforter"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_28",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: bed with a purple comforter; episodic: seen on the way to the rug; social: Sora calls it \"Sora's purple bed\"",
+   "instruction_en": "Go to the bed with a purple comforter that was seen on the way to the rug and is called Sora's purple bed by Sora.",
+   "object_id": "bed_280",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_280",
+    "position_3d": [
+     3.60785,
+     0.48284,
+     6.44795
+    ],
+    "semantic_id": 280,
+    "label": "bed with a purple comforter. it is located above the pillow and to the right of the painting.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.5758999586105347,
+      0.06882309913635254,
+      5.454843044281006
+     ],
+     "rotation": [
+      0.0,
+      -0.6765303134999529,
+      0.0,
+      0.7364147845580339
+     ]
+    },
+    "max_coverage": 0.18932942708333333,
+    "room_id": "room_5",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "attribute",
+     "evidence_text": "bed with a purple comforter"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"Sora's purple bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_29",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: bed with a purple comforter",
+   "instruction_en": "Go to the bed with a purple comforter.",
+   "object_id": "bed_280",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_280",
+    "position_3d": [
+     3.60785,
+     0.48284,
+     6.44795
+    ],
+    "semantic_id": 280,
+    "label": "bed with a purple comforter. it is located above the pillow and to the right of the painting.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.5758999586105347,
+      0.06882309913635254,
+      5.454843044281006
+     ],
+     "rotation": [
+      0.0,
+      -0.6765303134999529,
+      0.0,
+      0.7364147845580339
+     ]
+    },
+    "max_coverage": 0.18932942708333333,
+    "room_id": "room_5",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "attribute",
+     "evidence_text": "bed with a purple comforter"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_30",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the bathroom cabinet that we only came across once.",
+   "object_id": "bathroom cabinet_384",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bathroom cabinet_384",
+    "position_3d": [
+     -3.18727,
+     0.42711,
+     2.90344
+    ],
+    "semantic_id": 384,
+    "label": "bathroom cabinet. it is located near the sink. it is also next to the mirror. look for a white bathroom cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.998729723712953,
+      0.0,
+      0.05038788517340892
+     ]
+    },
+    "max_coverage": 0.09579427083333333,
+    "room_id": "room_9",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     30
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_384",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_31",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to James because James built it for extra seating",
+   "instruction_en": "Go to the bench that is important to James because he built it for extra seating.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "significance",
+     "evidence_text": "important to James because James built it for extra seating"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_32",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: bed with a purple comforter; social: Sora calls it \"Sora's purple bed\"",
+   "instruction_en": "Go to the bed with a purple comforter that Sora calls Sora's purple bed.",
+   "object_id": "bed_280",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_280",
+    "position_3d": [
+     3.60785,
+     0.48284,
+     6.44795
+    ],
+    "semantic_id": 280,
+    "label": "bed with a purple comforter. it is located above the pillow and to the right of the painting.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.5758999586105347,
+      0.06882309913635254,
+      5.454843044281006
+     ],
+     "rotation": [
+      0.0,
+      -0.6765303134999529,
+      0.0,
+      0.7364147845580339
+     ]
+    },
+    "max_coverage": 0.18932942708333333,
+    "room_id": "room_5",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "attribute",
+     "evidence_text": "bed with a purple comforter"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"Sora's purple bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located above the pillow",
+   "instruction_en": "Go to the bed located above the pillow.",
+   "object_id": "bed_280",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_280",
+    "position_3d": [
+     3.60785,
+     0.48284,
+     6.44795
+    ],
+    "semantic_id": 280,
+    "label": "bed with a purple comforter. it is located above the pillow and to the right of the painting.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.5758999586105347,
+      0.06882309913635254,
+      5.454843044281006
+     ],
+     "rotation": [
+      0.0,
+      -0.6765303134999529,
+      0.0,
+      0.7364147845580339
+     ]
+    },
+    "max_coverage": 0.18932942708333333,
+    "room_id": "room_5",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_280",
+     "fact_type": "relation",
+     "evidence_text": "located above the pillow"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_37",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Sora calls it \"Sora's fuzzy blanket\"",
+   "instruction_en": "Go to the blanket that Sora calls Sora's fuzzy blanket.",
+   "object_id": "blanket_62",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "blanket_62",
+    "position_3d": [
+     8.41747,
+     0.32604,
+     -6.666
+    ],
+    "semantic_id": 62,
+    "label": "blanket that is located on the couch towards the right side. it is a light blue blanket with white fur on it. be careful not to confuse it with the pillow located nearby.",
+    "first_observed_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962395875612,
+      0.0,
+      0.6217745976605215
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.270418167114258,
+      0.06882309913635254,
+      -4.407302379608154
+     ],
+     "rotation": [
+      0.0,
+      -0.03163809681875434,
+      0.0,
+      0.9994993901097124
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.821598052978516,
+      0.06882309913635254,
+      -4.864182472229004
+     ],
+     "rotation": [
+      0.0,
+      0.4670202370282758,
+      0.0,
+      0.8842466274779074
+     ]
+    },
+    "max_coverage": 0.06472330729166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 47,
+    "last_waypoint_idx": 50,
+    "observed_path_pose_indices": [
+     47,
+     48,
+     50
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"Sora's fuzzy blanket\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_38",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: king size bed; social: Ava calls it \"Ava's guest bed\"",
+   "instruction_en": "Go to the king size bed that Ava calls Ava's guest bed.",
+   "object_id": "bed_335",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_335",
+    "position_3d": [
+     -3.81167,
+     0.71911,
+     6.43744
+    ],
+    "semantic_id": 335,
+    "label": "king size bed located near the pillow and painting. the bed should be positioned below the pillow and to the right of the painting in the view.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436283961537913,
+      0.0,
+      0.3310067219441678
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436284119750473,
+      0.0,
+      0.33100667684119384
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "room_id": "room_7",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 31,
+    "observed_path_pose_indices": [
+     30,
+     31
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Ava's guest bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_39",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: the queen-sized bed; episodic: seen on the way to the rug",
+   "instruction_en": "Go to the queen-sized bed that was seen on the way to the rug.",
+   "object_id": "bed_311",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_311",
+    "position_3d": [
+     -0.69007,
+     0.53171,
+     6.42442
+    ],
+    "semantic_id": 311,
+    "label": "the queen-sized bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7647051811218262,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.9238792456904517,
+      0.0,
+      0.38268412481110575
+     ]
+    },
+    "max_coverage": 0.057216796875,
+    "room_id": "room_6",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_311",
+     "fact_type": "attribute",
+     "evidence_text": "the queen-sized bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_311",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_40",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: king size bed; episodic: seen on the way to the rug; social: Ava calls it \"Ava's guest bed\"",
+   "instruction_en": "Go to the king size bed that was seen on the way to the rug and that Ava calls Ava's guest bed.",
+   "object_id": "bed_335",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_335",
+    "position_3d": [
+     -3.81167,
+     0.71911,
+     6.43744
+    ],
+    "semantic_id": 335,
+    "label": "king size bed located near the pillow and painting. the bed should be positioned below the pillow and to the right of the painting in the view.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436283961537913,
+      0.0,
+      0.3310067219441678
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436284119750473,
+      0.0,
+      0.33100667684119384
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "room_id": "room_7",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 31,
+    "observed_path_pose_indices": [
+     30,
+     31
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Ava's guest bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: the queen-sized bed",
+   "instruction_en": "Go to the queen-sized bed.",
+   "object_id": "bed_311",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_311",
+    "position_3d": [
+     -0.69007,
+     0.53171,
+     6.42442
+    ],
+    "semantic_id": 311,
+    "label": "the queen-sized bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7647051811218262,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.9238792456904517,
+      0.0,
+      0.38268412481110575
+     ]
+    },
+    "max_coverage": 0.057216796875,
+    "room_id": "room_6",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_311",
+     "fact_type": "attribute",
+     "evidence_text": "the queen-sized bed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_43",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Leo calls it \"the homework carpet\"",
+   "instruction_en": "Go to the carpet that Leo calls the homework carpet.",
+   "object_id": "carpet_109",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_109",
+    "position_3d": [
+     7.16258,
+     0.10883,
+     5.60167
+    ],
+    "semantic_id": 109,
+    "label": "berber carpet in the room. it is located near the desk, close to the mirror, and next to the desk chair.",
+    "first_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.3147053718566895,
+      0.06882309913635254,
+      -0.49515724182128906
+     ],
+     "rotation": [
+      0.0,
+      0.9607894450147,
+      0.0,
+      0.2772789973083879
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077630206182,
+      0.0,
+      0.1221815875809792
+     ]
+    },
+    "max_coverage": 0.21194661458333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"the homework carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_44",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the pillow; social: Ava calls it \"Ava's guest bed\"",
+   "instruction_en": "Go to the bed located near the pillow that Ava calls Ava's guest bed.",
+   "object_id": "bed_335",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_335",
+    "position_3d": [
+     -3.81167,
+     0.71911,
+     6.43744
+    ],
+    "semantic_id": 335,
+    "label": "king size bed located near the pillow and painting. the bed should be positioned below the pillow and to the right of the painting in the view.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436283961537913,
+      0.0,
+      0.3310067219441678
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436284119750473,
+      0.0,
+      0.33100667684119384
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "room_id": "room_7",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 31,
+    "observed_path_pose_indices": [
+     30,
+     31
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "relation",
+     "evidence_text": "located near the pillow"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Ava's guest bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_49",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Olivia calls it \"the bedroom carpet\"",
+   "instruction_en": "Go to the carpet that Olivia refers to as the bedroom carpet.",
+   "object_id": "carpet_272",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_272",
+    "position_3d": [
+     3.22081,
+     0.02883,
+     5.62909
+    ],
+    "semantic_id": 272,
+    "label": "berber carpet located near the painting and bed.",
+    "first_observed_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077623107617,
+      0.0,
+      0.12218159334729925
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958892010114547,
+      0.0,
+      0.6054423008952614
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958891969071923,
+      0.0,
+      0.6054423062905536
+     ]
+    },
+    "max_coverage": 0.12107421875,
+    "room_id": "room_5",
+    "first_waypoint_idx": 63,
+    "last_waypoint_idx": 65,
+    "observed_path_pose_indices": [
+     63,
+     64,
+     65
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_272",
+     "fact_type": "shared-reference",
+     "evidence_text": "Olivia calls it \"the bedroom carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_50",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: the built-in bench; social: Sora calls it \"the gossip bench\"",
+   "instruction_en": "Go to the built-in bench that Sora calls the gossip bench.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "attribute",
+     "evidence_text": "the built-in bench"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"the gossip bench\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction combines perceptual attribute and episodic order cues.",
+   "cue_summary": "perceptual: the queen-sized bed; episodic: it was the 12th one we noticed",
+   "instruction_en": "Go to the queen-sized bed that was the 12th one we noticed.",
+   "object_id": "bed_311",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_311",
+    "position_3d": [
+     -0.69007,
+     0.53171,
+     6.42442
+    ],
+    "semantic_id": 311,
+    "label": "the queen-sized bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7647051811218262,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.9238792456904517,
+      0.0,
+      0.38268412481110575
+     ]
+    },
+    "max_coverage": 0.057216796875,
+    "room_id": "room_6",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_311",
+     "fact_type": "attribute",
+     "evidence_text": "the queen-sized bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_311",
+     "fact_type": "order",
+     "evidence_text": "it was the 12th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_52",
+   "reason": "The instruction combines perceptual attribute, episodic order, and social shared-reference cues.",
+   "cue_summary": "perceptual: king size bed; episodic: it was the 16th one we noticed; social: Ava calls it \"Ava's guest bed\"",
+   "instruction_en": "Go to the king size bed that was the 16th one we noticed and that Ava calls Ava's guest bed.",
+   "object_id": "bed_335",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_335",
+    "position_3d": [
+     -3.81167,
+     0.71911,
+     6.43744
+    ],
+    "semantic_id": 335,
+    "label": "king size bed located near the pillow and painting. the bed should be positioned below the pillow and to the right of the painting in the view.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436283961537913,
+      0.0,
+      0.3310067219441678
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436284119750473,
+      0.0,
+      0.33100667684119384
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "room_id": "room_7",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 31,
+    "observed_path_pose_indices": [
+     30,
+     31
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "order",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "order",
+     "evidence_text": "it was the 16th one we noticed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Ava's guest bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_53",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: king size bed",
+   "instruction_en": "Go to the king size bed.",
+   "object_id": "bed_335",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_335",
+    "position_3d": [
+     -3.81167,
+     0.71911,
+     6.43744
+    ],
+    "semantic_id": 335,
+    "label": "king size bed located near the pillow and painting. the bed should be positioned below the pillow and to the right of the painting in the view.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436283961537913,
+      0.0,
+      0.3310067219441678
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436284119750473,
+      0.0,
+      0.33100667684119384
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "room_id": "room_7",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 31,
+    "observed_path_pose_indices": [
+     30,
+     31
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_55",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: James calls it \"James' hangout spot\"",
+   "instruction_en": "Go to the couch that James calls James' hangout spot.",
+   "object_id": "couch_8",
+   "goal_id": "phase1_7",
+   "target_metadata": {
+    "object_id": "couch_8",
+    "position_3d": [
+     7.69404,
+     0.3246,
+     -6.71249
+    ],
+    "semantic_id": 8,
+    "first_observed_pose": {
+     "position": [
+      6.839413642883301,
+      -0.05628100037574768,
+      -2.464824914932251
+     ],
+     "rotation": [
+      0.0,
+      0.016941007772774352,
+      0.0,
+      0.9998564908303805
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      9.472290992736816,
+      0.06882309913635254,
+      -6.091147422790527
+     ],
+     "rotation": [
+      0.0,
+      0.807449818168293,
+      0.0,
+      0.5899362602349433
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962433276359,
+      0.0,
+      0.6217745929494695
+     ]
+    },
+    "max_coverage": 0.122216796875,
+    "label": "light blue couch located near the blanket, pillow, and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ],
+    "goal_id": "phase1_7"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_8",
+     "fact_type": "shared-reference",
+     "evidence_text": "James calls it \"James' hangout spot\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_56",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: the built-in bench; social: important to James because James built it for extra seating",
+   "instruction_en": "Go to the built-in bench that is important to James because he built it for extra seating.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "attribute",
+     "evidence_text": "the built-in bench"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "significance",
+     "evidence_text": "important to James because James built it for extra seating"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_57",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: located near the pillow; episodic: seen on the way to the rug",
+   "instruction_en": "Go to the bed located near the pillow that was seen on the way to the rug.",
+   "object_id": "bed_311",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_311",
+    "position_3d": [
+     -0.69007,
+     0.53171,
+     6.42442
+    ],
+    "semantic_id": 311,
+    "label": "the queen-sized bed located near the pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.514705181121826,
+      0.06882309913635254,
+      1.7048430442810059
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7647051811218262,
+      0.06882309913635254,
+      3.754843235015869
+     ],
+     "rotation": [
+      0.0,
+      0.9238792456904517,
+      0.0,
+      0.38268412481110575
+     ]
+    },
+    "max_coverage": 0.057216796875,
+    "room_id": "room_6",
+    "first_waypoint_idx": 10,
+    "last_waypoint_idx": 10,
+    "observed_path_pose_indices": [
+     10
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_311",
+     "fact_type": "relation",
+     "evidence_text": "located near the pillow"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_311",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_58",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the pillow; episodic: seen on the way to the rug; social: Ava calls it \"Ava's guest bed\"",
+   "instruction_en": "Go to the bed located near the pillow that was seen on the way to the rug and that Ava calls Ava's guest bed.",
+   "object_id": "bed_335",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_335",
+    "position_3d": [
+     -3.81167,
+     0.71911,
+     6.43744
+    ],
+    "semantic_id": 335,
+    "label": "king size bed located near the pillow and painting. the bed should be positioned below the pillow and to the right of the painting in the view.",
+    "first_observed_pose": {
+     "position": [
+      -4.1572699546813965,
+      0.06882309913635254,
+      1.9548430442810059
+     ],
+     "rotation": [
+      0.0,
+      -0.9987297134081039,
+      0.0,
+      0.05038808942365986
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436283961537913,
+      0.0,
+      0.3310067219441678
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.985294818878174,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.9436284119750473,
+      0.0,
+      0.33100667684119384
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "room_id": "room_7",
+    "first_waypoint_idx": 30,
+    "last_waypoint_idx": 31,
+    "observed_path_pose_indices": [
+     30,
+     31
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "relation",
+     "evidence_text": "located near the pillow"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_335",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Ava's guest bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_61",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to James because favorite place to watch sports together",
+   "instruction_en": "Go to the couch that is James's favorite place to watch sports together.",
+   "object_id": "couch_8",
+   "goal_id": "phase1_7",
+   "target_metadata": {
+    "object_id": "couch_8",
+    "position_3d": [
+     7.69404,
+     0.3246,
+     -6.71249
+    ],
+    "semantic_id": 8,
+    "first_observed_pose": {
+     "position": [
+      6.839413642883301,
+      -0.05628100037574768,
+      -2.464824914932251
+     ],
+     "rotation": [
+      0.0,
+      0.016941007772774352,
+      0.0,
+      0.9998564908303805
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      9.472290992736816,
+      0.06882309913635254,
+      -6.091147422790527
+     ],
+     "rotation": [
+      0.0,
+      0.807449818168293,
+      0.0,
+      0.5899362602349433
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962433276359,
+      0.0,
+      0.6217745929494695
+     ]
+    },
+    "max_coverage": 0.122216796875,
+    "label": "light blue couch located near the blanket, pillow, and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ],
+    "goal_id": "phase1_7"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_8",
+     "fact_type": "significance",
+     "evidence_text": "important to James because favorite place to watch sports together"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_62",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: near the shelf; social: Sora calls it \"the gossip bench\"",
+   "instruction_en": "Go to the bench near the shelf that Sora calls the gossip bench.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "relation",
+     "evidence_text": "near the shelf"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"the gossip bench\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_64",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: the built-in bench; episodic: seen on the way to the rug; social: Sora calls it \"the gossip bench\"",
+   "instruction_en": "Go to the built-in bench that Sora calls the gossip bench, which you saw while heading to the rug.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "attribute",
+     "evidence_text": "the built-in bench"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"the gossip bench\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_65",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: the built-in bench",
+   "instruction_en": "Go to the built-in bench.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "attribute",
+     "evidence_text": "the built-in bench"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_66",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the rug",
+   "instruction_en": "Go to the bench you saw while heading to the rug.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_67",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Ava calls it \"Ava's reading sofa\"",
+   "instruction_en": "Go to the couch that Ava calls Ava's reading sofa.",
+   "object_id": "couch_9",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "couch_9",
+    "position_3d": [
+     9.51637,
+     0.33281,
+     -4.90075
+    ],
+    "semantic_id": 9,
+    "first_observed_pose": {
+     "position": [
+      6.770902156829834,
+      0.05839775875210762,
+      -4.4860148429870605
+     ],
+     "rotation": [
+      0.0,
+      -0.8351091607375948,
+      0.0,
+      0.5500842568663006
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.014705657958984,
+      0.06882309913635254,
+      -5.945157051086426
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.014705657958984,
+      0.06882309913635254,
+      -5.945157051086426
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.123203125,
+    "label": "light blue couch located to the right of the lamp and above the pillow.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_9",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Ava's reading sofa\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_68",
+   "reason": "This instruction uses the bench's location and its personal significance to James to identify it.",
+   "cue_summary": "perceptual: near the shelf; social: important to James because James built it for extra seating",
+   "instruction_en": "Go to the bench near the shelf that is important to James because he built it for extra seating.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "relation",
+     "evidence_text": "near the shelf"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "significance",
+     "evidence_text": "important to James because James built it for extra seating"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_69",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: the built-in bench; episodic: seen on the way to the rug",
+   "instruction_en": "Go to the built-in bench you saw while heading to the rug.",
+   "object_id": "bench_218",
+   "goal_id": "phase1_8",
+   "target_metadata": {
+    "object_id": "bench_218",
+    "position_3d": [
+     -1.302,
+     0.23218,
+     -1.50089
+    ],
+    "semantic_id": 218,
+    "first_observed_pose": {
+     "position": [
+      3.056885242462158,
+      0.06882309913635254,
+      2.285011053085327
+     ],
+     "rotation": [
+      0.0,
+      0.679449474446637,
+      0.0,
+      0.7337222987440063
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.0647053718566895,
+      0.06882309913635254,
+      -1.995157241821289
+     ],
+     "rotation": [
+      0.0,
+      0.7101480134248005,
+      0.0,
+      0.7040524121319446
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.0647048950195312,
+      0.06882309913635254,
+      0.20484304428100586
+     ],
+     "rotation": [
+      0.0,
+      0.300639328860851,
+      0.0,
+      0.9537379063149882
+     ]
+    },
+    "max_coverage": 0.035071614583333334,
+    "label": "the built-in bench in the corner of the room. look for it near the shelf and the flower vase.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ],
+    "goal_id": "phase1_8"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "attribute",
+     "evidence_text": "the built-in bench"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bench_218",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_70",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: light blue blanket; episodic: seen on the way to the rug; social: Sora calls it \"Sora's fuzzy blanket\"",
+   "instruction_en": "Go to the light blue blanket that Sora calls Sora's fuzzy blanket, which you saw while heading to the rug.",
+   "object_id": "blanket_62",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "blanket_62",
+    "position_3d": [
+     8.41747,
+     0.32604,
+     -6.666
+    ],
+    "semantic_id": 62,
+    "label": "blanket that is located on the couch towards the right side. it is a light blue blanket with white fur on it. be careful not to confuse it with the pillow located nearby.",
+    "first_observed_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962395875612,
+      0.0,
+      0.6217745976605215
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.270418167114258,
+      0.06882309913635254,
+      -4.407302379608154
+     ],
+     "rotation": [
+      0.0,
+      -0.03163809681875434,
+      0.0,
+      0.9994993901097124
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.821598052978516,
+      0.06882309913635254,
+      -4.864182472229004
+     ],
+     "rotation": [
+      0.0,
+      0.4670202370282758,
+      0.0,
+      0.8842466274779074
+     ]
+    },
+    "max_coverage": 0.06472330729166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 47,
+    "last_waypoint_idx": 50,
+    "observed_path_pose_indices": [
+     47,
+     48,
+     50
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "attribute",
+     "evidence_text": "light blue blanket"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"Sora's fuzzy blanket\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_71",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: light blue blanket",
+   "instruction_en": "Go to the light blue blanket.",
+   "object_id": "blanket_62",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "blanket_62",
+    "position_3d": [
+     8.41747,
+     0.32604,
+     -6.666
+    ],
+    "semantic_id": 62,
+    "label": "blanket that is located on the couch towards the right side. it is a light blue blanket with white fur on it. be careful not to confuse it with the pillow located nearby.",
+    "first_observed_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962395875612,
+      0.0,
+      0.6217745976605215
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.270418167114258,
+      0.06882309913635254,
+      -4.407302379608154
+     ],
+     "rotation": [
+      0.0,
+      -0.03163809681875434,
+      0.0,
+      0.9994993901097124
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.821598052978516,
+      0.06882309913635254,
+      -4.864182472229004
+     ],
+     "rotation": [
+      0.0,
+      0.4670202370282758,
+      0.0,
+      0.8842466274779074
+     ]
+    },
+    "max_coverage": 0.06472330729166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 47,
+    "last_waypoint_idx": 50,
+    "observed_path_pose_indices": [
+     47,
+     48,
+     50
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "attribute",
+     "evidence_text": "light blue blanket"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_72",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the rug",
+   "instruction_en": "Go to the blanket that was seen on the way to the rug.",
+   "object_id": "blanket_62",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "blanket_62",
+    "position_3d": [
+     8.41747,
+     0.32604,
+     -6.666
+    ],
+    "semantic_id": 62,
+    "label": "blanket that is located on the couch towards the right side. it is a light blue blanket with white fur on it. be careful not to confuse it with the pillow located nearby.",
+    "first_observed_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962395875612,
+      0.0,
+      0.6217745976605215
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.270418167114258,
+      0.06882309913635254,
+      -4.407302379608154
+     ],
+     "rotation": [
+      0.0,
+      -0.03163809681875434,
+      0.0,
+      0.9994993901097124
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.821598052978516,
+      0.06882309913635254,
+      -4.864182472229004
+     ],
+     "rotation": [
+      0.0,
+      0.4670202370282758,
+      0.0,
+      0.8842466274779074
+     ]
+    },
+    "max_coverage": 0.06472330729166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 47,
+    "last_waypoint_idx": 50,
+    "observed_path_pose_indices": [
+     47,
+     48,
+     50
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_73",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Olivia calls it \"Olivia's flower vase\"",
+   "instruction_en": "Go to the flower vase that Olivia refers to as Olivia's flower vase.",
+   "object_id": "flower vase_21",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "flower vase_21",
+    "position_3d": [
+     9.43953,
+     0.62696,
+     -6.64071
+    ],
+    "semantic_id": 21,
+    "label": "flower vase that is in front of the blanket.",
+    "first_observed_pose": {
+     "position": [
+      6.839413642883301,
+      -0.05628100037574768,
+      -2.464824914932251
+     ],
+     "rotation": [
+      0.0,
+      0.016941007772774352,
+      0.0,
+      0.9998564908303805
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.839413642883301,
+      -0.05628100037574768,
+      -2.464824914932251
+     ],
+     "rotation": [
+      0.0,
+      0.016941007772774352,
+      0.0,
+      0.9998564908303805
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.364706039428711,
+      0.06882309913635254,
+      -5.945157051086426
+     ],
+     "rotation": [
+      0.0,
+      -0.6592877419941024,
+      0.0,
+      0.7518907322585628
+     ]
+    },
+    "max_coverage": 0.09498697916666667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 0,
+    "observed_path_pose_indices": [
+     0
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "flower vase_21",
+     "fact_type": "shared-reference",
+     "evidence_text": "Olivia calls it \"Olivia's flower vase\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_74",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: light blue blanket; social: Sora calls it \"Sora's fuzzy blanket\"",
+   "instruction_en": "Go to the light blue blanket that Sora calls Sora's fuzzy blanket.",
+   "object_id": "blanket_62",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "blanket_62",
+    "position_3d": [
+     8.41747,
+     0.32604,
+     -6.666
+    ],
+    "semantic_id": 62,
+    "label": "blanket that is located on the couch towards the right side. it is a light blue blanket with white fur on it. be careful not to confuse it with the pillow located nearby.",
+    "first_observed_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962395875612,
+      0.0,
+      0.6217745976605215
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.270418167114258,
+      0.06882309913635254,
+      -4.407302379608154
+     ],
+     "rotation": [
+      0.0,
+      -0.03163809681875434,
+      0.0,
+      0.9994993901097124
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.821598052978516,
+      0.06882309913635254,
+      -4.864182472229004
+     ],
+     "rotation": [
+      0.0,
+      0.4670202370282758,
+      0.0,
+      0.8842466274779074
+     ]
+    },
+    "max_coverage": 0.06472330729166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 47,
+    "last_waypoint_idx": 50,
+    "observed_path_pose_indices": [
+     47,
+     48,
+     50
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "attribute",
+     "evidence_text": "light blue blanket"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"Sora's fuzzy blanket\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_75",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: light blue blanket; episodic: seen on the way to the rug",
+   "instruction_en": "Go to the light blue blanket that was seen on the way to the rug.",
+   "object_id": "blanket_62",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "blanket_62",
+    "position_3d": [
+     8.41747,
+     0.32604,
+     -6.666
+    ],
+    "semantic_id": 62,
+    "label": "blanket that is located on the couch towards the right side. it is a light blue blanket with white fur on it. be careful not to confuse it with the pillow located nearby.",
+    "first_observed_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962395875612,
+      0.0,
+      0.6217745976605215
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.270418167114258,
+      0.06882309913635254,
+      -4.407302379608154
+     ],
+     "rotation": [
+      0.0,
+      -0.03163809681875434,
+      0.0,
+      0.9994993901097124
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.821598052978516,
+      0.06882309913635254,
+      -4.864182472229004
+     ],
+     "rotation": [
+      0.0,
+      0.4670202370282758,
+      0.0,
+      0.8842466274779074
+     ]
+    },
+    "max_coverage": 0.06472330729166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 47,
+    "last_waypoint_idx": 50,
+    "observed_path_pose_indices": [
+     47,
+     48,
+     50
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "attribute",
+     "evidence_text": "light blue blanket"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_77",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located on the couch",
+   "instruction_en": "Go to the blanket located on the couch.",
+   "object_id": "blanket_62",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "blanket_62",
+    "position_3d": [
+     8.41747,
+     0.32604,
+     -6.666
+    ],
+    "semantic_id": 62,
+    "label": "blanket that is located on the couch towards the right side. it is a light blue blanket with white fur on it. be careful not to confuse it with the pillow located nearby.",
+    "first_observed_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962395875612,
+      0.0,
+      0.6217745976605215
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.270418167114258,
+      0.06882309913635254,
+      -4.407302379608154
+     ],
+     "rotation": [
+      0.0,
+      -0.03163809681875434,
+      0.0,
+      0.9994993901097124
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.821598052978516,
+      0.06882309913635254,
+      -4.864182472229004
+     ],
+     "rotation": [
+      0.0,
+      0.4670202370282758,
+      0.0,
+      0.8842466274779074
+     ]
+    },
+    "max_coverage": 0.06472330729166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 47,
+    "last_waypoint_idx": 50,
+    "observed_path_pose_indices": [
+     47,
+     48,
+     50
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "relation",
+     "evidence_text": "located on the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_79",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Ava calls it \"Ava's little planter\"",
+   "instruction_en": "Go to the flowerpot that Ava calls Ava's little planter.",
+   "object_id": "flowerpot_90",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "flowerpot_90",
+    "position_3d": [
+     5.74868,
+     0.63712,
+     -0.80089
+    ],
+    "semantic_id": 90,
+    "label": "flowerpot located on the bottom right side of the podium.",
+    "first_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653443101703694,
+      0.0,
+      0.26097962146821657
+     ]
+    },
+    "max_coverage": 0.19858723958333332,
+    "room_id": "room_1",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "flowerpot_90",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Ava's little planter\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_80",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located on the couch; social: Sora calls it \"Sora's fuzzy blanket\"",
+   "instruction_en": "Go to the blanket located on the couch that Sora calls Sora's fuzzy blanket.",
+   "object_id": "blanket_62",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "blanket_62",
+    "position_3d": [
+     8.41747,
+     0.32604,
+     -6.666
+    ],
+    "semantic_id": 62,
+    "label": "blanket that is located on the couch towards the right side. it is a light blue blanket with white fur on it. be careful not to confuse it with the pillow located nearby.",
+    "first_observed_pose": {
+     "position": [
+      5.570284843444824,
+      0.06882309913635254,
+      -6.2917890548706055
+     ],
+     "rotation": [
+      0.0,
+      -0.7831962395875612,
+      0.0,
+      0.6217745976605215
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.270418167114258,
+      0.06882309913635254,
+      -4.407302379608154
+     ],
+     "rotation": [
+      0.0,
+      -0.03163809681875434,
+      0.0,
+      0.9994993901097124
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.821598052978516,
+      0.06882309913635254,
+      -4.864182472229004
+     ],
+     "rotation": [
+      0.0,
+      0.4670202370282758,
+      0.0,
+      0.8842466274779074
+     ]
+    },
+    "max_coverage": 0.06472330729166667,
+    "room_id": "room_0",
+    "first_waypoint_idx": 47,
+    "last_waypoint_idx": 50,
+    "observed_path_pose_indices": [
+     47,
+     48,
+     50
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "relation",
+     "evidence_text": "located on the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_62",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sora calls it \"Sora's fuzzy blanket\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_82",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; episodic: seen on the way to the rug; social: Leo calls it \"the homework carpet\"",
+   "instruction_en": "Go to the berber carpet that Leo calls the homework carpet and that was seen on the way to the rug.",
+   "object_id": "carpet_109",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_109",
+    "position_3d": [
+     7.16258,
+     0.10883,
+     5.60167
+    ],
+    "semantic_id": 109,
+    "label": "berber carpet in the room. it is located near the desk, close to the mirror, and next to the desk chair.",
+    "first_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.3147053718566895,
+      0.06882309913635254,
+      -0.49515724182128906
+     ],
+     "rotation": [
+      0.0,
+      0.9607894450147,
+      0.0,
+      0.2772789973083879
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077630206182,
+      0.0,
+      0.1221815875809792
+     ]
+    },
+    "max_coverage": 0.21194661458333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"the homework carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_85",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Leo calls it \"Leo's secret snack spot\"",
+   "instruction_en": "Go to the kitchen lower cabinet that Leo calls 'Leo's secret snack spot.'",
+   "object_id": "kitchen lower cabinet_197",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_197",
+    "position_3d": [
+     0.85273,
+     0.47856,
+     -2.72075
+    ],
+    "semantic_id": 197,
+    "first_observed_pose": {
+     "position": [
+      0.6147050857543945,
+      0.06882309913635254,
+      3.9048428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.6147050857543945,
+      0.06882309913635254,
+      3.9048428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      0.0,
+      -0.20303251118881338,
+      0.0,
+      0.9791719968424161
+     ]
+    },
+    "max_coverage": 0.069150390625,
+    "label": "kitchen lower cabinet, a white cabinet with a glass door. referencing other objects in the scene, locate the cabinet below the kitchen cabinet, to the right of the refrigerator cabinet, and to the left of the bench.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_197",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"Leo's secret snack spot\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_86",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; social: Leo calls it \"the homework carpet\"",
+   "instruction_en": "Go to the berber carpet that Leo calls 'the homework carpet.'",
+   "object_id": "carpet_109",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_109",
+    "position_3d": [
+     7.16258,
+     0.10883,
+     5.60167
+    ],
+    "semantic_id": 109,
+    "label": "berber carpet in the room. it is located near the desk, close to the mirror, and next to the desk chair.",
+    "first_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.3147053718566895,
+      0.06882309913635254,
+      -0.49515724182128906
+     ],
+     "rotation": [
+      0.0,
+      0.9607894450147,
+      0.0,
+      0.2772789973083879
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077630206182,
+      0.0,
+      0.1221815875809792
+     ]
+    },
+    "max_coverage": 0.21194661458333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"the homework carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_87",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: berber carpet; episodic: we came across it twice",
+   "instruction_en": "Go to the berber carpet that we came across twice.",
+   "object_id": "carpet_109",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_109",
+    "position_3d": [
+     7.16258,
+     0.10883,
+     5.60167
+    ],
+    "semantic_id": 109,
+    "label": "berber carpet in the room. it is located near the desk, close to the mirror, and next to the desk chair.",
+    "first_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.3147053718566895,
+      0.06882309913635254,
+      -0.49515724182128906
+     ],
+     "rotation": [
+      0.0,
+      0.9607894450147,
+      0.0,
+      0.2772789973083879
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077630206182,
+      0.0,
+      0.1221815875809792
+     ]
+    },
+    "max_coverage": 0.21194661458333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_88",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; episodic: we came across it twice; social: Leo calls it \"the homework carpet\"",
+   "instruction_en": "Go to the berber carpet that we came across twice and that Leo calls 'the homework carpet.'",
+   "object_id": "carpet_109",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_109",
+    "position_3d": [
+     7.16258,
+     0.10883,
+     5.60167
+    ],
+    "semantic_id": 109,
+    "label": "berber carpet in the room. it is located near the desk, close to the mirror, and next to the desk chair.",
+    "first_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.3147053718566895,
+      0.06882309913635254,
+      -0.49515724182128906
+     ],
+     "rotation": [
+      0.0,
+      0.9607894450147,
+      0.0,
+      0.2772789973083879
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077630206182,
+      0.0,
+      0.1221815875809792
+     ]
+    },
+    "max_coverage": 0.21194661458333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"the homework carpet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_89",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the desk",
+   "instruction_en": "Go to the carpet located near the desk.",
+   "object_id": "carpet_109",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_109",
+    "position_3d": [
+     7.16258,
+     0.10883,
+     5.60167
+    ],
+    "semantic_id": 109,
+    "label": "berber carpet in the room. it is located near the desk, close to the mirror, and next to the desk chair.",
+    "first_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.3147053718566895,
+      0.06882309913635254,
+      -0.49515724182128906
+     ],
+     "rotation": [
+      0.0,
+      0.9607894450147,
+      0.0,
+      0.2772789973083879
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077630206182,
+      0.0,
+      0.1221815875809792
+     ]
+    },
+    "max_coverage": 0.21194661458333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "relation",
+     "evidence_text": "located near the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_90",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the carpet that we came across twice.",
+   "object_id": "carpet_109",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_109",
+    "position_3d": [
+     7.16258,
+     0.10883,
+     5.60167
+    ],
+    "semantic_id": 109,
+    "label": "berber carpet in the room. it is located near the desk, close to the mirror, and next to the desk chair.",
+    "first_observed_pose": {
+     "position": [
+      6.6647047996521,
+      0.06882309913635254,
+      -1.0951571464538574
+     ],
+     "rotation": [
+      0.0,
+      0.9653442972770685,
+      0.0,
+      0.26097966915957804
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.3147053718566895,
+      0.06882309913635254,
+      -0.49515724182128906
+     ],
+     "rotation": [
+      0.0,
+      0.9607894450147,
+      0.0,
+      0.2772789973083879
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077630206182,
+      0.0,
+      0.1221815875809792
+     ]
+    },
+    "max_coverage": 0.21194661458333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_109",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_91",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Olivia because Olivia likes having visible storage",
+   "instruction_en": "Go to the kitchen lower cabinet that is important to Olivia because she likes having visible storage.",
+   "object_id": "kitchen lower cabinet_197",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_197",
+    "position_3d": [
+     0.85273,
+     0.47856,
+     -2.72075
+    ],
+    "semantic_id": 197,
+    "first_observed_pose": {
+     "position": [
+      0.6147050857543945,
+      0.06882309913635254,
+      3.9048428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.6147050857543945,
+      0.06882309913635254,
+      3.9048428535461426
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.7147049903869629,
+      0.06882309913635254,
+      -0.8451571464538574
+     ],
+     "rotation": [
+      0.0,
+      -0.20303251118881338,
+      0.0,
+      0.9791719968424161
+     ]
+    },
+    "max_coverage": 0.069150390625,
+    "label": "kitchen lower cabinet, a white cabinet with a glass door. referencing other objects in the scene, locate the cabinet below the kitchen cabinet, to the right of the refrigerator cabinet, and to the left of the bench.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_197",
+     "fact_type": "significance",
+     "evidence_text": "important to Olivia because Olivia likes having visible storage"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_92",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: berber carpet; social: It's called 'the berber carpet by the bed'",
+   "instruction_en": "Go to the berber carpet that's called 'the berber carpet by the bed.'",
+   "object_id": "carpet_272",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_272",
+    "position_3d": [
+     3.22081,
+     0.02883,
+     5.62909
+    ],
+    "semantic_id": 272,
+    "label": "berber carpet located near the painting and bed.",
+    "first_observed_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077623107617,
+      0.0,
+      0.12218159334729925
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958892010114547,
+      0.0,
+      0.6054423008952614
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958891969071923,
+      0.0,
+      0.6054423062905536
+     ]
+    },
+    "max_coverage": 0.12107421875,
+    "room_id": "room_5",
+    "first_waypoint_idx": 63,
+    "last_waypoint_idx": 65,
+    "observed_path_pose_indices": [
+     63,
+     64,
+     65
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_272",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_272",
+     "fact_type": "dynamics",
+     "evidence_text": "It's called 'the berber carpet by the bed'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_94",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: berber carpet; episodic: seen on the way to the rug; social: It's called 'the berber carpet by the bed'",
+   "instruction_en": "Go to the berber carpet that was seen on the way to the rug and is called 'the berber carpet by the bed.'",
+   "object_id": "carpet_272",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_272",
+    "position_3d": [
+     3.22081,
+     0.02883,
+     5.62909
+    ],
+    "semantic_id": 272,
+    "label": "berber carpet located near the painting and bed.",
+    "first_observed_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077623107617,
+      0.0,
+      0.12218159334729925
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958892010114547,
+      0.0,
+      0.6054423008952614
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958891969071923,
+      0.0,
+      0.6054423062905536
+     ]
+    },
+    "max_coverage": 0.12107421875,
+    "room_id": "room_5",
+    "first_waypoint_idx": 63,
+    "last_waypoint_idx": 65,
+    "observed_path_pose_indices": [
+     63,
+     64,
+     65
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_272",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_272",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the rug"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_272",
+     "fact_type": "dynamics",
+     "evidence_text": "It's called 'the berber carpet by the bed'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_97",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Olivia calls it \"Olivia's entryway rack\"",
+   "instruction_en": "Go to the rack that Olivia refers to as Olivia's entryway rack.",
+   "object_id": "rack_286",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "rack_286",
+    "position_3d": [
+     1.5759,
+     0.90882,
+     5.50583
+    ],
+    "semantic_id": 286,
+    "first_observed_pose": {
+     "position": [
+      2.714704990386963,
+      0.06882309913635254,
+      5.054843425750732
+     ],
+     "rotation": [
+      0.0,
+      0.8766056885052478,
+      0.0,
+      0.48120937945996095
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.164705276489258,
+      0.06882309913635254,
+      5.404842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7364147968975993,
+      0.0,
+      0.6765303000681253
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.164705276489258,
+      0.06882309913635254,
+      5.404842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7364148114755226,
+      0.0,
+      0.6765302841998063
+     ]
+    },
+    "max_coverage": 0.18803059895833332,
+    "label": "wooden rack located next to the painting, between the table and the carpet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     66,
+     67
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_286",
+     "fact_type": "shared-reference",
+     "evidence_text": "Olivia calls it \"Olivia's entryway rack\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_98",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: berber carpet; social: Olivia calls it \"the bedroom carpet\"",
+   "instruction_en": "Go to the berber carpet that Olivia calls the bedroom carpet.",
+   "object_id": "carpet_272",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "carpet_272",
+    "position_3d": [
+     3.22081,
+     0.02883,
+     5.62909
+    ],
+    "semantic_id": 272,
+    "label": "berber carpet located near the painting and bed.",
+    "first_observed_pose": {
+     "position": [
+      6.4147047996521,
+      0.06882309913635254,
+      3.6548428535461426
+     ],
+     "rotation": [
+      0.0,
+      0.9925077623107617,
+      0.0,
+      0.12218159334729925
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958892010114547,
+      0.0,
+      0.6054423008952614
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.964704990386963,
+      0.06882309913635254,
+      4.154842853546143
+     ],
+     "rotation": [
+      0.0,
+      0.7958891969071923,
+      0.0,
+      0.6054423062905536
+     ]
+    },
+    "max_coverage": 0.12107421875,
+    "room_id": "room_5",
+    "first_waypoint_idx": 63,
+    "last_waypoint_idx": 65,
+    "observed_path_pose_indices": [
+     63,
+     64,
+     65
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_272",
+     "fact_type": "attribute",
+     "evidence_text": "berber carpet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "carpet_272",
+     "fact_type": "shared-reference",
+     "evidence_text": "Olivia calls it \"the bedroom carpet\""
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

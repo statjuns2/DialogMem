@@ -1,0 +1,17 @@
+# VLM linker prompt
+
+During memory formation, the VLM linker asks the same VLM used as the reasoner which object a dialogue turn refers to, choosing among the objects co-observed around the turn.
+The turn is then linked to the selected object's snapshots.
+The CLIP linker uses no language prompt; it links each turn using CLIP text--image similarity only.
+
+SYSTEM:
+You are linking a spoken utterance to the object it refers to. You are given a short utterance and a numbered list of candidate objects that were seen around the time it was spoken. Reply with the single number of the object the utterance is about, or 0 if none of them fits. Reply with only the number.
+
+USER:
+Utterance: <dialogue turn text>
+
+Candidate objects:
+1. <object category>
+2. <object category>
+...
+Answer:

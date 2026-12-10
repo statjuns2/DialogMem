@@ -1,0 +1,128 @@
+# General
+seed: 77
+exp_name: "exp_eval_navchat_memory_suite_frames_16"
+output_parent_dir: "results_smoke"
+scene_dataset_config_path: "data/hm3d_annotated_basis.scene_dataset_config.json"
+scene_data_path: "/path/to/navchat_data/data/scene_datasets/hm3d_v0.2"
+
+concept_graph_config_path: "dialogmem/evaluation/cfg/concept_graph_default.yaml"
+
+# NavChat memory benchmark settings
+# "3dmem" uses 3D-Mem memory snapshots.
+# "conceptgraph" replaces memory snapshots with ConceptGraph object image crops.
+# Raw baselines: "frames_dialogue", "frames", "dialogue", "blind".
+memory_backend: frames
+conceptgraph_max_objects: 100
+raw_frame_memory_num_frames: 16  # integer, 0, "full", or "all"
+raw_frame_memory_sampling: uniform  # "uniform" or "recent"
+raw_frame_image_h: 224
+raw_frame_image_w: 224
+use_dialogue_memory: true
+dialogue_memory_mode: full  # "full", "recent_turns", or "none"
+dialogue_memory_recent_turns: 20
+dialogue_memory_max_chars: 12000
+phase1_pose_stride: 1
+phase1_max_poses: 0
+phase1_observation_mode: lowlevel  # keyframe or lowlevel; lowlevel expands the whole phase1 path without truncation.
+phase1_lowlevel_forward_m: 0.25
+phase1_lowlevel_turn_deg: 30.0
+phase1_lowlevel_position_tol: 0.12
+phase1_lowlevel_max_steps_per_segment: 20000
+phase1_lowlevel_stagnation_limit: 80
+num_recent_views: 3
+nav_success_distance: 1.5
+nav_success_geodesic_distance: 1.0
+run_navigation_rollout: true
+nav_rollout_max_steps: 100
+save_rollout_video: true
+rollout_video_fps: 8
+rollout_video_frame_repeat: 2
+rollout_video_include_topdown: true
+verbose_vlm: true
+
+# QA semantic scoring. This mirrors OpenEQA's LLM-match style:
+# judge returns a 1-5 score, which is converted to 0-100 in the summary.
+qa_llm_match: true
+qa_llm_match_backend: "same"  # "same", "qwen3", or "openai"
+qa_llm_match_model: ""        # empty means reuse vlm_model for qwen3 or gpt-4o-mini for openai
+qa_llm_match_max_new_tokens: 256
+qa_llm_match_greedy: true
+qa_llm_match_temperature: 0.0
+qa_llm_match_top_p: 1.0
+qa_llm_match_top_k: 0
+qa_llm_match_repetition_penalty: 1.0
+qa_llm_match_presence_penalty: 0.0
+
+# major settings
+egocentric_views: true
+prefiltering: true
+top_k_categories: 10
+use_full_obj_list: false
+
+# VLM backend controls.
+# Use "openai" for gpt-4o through OPENAI_API_KEY, or "qwen3" for local Qwen3-VL.
+vlm_backend: qwen3
+vlm_model: "Qwen/Qwen3-VL-4B-Instruct"   # only used when vlm_backend=qwen3
+vlm_attn_impl: "flash_attention_2"
+vlm_dtype: "bfloat16"        # "auto" / "float16" / "float32" also supported
+vlm_device_map: "cuda:0"     # or "auto"
+vlm_greedy: false
+vlm_top_p: 0.8
+vlm_top_k: 20
+vlm_temperature: 0.7
+vlm_repetition_penalty: 1.0
+vlm_presence_penalty: 1.5
+vlm_max_new_tokens: 16384
+
+
+# detection model
+yolo_model_name: yolov8x-world.pt
+sam_model_name: sam_l.pt
+class_set: scannet200
+
+# snapshots clustering
+min_detection: 1
+
+# camera, image
+camera_height: 1.5
+camera_tilt_deg: -30
+img_width: 1280
+img_height: 1280
+hfov: 120
+save_visualization: false
+prompt_h: 360
+prompt_w: 360
+
+# navigation/planning
+init_clearance: 0.3
+extra_view_phase_1: 2
+extra_view_angle_deg_phase_1: 60
+extra_view_phase_2: 6
+extra_view_angle_deg_phase_2: 40
+
+# tsdf, depth map, frontier updates
+explored_depth: 1.7
+tsdf_grid_size: 0.1
+margin_w_ratio: 0.25
+margin_h_ratio: 0.6
+planner:
+  eps: 1
+  max_dist_from_cur_phase_1: 1
+  max_dist_from_cur_phase_2: 1
+  final_observe_distance: 1.5
+  surrounding_explored_radius: 0.7
+  frontier_edge_area_min: 4
+  frontier_edge_area_max: 6
+  frontier_area_min: 8
+  frontier_area_max: 9
+  min_frontier_area: 20
+  max_frontier_angle_range_deg: 150
+  region_equal_threshold: 0.95
+
+# scene graph construction
+scene_graph:
+  confidence: 0.003
+  nms_threshold: 0.1
+  iou_threshold: 0.5
+  obj_include_dist: 3.5
+  target_obj_iou_threshold: 0.6

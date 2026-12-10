@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments</title>
+<meta name="description" content="DialogMem is a two-phase benchmark where embodied agents build memory from posed RGB-D and dialogue, then use it for instance-level navigation and question answering.">
+<meta property="og:title" content="DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments">
+<meta property="og:description" content="A benchmark for embodied memory that must combine what an agent sees with what people tell it. 142 episodes, 27 real-world 3D scenes, 14,193 QA pairs, 11,890 navigation instructions.">
+<meta property="og:image" content="static/phase1_stream.png">
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --surface: #ffffff;
+    --ink: #1c1f24;
+    --muted: #5d6470;
+    --line: #e4e1d9;
+    --accent: #0b6aa8;
+    --accent-soft: #e6f0f7;
+    --perc: #0b6aa8;
+    --epis: #b45309;
+    --soc: #0f8a6a;
+    --perc-soft: #e6f0f7;
+    --epis-soft: #fbefe0;
+    --soc-soft: #e3f4ee;
+    --code-bg: #f3f1ec;
+    --radius: 10px;
+    --wrap: 960px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161a;
+      --surface: #1c1f25;
+      --ink: #e9e7e2;
+      --muted: #a2a8b3;
+      --line: #2e323a;
+      --accent: #6cb6e6;
+      --accent-soft: #1d2f3d;
+      --perc: #6cb6e6;
+      --epis: #e9a55b;
+      --soc: #5fcfae;
+      --perc-soft: #1d2f3d;
+      --epis-soft: #3a2a17;
+      --soc-soft: #173329;
+      --code-bg: #22262d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+  h2 {
+    font-size: 1.55rem;
+    margin: 0 0 18px;
+    letter-spacing: -0.01em;
+  }
+  h3 { font-size: 1.05rem; margin: 0 0 8px; }
+  p { margin: 0 0 16px; text-wrap: pretty; }
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  .lede { color: var(--muted); max-width: 70ch; }
+
+  /* Hero */
+  header.hero { padding: 72px 0 48px; text-align: center; }
+  .venue {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    font-weight: 600;
+    font-size: clamp(2rem, 5.2vw, 3.1rem);
+    letter-spacing: -0.015em;
+    margin: 0 auto 20px;
+    max-width: 24ch;
+  }
+  .hero h1 .name { color: var(--accent); }
+  .authors { font-size: 1.08rem; margin: 0 0 6px; }
+  .affil { color: var(--muted); font-size: 0.95rem; margin: 0 0 28px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    border: 1px solid var(--ink);
+    background: var(--ink);
+    color: var(--bg);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .btn:hover { opacity: 0.86; }
+  .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn.disabled { background: transparent; color: var(--muted); border-color: var(--line); cursor: default; }
+  .btn.disabled:hover { opacity: 1; }
+  .tldr {
+    margin: 40px auto 0;
+    max-width: 62ch;
+    font-size: 1.12rem;
+    color: var(--ink);
+  }
+
+  /* Figures */
+  figure { margin: 0; }
+  .panel {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px;
+  }
+  .panel img { display: block; width: 100%; height: auto; }
+  figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 10px; }
+
+  /* Stats */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 8px 0 28px;
+  }
+  .stat {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 16px;
+  }
+  .stat b {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.9rem;
+    font-weight: 600;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+  }
+  .stat span { color: var(--muted); font-size: 0.9rem; }
+
+  /* Phases */
+  .phases { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 28px; }
+  .phase {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .phase .tag {
+    font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 6px;
+  }
+  .phase p { margin: 0; color: var(--muted); font-size: 0.97rem; }
+
+  /* Example cards */
+  .examples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0 12px; }
+  .ex {
+    border-radius: var(--radius);
+    padding: 16px;
+    border: 1px solid transparent;
+    font-size: 0.97rem;
+  }
+  .ex .kind { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
+  .ex .what { color: var(--muted); font-size: 0.86rem; margin-top: 8px; }
+  .ex.perc { background: var(--perc-soft); } .ex.perc .kind { color: var(--perc); }
+  .ex.epis { background: var(--epis-soft); } .ex.epis .kind { color: var(--epis); }
+  .ex.soc  { background: var(--soc-soft);  } .ex.soc  .kind { color: var(--soc); }
+  .qa-list { display: grid; gap: 10px; margin-top: 12px; }
+  .qa {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    font-size: 0.97rem;
+  }
+  .qa .route { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+  .qa .a { color: var(--muted); }
+  .c-perc { color: var(--perc); } .c-epis { color: var(--epis); } .c-soc { color: var(--soc); }
+
+  /* Tables */
+  .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+  th, td { padding: 10px 14px; text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 9.5em; }
+  thead th { font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); font-weight: 600; }
+  tbody tr + tr td { border-top: 1px solid var(--line); }
+  tbody tr.group td { border-top: 2px solid var(--line); }
+  td.best { font-weight: 700; color: var(--accent); }
+  .note { color: var(--muted); font-size: 0.9rem; margin-top: 10px; }
+
+  /* Findings */
+  .two-col { display: grid; grid-template-columns: 5fr 6fr; gap: 28px; align-items: start; }
+  .ladder { list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 8px; }
+  .ladder li { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; font-size: 0.95rem; }
+  .ladder .bar { grid-column: 1 / -1; height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+  .ladder .bar i { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
+  .ladder b { font-variant-numeric: tabular-nums; }
+  ol.bottlenecks { padding-left: 1.2em; margin: 0; }
+  ol.bottlenecks li { margin-bottom: 10px; }
+
+  /* BibTeX */
+  .bib { position: relative; }
+  pre {
+    background: var(--code-bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 44px 18px 18px;
+    overflow-x: auto;
+    font: 0.88rem/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    margin: 0;
+  }
+  .copy {
+    position: absolute; top: 10px; right: 10px;
+    font: inherit; font-size: 0.8rem; font-weight: 600;
+    padding: 5px 12px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer;
+  }
+  footer { border-top: 1px solid var(--line); padding: 32px 0 56px; color: var(--muted); font-size: 0.9rem; }
+
+  @media (max-width: 760px) {
+    body { font-size: 16px; }
+    header.hero { padding: 48px 0 32px; }
+    section { padding: 40px 0; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .phases, .examples, .two-col { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="venue">AAAI 2027</div>
+    <h1><span class="name">DialogMem</span>: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments</h1>
+    <!-- TODO(authors): replace the two lines below with the author list and affiliations. -->
+    <p class="authors">Author names</p>
+    <p class="affil">Affiliations</p>
+    <div class="buttons">
+      <!-- TODO(paper): turn this into <a class="btn" href="..."> once the paper link exists. -->
+      <span class="btn disabled">Paper (coming soon)</span>
+      <a class="btn" href="https://github.com/statjuns2/DialogMem">Code</a>
+      <a class="btn ghost" href="https://github.com/statjuns2/DialogMem/tree/main/data">Benchmark data</a>
+      <a class="btn ghost" href="#bibtex">BibTeX</a>
+    </div>
+    <p class="tldr">Household robots hear things they cannot see: who owns the mug, what the cabinet is called, which bed changed hands. DialogMem tests whether an agent's memory ties what people <em>say</em> to the objects it <em>saw</em>.</p>
+  </div>
+</header>
+
+<main>
+
+<section id="overview">
+  <div class="wrap">
+    <h2>A two-phase benchmark</h2>
+    <div class="phases">
+      <div class="phase">
+        <div class="tag">Phase 1 · Memory formation</div>
+        <h3>Watch and listen</h3>
+        <p>The agent moves through a real-world 3D scene and receives time-aligned streams of posed RGB-D frames and dialogue with the residents.</p>
+      </div>
+      <div class="phase">
+        <div class="tag">Phase 2 · Memory use</div>
+        <h3>Navigate and answer</h3>
+        <p>Using only the memory it built, the agent goes to a specific object instance and answers questions about the objects it encountered.</p>
+      </div>
+    </div>
+    <figure>
+      <div class="panel"><img src="static/phase1_stream.png" alt="Four egocentric frames from one scene at successive time steps, each paired with the dialogue turns spoken at that moment by residents and the robot."></div>
+      <figcaption>Excerpt from a Phase 1 stream. Egocentric frames are paired with the dialogue turns spoken at the same time. Residents give navigation requests and also mention nicknames, routines, and ownership.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="tasks">
+  <div class="wrap">
+    <h2>Three kinds of memory content</h2>
+    <p class="lede">Every task item identifies its target object through perceptual, episodic, or social content, or a combination. The three instructions below come from one episode and all point at the same bed.</p>
+    <div class="examples">
+      <div class="ex perc">
+        <div class="kind">Perceptual</div>
+        Go to the king size bed.
+        <div class="what">Object appearance and spatial relations</div>
+      </div>
+      <div class="ex epis">
+        <div class="kind">Episodic</div>
+        Go to the bed that was seen on the way to the refrigerator.
+        <div class="what">The agent's own trajectory experience</div>
+      </div>
+      <div class="ex soc">
+        <div class="kind">Social</div>
+        Go to the bed that used to belong to James but now is Evelyn's.
+        <div class="what">Facts stated only in dialogue</div>
+      </div>
+    </div>
+    <p class="lede" style="margin-top:28px">In QA, one content type can identify the object while another provides the answer.</p>
+    <div class="qa-list">
+      <div class="qa">
+        <div class="route"><span class="c-soc">Social</span> → <span class="c-perc">Perceptual</span></div>
+        What size is the bed that used to belong to James but now belongs to Evelyn?
+        <span class="a">— King size.</span>
+      </div>
+      <div class="qa">
+        <div class="route"><span class="c-epis">Episodic</span> → <span class="c-soc">Social</span></div>
+        What is the nightly routine involving the bed that was seen on the way to the refrigerator?
+        <span class="a">— Sleeps there every night.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="benchmark">
+  <div class="wrap">
+    <h2>Benchmark at a glance</h2>
+    <div class="stats">
+      <div class="stat"><b>142</b><span>episodes in 27 real-world scenes</span></div>
+      <div class="stat"><b>10,197</b><span>dialogue turns</span></div>
+      <div class="stat"><b>14,193</b><span>QA pairs</span></div>
+      <div class="stat"><b>11,890</b><span>navigation instructions</span></div>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Memory content identifying the target</th><th>QA</th><th>Navigation</th></tr></thead>
+        <tbody>
+          <tr><td>Perceptual</td><td>2,773</td><td>2,012</td></tr>
+          <tr><td>Episodic</td><td>1,231</td><td>1,531</td></tr>
+          <tr><td>Social</td><td>3,170</td><td>2,446</td></tr>
+          <tr class="group"><td>Perceptual + Social</td><td>2,671</td><td>2,218</td></tr>
+          <tr><td>Perceptual + Episodic</td><td>2,248</td><td>1,774</td></tr>
+          <tr><td>Perceptual + Episodic + Social</td><td>2,100</td><td>1,909</td></tr>
+          <tr class="group"><td><b>Total</b></td><td><b>14,193</b></td><td><b>11,890</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <h2>Dialogue helps answering, not finding</h2>
+    <p class="lede">We evaluate nine memory representations in one framework of memory formation, evidence retrieval, and reasoning. Appending dialogue to visual memory lifts QA substantially but leaves navigation almost unchanged: the relevant dialogue is in memory, yet it is not grounded to specific objects.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Memory</th><th>QA (LLM-match)</th><th>Nav geodesic</th><th>Nav exec.</th><th>SPL</th></tr></thead>
+        <tbody>
+          <tr><td>Dialogue</td><td>56.5</td><td>–</td><td>–</td><td>–</td></tr>
+          <tr><td>Frames</td><td>24.3</td><td>11.3</td><td>10.3</td><td>0.101</td></tr>
+          <tr><td>ConceptGraph</td><td>19.8</td><td>25.2</td><td>22.1</td><td>0.219</td></tr>
+          <tr><td>3D-Mem</td><td>35.1</td><td>31.0</td><td class="best">30.9</td><td class="best">0.306</td></tr>
+          <tr class="group"><td>Frames + Dialogue</td><td>60.1</td><td>12.7</td><td>11.5</td><td>0.113</td></tr>
+          <tr><td>ConceptGraph + Dialogue</td><td>58.4</td><td>25.5</td><td>22.8</td><td>0.227</td></tr>
+          <tr><td>3D-Mem + Dialogue</td><td class="best">63.4</td><td class="best">31.1</td><td>30.1</td><td>0.297</td></tr>
+          <tr class="group"><td>CLIP linker</td><td>58.8</td><td>30.6</td><td>30.3</td><td>0.299</td></tr>
+          <tr><td>VLM linker</td><td>48.6</td><td>30.8</td><td>30.4</td><td>0.301</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Full benchmark. QA is scored by an LLM-match judge; navigation reports geodesic success, execution success, and SPL. The linkers attach each dialogue turn to memory entries during formation.</p>
+  </div>
+</section>
+
+<section id="diagnostics">
+  <div class="wrap">
+    <h2>Where the gap comes from</h2>
+    <div class="two-col">
+      <figure>
+        <div class="panel"><img src="static/link_quality.png" alt="Two line charts. Navigation geodesic success rises from about 33 to 39 percent as the share of correctly linked dialogue turns goes from 0 to 100 percent, staying below the snapshot-metadata and oracle reference lines. QA LLM-match rises steeply when missing links are filled in and stays nearly flat when wrong links are corrected."></div>
+        <figcaption>Downstream effect of dialogue–object link quality on the 500-item diagnostic subset. Means over three evaluation seeds.</figcaption>
+      </figure>
+      <div>
+        <p>With a controlled linker we sweep how many dialogue turns are attached to the right memory entry. Navigation improves steadily with link quality, but even perfect links stay below ground-truth object-level memory.</p>
+        <ul class="ladder" aria-label="Navigation geodesic success on the diagnostic subset">
+          <li><span>3D-Mem + Dialogue (no links)</span><b>33.6</b><div class="bar"><i style="width:33.6%"></i></div></li>
+          <li><span>Perfect links</span><b>39.3</b><div class="bar"><i style="width:39.3%"></i></div></li>
+          <li><span>Ground-truth snapshot metadata</span><b>44.1</b><div class="bar"><i style="width:44.1%"></i></div></li>
+          <li><span>Oracle entry selection</span><b>56.6</b><div class="bar"><i style="width:56.6%"></i></div></li>
+          <li><span>Oracle position</span><b>96.2</b><div class="bar"><i style="width:96.2%"></i></div></li>
+        </ul>
+        <h3>Three bottlenecks</h3>
+        <ol class="bottlenecks">
+          <li><b>Formation.</b> Dialogue has to be grounded and organized at object-level entries while memory is built.</li>
+          <li><b>Retrieval.</b> The correct entry has to be selected among similar objects.</li>
+          <li><b>Localization.</b> The selected entry has to be turned into an accurate position.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bibtex">
+  <div class="wrap">
+    <h2>BibTeX</h2>
+    <div class="bib">
+      <button class="copy" type="button" data-copy="bib">Copy</button>
+      <!-- TODO(authors): fill in the author field. -->
+<pre id="bib">@inproceedings{dialogmem2027,
+  title     = {DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments},
+  author    = {TODO},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}</pre>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    DialogMem builds on HM3D scenes, GOAT-Bench object annotations, 3D-Mem, and ConceptGraphs. Code is released under the MIT License.
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll(".copy").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var text = document.getElementById(btn.dataset.copy).textContent;
+      navigator.clipboard.writeText(text).then(function () {
+        btn.textContent = "Copied";
+        setTimeout(function () { btn.textContent = "Copy"; }, 1500);
+      });
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# Raw navigation prompt
+
+Frame-based navigation baselines select a stored frame.
+The pose of the selected frame is used as the navigation target proxy.
+The Dialogue baseline stores no frames or poses and therefore cannot select a frame.
+
+SYSTEM:
+Task: You are an embodied memory agent in an indoor scene. You must choose the stored egocentric frame whose camera pose is the best navigation target proxy for the instruction. Return the selected frame in the required format.
+
+USER:
+Instruction: <navigation instruction>
+Dialogue memory from phase 1:
+<phase-1 dialogue, if available>
+Choose the frame that best shows or localizes the target in the instruction. The selected frame pose will be used as the navigation target proxy.
+Frame 0 [IMAGE]
+...
+Frame K [IMAGE]
+Please provide your answer in the format 'Frame i', where i is the index of the frame you choose. You may explain the reason after a new line.

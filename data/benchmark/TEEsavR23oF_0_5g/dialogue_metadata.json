@@ -1,0 +1,6269 @@
+{
+  "schema_version": 1,
+  "generator": "generate_metadata_dialogue.py",
+  "episode": "TEEsavR23oF_0_5g",
+  "scene_id": "TEEsavR23oF",
+  "episode_id": 0,
+  "episode_dir": "/path/to/benchmark/TEEsavR23oF_0_5g",
+  "metadata_source": "/path/to/benchmark/TEEsavR23oF_0_5g/episode_object_social_metadata_with_perceptual.json",
+  "household_person_context": {
+    "person_id_to_display_name": {
+      "TEEsavR23oF_p1": "Elijah",
+      "TEEsavR23oF_p2": "Amelia",
+      "TEEsavR23oF_p3": "Daniel",
+      "TEEsavR23oF_p4": "Nora",
+      "TEEsavR23oF_p5": "Liam",
+      "TEEsavR23oF_p6": "Sophia"
+    },
+    "household_members": [
+      {
+        "person_id": "TEEsavR23oF_p1",
+        "display_name": "Elijah",
+        "role": "grandfather",
+        "speech_style": "measured and gentle"
+      },
+      {
+        "person_id": "TEEsavR23oF_p2",
+        "display_name": "Amelia",
+        "role": "aunt",
+        "speech_style": "direct and warm"
+      },
+      {
+        "person_id": "TEEsavR23oF_p3",
+        "display_name": "Daniel",
+        "role": "father",
+        "speech_style": "calm and reassuring"
+      },
+      {
+        "person_id": "TEEsavR23oF_p4",
+        "display_name": "Nora",
+        "role": "mother",
+        "speech_style": "encouraging and lively"
+      },
+      {
+        "person_id": "TEEsavR23oF_p5",
+        "display_name": "Liam",
+        "role": "son",
+        "speech_style": "casual and curious"
+      },
+      {
+        "person_id": "TEEsavR23oF_p6",
+        "display_name": "Sophia",
+        "role": "daughter",
+        "speech_style": "cheerful and chatty"
+      }
+    ]
+  },
+  "options": {
+    "use_llm": true,
+    "llm_whole_dialogue": true,
+    "llm_model": "gpt-4.1",
+    "max_turns": null,
+    "max_info_turns": 6,
+    "min_info_turns": 2,
+    "include_dynamic": true,
+    "max_dynamic_turns": 8,
+    "min_asides_per_leg": 5,
+    "max_asides_per_leg": 8,
+    "fact_policy": "nav_visual_observed_social",
+    "recall_probability": 0.85,
+    "min_recalls_per_goal": 0,
+    "max_recalls_per_goal": 3,
+    "robot_confirm_probability": 0.0,
+    "goal_robot_clarify_probability": 0.18,
+    "robot_arrival_probability": 1.0,
+    "post_arrival_comment_probability": 0.75,
+    "user_perceptual_detail_probability": 0.6,
+    "episodic_turns_budget": 8,
+    "observed_list_max_turns": 20,
+    "observed_list_require_valid": true,
+    "observed_include_phase1": false,
+    "observed_robot_comment_probability": 0.04,
+    "seed": 42,
+    "max_speakers": 0,
+    "speaker_pool": [
+      "TEEsavR23oF_p1",
+      "TEEsavR23oF_p2",
+      "TEEsavR23oF_p3",
+      "TEEsavR23oF_p4",
+      "TEEsavR23oF_p5",
+      "TEEsavR23oF_p6"
+    ],
+    "save_dialogue_json": false,
+    "save_dialogue_txt": true,
+    "overwrite_dialogue": true,
+    "surface_validate": "all",
+    "surface_validate_repair": true,
+    "surface_validate_repair_max": 3,
+    "llm_usage": {
+      "requests": 14,
+      "prompt_tokens": 35059,
+      "completion_tokens": 1162,
+      "total_tokens": 36221
+    },
+    "llm_usage_estimated_usd": 0.079414
+  },
+  "structured_turns": [
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "balustrade_194",
+        "couch_132"
+      ],
+      "commanded_object_ids": [
+        "couch_186"
+      ],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "mentioned_object_ids": [
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_couch_186_5",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "between",
+          "object": "bag, blanket, and shirt",
+          "evidence_quote": "the couch should be in between the bag, blanket, and shirt",
+          "subject_object_id": "couch_186",
+          "subject_desc_excerpt": "brown leather couch by referencing other objects in the room. start by locating the bag, which is to the right of the couch. then, move towards the right until you reach the blanket, which is below the couch. finally, look for the shirt, which is on the right side of the couch. t…",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the brown leather couch by referencing other objects in… (between the bag, blanket, and shirt) Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: the couch should be in between the bag, blanket, and shirt | Visibility timing (episode_info observed_list): at path index 0, couch_186 (first in view @ waypoint 13) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "couch_186"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "balustrade_194",
+        "couch_132"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "couch_186"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "balustrade_194",
+        "couch_132"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "mentioned_object_ids": [
+        "couch_186"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, couch_186 (first in view @ waypoint 13) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "couch_186"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ]
+    },
+    {
+      "speaker": "Nora",
+      "speaker_person_id": "TEEsavR23oF_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_132"
+      ],
+      "mentioned_object_ids": [
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0008_3",
+          "type": "alias",
+          "value": "my knitting couch",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | my knitting couch",
+      "content_object_refs": [
+        {
+          "object_id": "couch_132",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 3,
+      "waypoint_end": 3,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_194"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0012_3",
+          "type": "alias",
+          "value": "my lookout rail",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my lookout rail",
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_194",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ]
+    },
+    {
+      "speaker": "Elijah",
+      "speaker_person_id": "TEEsavR23oF_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 8,
+      "waypoint_end": 8,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0009_3",
+          "type": "alias",
+          "value": "Grandpa's nap couch",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Grandpa's nap couch | Visibility timing (episode_info observed_list): at path index 8, couch_186 (first in view @ waypoint 13) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "couch_186"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 13,
+      "waypoint_end": 13,
+      "visible_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_194"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0012_2",
+          "type": "routine_use",
+          "value": "rests against it when watching the grandkids play",
+          "person_id": "TEEsavR23oF_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | rests against it when watching the grandkids play",
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_194",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 14,
+      "waypoint_end": 14,
+      "visible_object_ids": [
+        "balustrade_194",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_44"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0006_3",
+          "type": "alias",
+          "value": "Daniel's black mirror cupboard",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | Daniel's black mirror cupboard",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_44",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0009_5",
+          "type": "significance",
+          "value": "Elijah's peaceful reading spot",
+          "person_id": "TEEsavR23oF_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Elijah's peaceful reading spot",
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_3",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [
+        "balustrade_287"
+      ],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_balustrade_287_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "picture",
+          "evidence_quote": "near the couch, lamp, and picture",
+          "subject_object_id": "balustrade_287",
+          "subject_desc_excerpt": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the balustrade near the couch near the picture Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: near the couch, lamp, and picture",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_3",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 43,
+      "waypoint_end": 43,
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "blanket_189"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0011_3",
+          "type": "alias",
+          "value": "my softie",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p6",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my softie",
+      "content_object_refs": [
+        {
+          "object_id": "blanket_189",
+          "category": "blanket",
+          "short_referent": "the blanket"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 43,
+      "waypoint_end": 43,
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_44"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "TEEsavR23oF_dyn_0006_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "owner",
+            "old": "Daniel owns it",
+            "new": "Now Nora keeps her crafts inside and is considered the owner",
+            "plausible_speakers": [
+              "TEEsavR23oF_p3",
+              "TEEsavR23oF_p4"
+            ],
+            "event_id": "TEEsavR23oF_dyn_0006_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_44",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Elijah",
+      "speaker_person_id": "TEEsavR23oF_p1",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_44"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0006_2",
+          "type": "routine_use",
+          "value": "keeps important documents and chargers",
+          "person_id": "TEEsavR23oF_p3",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | keeps important documents and chargers",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_44",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "towel_42"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0005_2",
+          "type": "routine_use",
+          "value": "uses after bath time every night",
+          "person_id": "TEEsavR23oF_p6",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses after bath time every night",
+      "content_object_refs": [
+        {
+          "object_id": "towel_42",
+          "category": "towel",
+          "short_referent": "the towel"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "TEEsavR23oF_p5",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "towel_42"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "TEEsavR23oF_dyn_0005_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "primary_user",
+            "old": "Sophia uses it most",
+            "new": "Now Liam uses it after soccer practice",
+            "plausible_speakers": [
+              "TEEsavR23oF_p6",
+              "TEEsavR23oF_p5"
+            ],
+            "event_id": "TEEsavR23oF_dyn_0005_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "towel_42",
+          "category": "towel",
+          "short_referent": "the towel"
+        }
+      ]
+    },
+    {
+      "speaker": "Elijah",
+      "speaker_person_id": "TEEsavR23oF_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 45,
+      "waypoint_end": 45,
+      "visible_object_ids": [
+        "couch_132"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_137"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0002_3",
+          "type": "alias",
+          "value": "Grandpa's coat closet",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | Grandpa's coat closet",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_137",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0013_3",
+          "type": "alias",
+          "value": "my drying rail",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my drying rail",
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_3",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_3",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0013_5",
+          "type": "significance",
+          "value": "handy for laundry days",
+          "person_id": "TEEsavR23oF_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | handy for laundry days",
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_135"
+      ],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_135_0",
+          "type": "attribute",
+          "key": "material",
+          "value": "wooden",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "wooden wardrobe"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "wooden wardrobe",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_135_4",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "above",
+          "object": "bicycle",
+          "evidence_quote": "above the bicycle",
+          "subject_object_id": "wardrobe_135",
+          "subject_desc_excerpt": "wooden wardrobe with a mirror on the door. it is located to the right of the couch, below the toy, and above the bicycle.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the wooden wardrobe with a mirror on the door. it is lo… above the bicycle Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "phase1_nav_bundle_order": 3,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0001_3",
+          "type": "alias",
+          "value": "Aunt Amelia's magic closet",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p6",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Aunt Amelia's magic closet",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_0",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_0",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0001_5",
+          "type": "significance",
+          "value": "holds Amelia's favorite scarves",
+          "person_id": "TEEsavR23oF_p2",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | holds Amelia's favorite scarves",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_2",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [
+        "nightstand_22"
+      ],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_nightstand_22_4",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "plush toy",
+          "evidence_quote": "the plush toy is on the right side of the nightstand",
+          "subject_object_id": "nightstand_22",
+          "subject_desc_excerpt": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the nightstand with a teddy bear on it. the nightstand… to the right of the plush toy Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: the plush toy is on the right side of the nightstand",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_2",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0022_3",
+          "type": "alias",
+          "value": "my bear table",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p6",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my bear table",
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_2",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ]
+    },
+    {
+      "speaker": "Sophia",
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_2",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0022_5",
+          "type": "significance",
+          "value": "Sophia's comfort at bedtime",
+          "person_id": "TEEsavR23oF_p6",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Sophia's comfort at bedtime",
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_11",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_11_0",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "contains",
+          "object": "tv",
+          "evidence_quote": "wardrobe that contains a tv",
+          "subject_object_id": "wardrobe_11",
+          "subject_desc_excerpt": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the wardrobe that contains a tv. the wardrobe is locate… (contains the tv) Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_goal_disambiguation_question",
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_11",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "wardrobe_11",
+          "clarify_about": "relation"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+      "phase1_nav_bundle_order": 1,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "turn_kind": "user_goal_disambiguation_answer",
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_11",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_11_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "tv",
+          "evidence_quote": "the wardrobe is located below the tv",
+          "subject_object_id": "wardrobe_11",
+          "subject_desc_excerpt": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the wardrobe that contains a tv. the wardrobe is locate… below the tv Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: the wardrobe is located below the tv",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_11",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_11_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "tv",
+          "evidence_quote": "to the right of it",
+          "subject_object_id": "wardrobe_11",
+          "subject_desc_excerpt": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the wardrobe that contains a tv. the wardrobe is locate… to the right of the tv Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: to the right of it",
+      "phase1_nav_bundle_order": 3,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_11",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0000_3",
+          "type": "alias",
+          "value": "Daniel's TV wardrobe",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Daniel's TV wardrobe",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_4",
+      "waypoint_start": 89,
+      "waypoint_end": 89,
+      "visible_object_ids": [
+        "wardrobe_11"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_11",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 89,
+      "waypoint_end": 89,
+      "visible_object_ids": [
+        "wardrobe_11"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_11",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_4",
+      "waypoint_start": 89,
+      "waypoint_end": 89,
+      "visible_object_ids": [
+        "wardrobe_11"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "mentioned_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "blanket_189",
+        "cabinet_44",
+        "couch_132",
+        "couch_186",
+        "nightstand_22",
+        "towel_42",
+        "wardrobe_11",
+        "wardrobe_135",
+        "wardrobe_137"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0000_5",
+          "type": "significance",
+          "value": "holds family movie night supplies",
+          "person_id": "TEEsavR23oF_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | holds family movie night supplies",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "fps": 4.0,
+    "total_frames": 91,
+    "path_poses": [
+      [
+        -5.590580940246582,
+        3.1633780002593994,
+        -1.0119556188583374
+      ],
+      [
+        -5.797001361846924,
+        3.1633780002593994,
+        -2.422880172729492
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -2.9728803634643555
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -4.147001266479492,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -3.2970008850097656,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -3.097001075744629,
+        3.1633780002593994,
+        -4.7228803634643555
+      ],
+      [
+        -2.9970016479492188,
+        3.1633780002593994,
+        -4.308775901794434
+      ],
+      [
+        -3.097001075744629,
+        3.1633780002593994,
+        -4.7228803634643555
+      ],
+      [
+        -3.2970008850097656,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -4.147001266479492,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.967047214508057,
+        3.263378143310547,
+        -3.005530834197998
+      ],
+      [
+        -5.397001266479492,
+        3.1633780002593994,
+        -2.622880458831787
+      ],
+      [
+        -3.6970014572143555,
+        3.3633780479431152,
+        -2.4728803634643555
+      ],
+      [
+        -5.397001266479492,
+        3.1633780002593994,
+        -2.622880458831787
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -2.9728803634643555
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -4.147001266479492,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -3.2970008850097656,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -3.097001075744629,
+        3.1633780002593994,
+        -4.7228803634643555
+      ],
+      [
+        -2.9970016479492188,
+        3.1633780002593994,
+        -4.308775901794434
+      ],
+      [
+        -3.097001075744629,
+        3.1633780002593994,
+        -4.7228803634643555
+      ],
+      [
+        -3.2970008850097656,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -4.147001266479492,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.9470014572143555,
+        3.1633780002593994,
+        -3.922880172729492
+      ],
+      [
+        -5.867338180541992,
+        3.1633780002593994,
+        -3.5068209171295166
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -2.9728803634643555
+      ],
+      [
+        -5.797001361846924,
+        3.1633780002593994,
+        -2.422880172729492
+      ],
+      [
+        -5.797001361846924,
+        3.1633780002593994,
+        -1.466770052909851
+      ],
+      [
+        -5.797001361846924,
+        3.1633780002593994,
+        -2.422880172729492
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -2.9728803634643555
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -4.047000885009766,
+        3.1633780002593994,
+        -6.7228803634643555
+      ],
+      [
+        -4.047000885009766,
+        3.1633780002593994,
+        -6.922880172729492
+      ],
+      [
+        -4.058223247528076,
+        3.1633780002593994,
+        -7.817513465881348
+      ],
+      [
+        -3.7470016479492188,
+        3.1633780002593994,
+        -6.072880268096924
+      ],
+      [
+        -3.5470008850097656,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -0.03964675962924957,
+        3.1633780002593994,
+        -6.3137688636779785
+      ],
+      [
+        -0.9470014572143555,
+        3.1633780002593994,
+        -6.372879981994629
+      ],
+      [
+        -1.1470012664794922,
+        3.1633780002593994,
+        -6.572880268096924
+      ],
+      [
+        -1.9970016479492188,
+        3.1633780002593994,
+        -7.822880268096924
+      ],
+      [
+        -1.9970016479492188,
+        3.1633780002593994,
+        -7.9728803634643555
+      ],
+      [
+        -1.8862134218215942,
+        3.1633780002593994,
+        -8.425790786743164
+      ],
+      [
+        -1.9970016479492188,
+        3.1633780002593994,
+        -7.9728803634643555
+      ],
+      [
+        -1.9970016479492188,
+        3.1633780002593994,
+        -7.822880268096924
+      ],
+      [
+        -1.8970012664794922,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -2.097001075744629,
+        3.1633780002593994,
+        -5.672880172729492
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -3.5470008850097656,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -3.7470016479492188,
+        3.1633780002593994,
+        -6.072880268096924
+      ],
+      [
+        -4.058223247528076,
+        3.0012292861938477,
+        -7.817513465881348
+      ],
+      [
+        -3.7470016479492188,
+        3.1633780002593994,
+        -6.072880268096924
+      ],
+      [
+        -3.5470008850097656,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -0.03964675962924957,
+        3.0012292861938477,
+        -6.3137688636779785
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -7.047001361846924,
+        3.1633780002593994,
+        -4.622880458831787
+      ],
+      [
+        -8.947001457214355,
+        2.3633780479431152,
+        -4.2728800773620605
+      ],
+      [
+        -9.068489074707031,
+        2.3418898582458496,
+        -4.138996601104736
+      ],
+      [
+        -8.947001457214355,
+        2.3633780479431152,
+        -4.2728800773620605
+      ],
+      [
+        -7.047001361846924,
+        3.1633780002593994,
+        -4.622880458831787
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.097001075744629,
+        3.1633780002593994,
+        -5.672880172729492
+      ],
+      [
+        -1.8970012664794922,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -1.6470773220062256,
+        2.89313006401062,
+        -7.516764163970947
+      ],
+      [
+        -1.8970012664794922,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -2.097001075744629,
+        3.1633780002593994,
+        -5.672880172729492
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -4.460080623626709,
+        2.89313006401062,
+        -6.514267921447754
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -0.9470014572143555,
+        3.1633780002593994,
+        -5.5228800773620605
+      ],
+      [
+        -0.22998517751693726,
+        3.1633780002593994,
+        -5.548487663269043
+      ]
+    ],
+    "num_path_poses": 91,
+    "total_waypoints": 91,
+    "path_waypoints_3d": [
+      [
+        -5.590580940246582,
+        3.1633780002593994,
+        -1.0119556188583374
+      ],
+      [
+        -5.797001361846924,
+        3.1633780002593994,
+        -2.422880172729492
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -2.9728803634643555
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -4.147001266479492,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -3.2970008850097656,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -3.097001075744629,
+        3.1633780002593994,
+        -4.7228803634643555
+      ],
+      [
+        -2.9970016479492188,
+        3.1633780002593994,
+        -4.308775901794434
+      ],
+      [
+        -3.097001075744629,
+        3.1633780002593994,
+        -4.7228803634643555
+      ],
+      [
+        -3.2970008850097656,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -4.147001266479492,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.967047214508057,
+        3.263378143310547,
+        -3.005530834197998
+      ],
+      [
+        -5.397001266479492,
+        3.1633780002593994,
+        -2.622880458831787
+      ],
+      [
+        -3.6970014572143555,
+        3.3633780479431152,
+        -2.4728803634643555
+      ],
+      [
+        -5.397001266479492,
+        3.1633780002593994,
+        -2.622880458831787
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -2.9728803634643555
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -4.147001266479492,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -3.2970008850097656,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -3.097001075744629,
+        3.1633780002593994,
+        -4.7228803634643555
+      ],
+      [
+        -2.9970016479492188,
+        3.1633780002593994,
+        -4.308775901794434
+      ],
+      [
+        -3.097001075744629,
+        3.1633780002593994,
+        -4.7228803634643555
+      ],
+      [
+        -3.2970008850097656,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -4.147001266479492,
+        3.1633780002593994,
+        -4.9728803634643555
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.9470014572143555,
+        3.1633780002593994,
+        -3.922880172729492
+      ],
+      [
+        -5.867338180541992,
+        3.1633780002593994,
+        -3.5068209171295166
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -2.9728803634643555
+      ],
+      [
+        -5.797001361846924,
+        3.1633780002593994,
+        -2.422880172729492
+      ],
+      [
+        -5.797001361846924,
+        3.1633780002593994,
+        -1.466770052909851
+      ],
+      [
+        -5.797001361846924,
+        3.1633780002593994,
+        -2.422880172729492
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -2.9728803634643555
+      ],
+      [
+        -5.9970011711120605,
+        3.1633780002593994,
+        -4.372880458831787
+      ],
+      [
+        -5.897001266479492,
+        3.1633780002593994,
+        -4.7728800773620605
+      ],
+      [
+        -4.047000885009766,
+        3.1633780002593994,
+        -6.7228803634643555
+      ],
+      [
+        -4.047000885009766,
+        3.1633780002593994,
+        -6.922880172729492
+      ],
+      [
+        -4.058223247528076,
+        3.1633780002593994,
+        -7.817513465881348
+      ],
+      [
+        -3.7470016479492188,
+        3.1633780002593994,
+        -6.072880268096924
+      ],
+      [
+        -3.5470008850097656,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -0.03964675962924957,
+        3.1633780002593994,
+        -6.3137688636779785
+      ],
+      [
+        -0.9470014572143555,
+        3.1633780002593994,
+        -6.372879981994629
+      ],
+      [
+        -1.1470012664794922,
+        3.1633780002593994,
+        -6.572880268096924
+      ],
+      [
+        -1.9970016479492188,
+        3.1633780002593994,
+        -7.822880268096924
+      ],
+      [
+        -1.9970016479492188,
+        3.1633780002593994,
+        -7.9728803634643555
+      ],
+      [
+        -1.8862134218215942,
+        3.1633780002593994,
+        -8.425790786743164
+      ],
+      [
+        -1.9970016479492188,
+        3.1633780002593994,
+        -7.9728803634643555
+      ],
+      [
+        -1.9970016479492188,
+        3.1633780002593994,
+        -7.822880268096924
+      ],
+      [
+        -1.8970012664794922,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -2.097001075744629,
+        3.1633780002593994,
+        -5.672880172729492
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -3.5470008850097656,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -3.7470016479492188,
+        3.1633780002593994,
+        -6.072880268096924
+      ],
+      [
+        -4.058223247528076,
+        3.0012292861938477,
+        -7.817513465881348
+      ],
+      [
+        -3.7470016479492188,
+        3.1633780002593994,
+        -6.072880268096924
+      ],
+      [
+        -3.5470008850097656,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -0.03964675962924957,
+        3.0012292861938477,
+        -6.3137688636779785
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -7.047001361846924,
+        3.1633780002593994,
+        -4.622880458831787
+      ],
+      [
+        -8.947001457214355,
+        2.3633780479431152,
+        -4.2728800773620605
+      ],
+      [
+        -9.068489074707031,
+        2.3418898582458496,
+        -4.138996601104736
+      ],
+      [
+        -8.947001457214355,
+        2.3633780479431152,
+        -4.2728800773620605
+      ],
+      [
+        -7.047001361846924,
+        3.1633780002593994,
+        -4.622880458831787
+      ],
+      [
+        -5.6970014572143555,
+        3.1633780002593994,
+        -4.922880172729492
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.097001075744629,
+        3.1633780002593994,
+        -5.672880172729492
+      ],
+      [
+        -1.8970012664794922,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -1.6470773220062256,
+        2.89313006401062,
+        -7.516764163970947
+      ],
+      [
+        -1.8970012664794922,
+        3.1633780002593994,
+        -5.872880458831787
+      ],
+      [
+        -2.097001075744629,
+        3.1633780002593994,
+        -5.672880172729492
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -4.460080623626709,
+        2.89313006401062,
+        -6.514267921447754
+      ],
+      [
+        -2.7970008850097656,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -2.647001266479492,
+        3.1633780002593994,
+        -5.322880268096924
+      ],
+      [
+        -0.9470014572143555,
+        3.1633780002593994,
+        -5.5228800773620605
+      ],
+      [
+        -0.22998517751693726,
+        3.1633780002593994,
+        -5.548487663269043
+      ]
+    ]
+  },
+  "turns": [
+    {
+      "speaker": "Daniel",
+      "text": "Head to the couch that's between the bag, blanket, and shirt.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_couch_186_5",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "between",
+          "object": "bag, blanket, and shirt",
+          "evidence_quote": "the couch should be in between the bag, blanket, and shirt",
+          "subject_object_id": "couch_186",
+          "subject_desc_excerpt": "brown leather couch by referencing other objects in the room. start by locating the bag, which is to the right of the couch. then, move towards the right until you reach the blanket, which is below the couch. finally, look for the shirt, which is on the right side of the couch. t…",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "balustrade_194",
+        "couch_132"
+      ],
+      "commanded_object_ids": [
+        "couch_186"
+      ],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the brown leather couch by referencing other objects in… (between the bag, blanket, and shirt) Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: the couch should be in between the bag, blanket, and shirt | Visibility timing (episode_info observed_list): at path index 0, couch_186 (first in view @ waypoint 13) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -5.590580940246582,
+          3.1633780002593994,
+          -1.0119556188583374
+        ],
+        "rotation": [
+          0.0,
+          0.07257160452491106,
+          0.0,
+          0.9973632047637812
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.590580940246582,
+          3.1633780002593994,
+          -1.0119556188583374
+        ],
+        "rotation": [
+          0.0,
+          0.07257160452491106,
+          0.0,
+          0.9973632047637812
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Would you like me to get started now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "balustrade_194",
+        "couch_132"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -5.590580940246582,
+          3.1633780002593994,
+          -1.0119556188583374
+        ],
+        "rotation": [
+          0.0,
+          0.07257160452491106,
+          0.0,
+          0.9973632047637812
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.590580940246582,
+          3.1633780002593994,
+          -1.0119556188583374
+        ],
+        "rotation": [
+          0.0,
+          0.07257160452491106,
+          0.0,
+          0.9973632047637812
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Yes, please go ahead.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "balustrade_194",
+        "couch_132"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, couch_186 (first in view @ waypoint 13) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -5.590580940246582,
+          3.1633780002593994,
+          -1.0119556188583374
+        ],
+        "rotation": [
+          0.0,
+          0.07257160452491106,
+          0.0,
+          0.9973632047637812
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.590580940246582,
+          3.1633780002593994,
+          -1.0119556188583374
+        ],
+        "rotation": [
+          0.0,
+          0.07257160452491106,
+          0.0,
+          0.9973632047637812
+        ]
+      }
+    },
+    {
+      "speaker": "Nora",
+      "text": "That reminds me of my knitting couch from the other room.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "path_pose_index_start": 1,
+      "path_pose_index_end": 1,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0008_3",
+          "type": "alias",
+          "value": "my knitting couch",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_132"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_132",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p4",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | my knitting couch",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_idx": 1,
+      "time_start_s": 0.25,
+      "time_end_s": 0.25,
+      "image_path": "frame_0001.png",
+      "position_start": {
+        "position": [
+          -5.797001361846924,
+          3.1633780002593994,
+          -2.422880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.08980548133745313,
+          0.0,
+          0.9959593242305372
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.797001361846924,
+          3.1633780002593994,
+          -2.422880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.08980548133745313,
+          0.0,
+          0.9959593242305372
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "I call the balustrade my lookout rail, since I can see everything from there.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 3,
+      "waypoint_end": 3,
+      "path_pose_index_start": 3,
+      "path_pose_index_end": 3,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0012_3",
+          "type": "alias",
+          "value": "my lookout rail",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_194"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_194",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my lookout rail",
+      "frame_start": 3,
+      "frame_end": 3,
+      "frame_idx": 3,
+      "time_start_s": 0.75,
+      "time_end_s": 0.75,
+      "image_path": "frame_0003.png",
+      "position_start": {
+        "position": [
+          -5.9970011711120605,
+          3.1633780002593994,
+          -4.372880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.12218326369570447,
+          0.0,
+          0.992507556682903
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.9970011711120605,
+          3.1633780002593994,
+          -4.372880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.12218326369570447,
+          0.0,
+          0.992507556682903
+        ]
+      }
+    },
+    {
+      "speaker": "Elijah",
+      "text": "We usually call this Grandpa's nap couch.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 8,
+      "waypoint_end": 8,
+      "path_pose_index_start": 8,
+      "path_pose_index_end": 8,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0009_3",
+          "type": "alias",
+          "value": "Grandpa's nap couch",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p1",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Grandpa's nap couch | Visibility timing (episode_info observed_list): at path index 8, couch_186 (first in view @ waypoint 13) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 8,
+      "frame_end": 8,
+      "frame_idx": 8,
+      "time_start_s": 2.0,
+      "time_end_s": 2.0,
+      "image_path": "frame_0008.png",
+      "position_start": {
+        "position": [
+          -3.097001075744629,
+          3.1633780002593994,
+          -4.7228803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9929902027640463,
+          0.0,
+          0.11819668867873752
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.097001075744629,
+          3.1633780002593994,
+          -4.7228803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9929902027640463,
+          0.0,
+          0.11819668867873752
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "I usually rest against the balustrade when watching the grandkids play.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 13,
+      "waypoint_end": 13,
+      "path_pose_index_start": 13,
+      "path_pose_index_end": 13,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0012_2",
+          "type": "routine_use",
+          "value": "rests against it when watching the grandkids play",
+          "person_id": "TEEsavR23oF_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "balustrade_194",
+        "balustrade_287",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_194"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_194",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | rests against it when watching the grandkids play",
+      "frame_start": 13,
+      "frame_end": 13,
+      "frame_idx": 13,
+      "time_start_s": 3.25,
+      "time_end_s": 3.25,
+      "image_path": "frame_0013.png",
+      "position_start": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.894427361598364,
+          0.0,
+          0.4472132543028992
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.894427361598364,
+          0.0,
+          0.4472132543028992
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "We sometimes call the cabinet my black mirror cupboard.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 14,
+      "waypoint_end": 14,
+      "path_pose_index_start": 14,
+      "path_pose_index_end": 14,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0006_3",
+          "type": "alias",
+          "value": "Daniel's black mirror cupboard",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "balustrade_194",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_44"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_44",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | Daniel's black mirror cupboard",
+      "frame_start": 14,
+      "frame_end": 14,
+      "frame_idx": 14,
+      "time_start_s": 3.5,
+      "time_end_s": 3.5,
+      "image_path": "frame_0014.png",
+      "position_start": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -4.7728800773620605
+        ],
+        "rotation": [
+          0.0,
+          0.992507556682903,
+          0.0,
+          0.12218326369570455
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -4.7728800773620605
+        ],
+        "rotation": [
+          0.0,
+          0.992507556682903,
+          0.0,
+          0.12218326369570455
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Are we at the right place now?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ],
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Yes, this is right.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "This is Elijah's peaceful reading spot.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0009_5",
+          "type": "significance",
+          "value": "Elijah's peaceful reading spot",
+          "person_id": "TEEsavR23oF_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_186"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_186",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Elijah's peaceful reading spot",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Go to the balustrade near the picture.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_balustrade_287_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "picture",
+          "evidence_quote": "near the couch, lamp, and picture",
+          "subject_object_id": "balustrade_287",
+          "subject_desc_excerpt": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [
+        "balustrade_287"
+      ],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the balustrade near the couch near the picture Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: near the couch, lamp, and picture",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Shall I move toward that now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Yes, please do.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "blanket_189",
+        "couch_186"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.897001266479492,
+          3.1633780002593994,
+          -2.9728803634643555
+        ],
+        "rotation": [
+          0.0,
+          -0.9959593242305373,
+          0.0,
+          0.08980548133745309
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "I call the blanket my softie.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 43,
+      "waypoint_end": 43,
+      "path_pose_index_start": 43,
+      "path_pose_index_end": 43,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0011_3",
+          "type": "alias",
+          "value": "my softie",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p6",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "blanket_189"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "blanket_189",
+          "category": "blanket",
+          "short_referent": "the blanket"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my softie",
+      "frame_start": 43,
+      "frame_end": 43,
+      "frame_idx": 43,
+      "time_start_s": 10.75,
+      "time_end_s": 10.75,
+      "image_path": "frame_0043.png",
+      "position_start": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.7228803634643555
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.7228803634643555
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "Nora keeps her crafts in the cabinet now, so she's considered the owner.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 43,
+      "waypoint_end": 43,
+      "path_pose_index_start": 43,
+      "path_pose_index_end": 43,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "TEEsavR23oF_dyn_0006_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "owner",
+            "old": "Daniel owns it",
+            "new": "Now Nora keeps her crafts inside and is considered the owner",
+            "plausible_speakers": [
+              "TEEsavR23oF_p3",
+              "TEEsavR23oF_p4"
+            ],
+            "event_id": "TEEsavR23oF_dyn_0006_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_44"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_44",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 43,
+      "frame_end": 43,
+      "frame_idx": 43,
+      "time_start_s": 10.75,
+      "time_end_s": 10.75,
+      "image_path": "frame_0043.png",
+      "position_start": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.7228803634643555
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.7228803634643555
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "speaker": "Elijah",
+      "text": "I usually keep important documents and chargers in the cabinet.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "path_pose_index_start": 44,
+      "path_pose_index_end": 44,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0006_2",
+          "type": "routine_use",
+          "value": "keeps important documents and chargers",
+          "person_id": "TEEsavR23oF_p3",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_44"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_44",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p1",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | keeps important documents and chargers",
+      "frame_start": 44,
+      "frame_end": 44,
+      "frame_idx": 44,
+      "time_start_s": 11.0,
+      "time_end_s": 11.0,
+      "image_path": "frame_0044.png",
+      "position_start": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.0062716760398294396,
+          0.0,
+          0.9999803328464273
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.0062716760398294396,
+          0.0,
+          0.9999803328464273
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "I use the towel after bath time every night.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "path_pose_index_start": 44,
+      "path_pose_index_end": 44,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0005_2",
+          "type": "routine_use",
+          "value": "uses after bath time every night",
+          "person_id": "TEEsavR23oF_p6",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "towel_42"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "towel_42",
+          "category": "towel",
+          "short_referent": "the towel"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses after bath time every night",
+      "frame_start": 44,
+      "frame_end": 44,
+      "frame_idx": 44,
+      "time_start_s": 11.0,
+      "time_end_s": 11.0,
+      "image_path": "frame_0044.png",
+      "position_start": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.0062716760398294396,
+          0.0,
+          0.9999803328464273
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.0062716760398294396,
+          0.0,
+          0.9999803328464273
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "Now I use the towel after soccer practice.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "path_pose_index_start": 44,
+      "path_pose_index_end": 44,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "TEEsavR23oF_dyn_0005_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "primary_user",
+            "old": "Sophia uses it most",
+            "new": "Now Liam uses it after soccer practice",
+            "plausible_speakers": [
+              "TEEsavR23oF_p6",
+              "TEEsavR23oF_p5"
+            ],
+            "event_id": "TEEsavR23oF_dyn_0005_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_44",
+        "towel_42"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "towel_42"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "towel_42",
+          "category": "towel",
+          "short_referent": "the towel"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p5",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 44,
+      "frame_end": 44,
+      "frame_idx": 44,
+      "time_start_s": 11.0,
+      "time_end_s": 11.0,
+      "image_path": "frame_0044.png",
+      "position_start": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.0062716760398294396,
+          0.0,
+          0.9999803328464273
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.047000885009766,
+          3.1633780002593994,
+          -6.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.0062716760398294396,
+          0.0,
+          0.9999803328464273
+        ]
+      }
+    },
+    {
+      "speaker": "Elijah",
+      "text": "We call the wardrobe Grandpa's coat closet.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 45,
+      "waypoint_end": 45,
+      "path_pose_index_start": 45,
+      "path_pose_index_end": 45,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0002_3",
+          "type": "alias",
+          "value": "Grandpa's coat closet",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "couch_132"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_137"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_137",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p1",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | Grandpa's coat closet",
+      "frame_start": 45,
+      "frame_end": 45,
+      "frame_idx": 45,
+      "time_start_s": 11.25,
+      "time_end_s": 11.25,
+      "image_path": "frame_0045.png",
+      "position_start": {
+        "position": [
+          -4.058223247528076,
+          3.1633780002593994,
+          -7.817513465881348
+        ],
+        "rotation": [
+          0.0,
+          -0.9961071258123595,
+          0.0,
+          0.08815097223423198
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.058223247528076,
+          3.1633780002593994,
+          -7.817513465881348
+        ],
+        "rotation": [
+          0.0,
+          -0.9961071258123595,
+          0.0,
+          0.08815097223423198
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "We sometimes call the balustrade my drying rail.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "path_pose_index_start": 46,
+      "path_pose_index_end": 46,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0013_3",
+          "type": "alias",
+          "value": "my drying rail",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my drying rail",
+      "frame_start": 46,
+      "frame_end": 46,
+      "frame_idx": 46,
+      "time_start_s": 11.5,
+      "time_end_s": 11.5,
+      "image_path": "frame_0046.png",
+      "position_start": {
+        "position": [
+          -3.7470016479492188,
+          3.1633780002593994,
+          -6.072880268096924
+        ],
+        "rotation": [
+          0.0,
+          -0.9238790763170819,
+          0.0,
+          0.3826845337134694
+        ]
+      },
+      "position_end": {
+        "position": [
+          -3.7470016479492188,
+          3.1633780002593994,
+          -6.072880268096924
+        ],
+        "rotation": [
+          0.0,
+          -0.9238790763170819,
+          0.0,
+          0.3826845337134694
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have we arrived at the correct spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ],
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "The balustrade is really handy for laundry days.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0013_5",
+          "type": "significance",
+          "value": "handy for laundry days",
+          "person_id": "TEEsavR23oF_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "balustrade_287"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "balustrade_287",
+          "category": "balustrade",
+          "short_referent": "the balustrade"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p3",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | handy for laundry days",
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "Head to the wooden wardrobe.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_135_0",
+          "type": "attribute",
+          "key": "material",
+          "value": "wooden",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "wooden wardrobe"
+        }
+      ],
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_135"
+      ],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "wooden wardrobe",
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I make my way there now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "Yes, go ahead.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "The wardrobe is above the bicycle.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_135_4",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "above",
+          "object": "bicycle",
+          "evidence_quote": "above the bicycle",
+          "subject_object_id": "wardrobe_135",
+          "subject_desc_excerpt": "wooden wardrobe with a mirror on the door. it is located to the right of the couch, below the toy, and above the bicycle.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the wooden wardrobe with a mirror on the door. it is lo… above the bicycle Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "We call this Aunt Amelia's magic closet.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0001_3",
+          "type": "alias",
+          "value": "Aunt Amelia's magic closet",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p6",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "balustrade_287"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Aunt Amelia's magic closet",
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      },
+      "position_end": {
+        "position": [
+          -5.6970014572143555,
+          3.1633780002593994,
+          -4.922880172729492
+        ],
+        "rotation": [
+          0.0,
+          0.7800417537787858,
+          0.0,
+          0.625727466523339
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is this the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "path_pose_index_start": 76,
+      "path_pose_index_end": 76,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "frame_start": 76,
+      "frame_end": 76,
+      "frame_idx": 76,
+      "time_start_s": 19.0,
+      "time_end_s": 19.0,
+      "image_path": "frame_0076.png",
+      "position_start": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "Looks right to me.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "path_pose_index_start": 76,
+      "path_pose_index_end": 76,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 76,
+      "frame_end": 76,
+      "frame_idx": 76,
+      "time_start_s": 19.0,
+      "time_end_s": 19.0,
+      "image_path": "frame_0076.png",
+      "position_start": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "This wardrobe holds Amelia's favorite scarves.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "path_pose_index_start": 76,
+      "path_pose_index_end": 76,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0001_5",
+          "type": "significance",
+          "value": "holds Amelia's favorite scarves",
+          "person_id": "TEEsavR23oF_p2",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_135"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_135",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | holds Amelia's favorite scarves",
+      "frame_start": 76,
+      "frame_end": 76,
+      "frame_idx": 76,
+      "time_start_s": 19.0,
+      "time_end_s": 19.0,
+      "image_path": "frame_0076.png",
+      "position_start": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "Go to the nightstand that's right of the plush toy.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "path_pose_index_start": 76,
+      "path_pose_index_end": 76,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_nightstand_22_4",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "plush toy",
+          "evidence_quote": "the plush toy is on the right side of the nightstand",
+          "subject_object_id": "nightstand_22",
+          "subject_desc_excerpt": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [
+        "nightstand_22"
+      ],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the nightstand with a teddy bear on it. the nightstand… to the right of the plush toy Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: the plush toy is on the right side of the nightstand",
+      "frame_start": 76,
+      "frame_end": 76,
+      "frame_idx": 76,
+      "time_start_s": 19.0,
+      "time_end_s": 19.0,
+      "image_path": "frame_0076.png",
+      "position_start": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I head there now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "path_pose_index_start": 76,
+      "path_pose_index_end": 76,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 76,
+      "frame_end": 76,
+      "frame_idx": 76,
+      "time_start_s": 19.0,
+      "time_end_s": 19.0,
+      "image_path": "frame_0076.png",
+      "position_start": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "Yes, please do.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "path_pose_index_start": 76,
+      "path_pose_index_end": 76,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 76,
+      "frame_end": 76,
+      "frame_idx": 76,
+      "time_start_s": 19.0,
+      "time_end_s": 19.0,
+      "image_path": "frame_0076.png",
+      "position_start": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "We call the nightstand my bear table.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 76,
+      "waypoint_end": 76,
+      "path_pose_index_start": 76,
+      "path_pose_index_end": 76,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0022_3",
+          "type": "alias",
+          "value": "my bear table",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p6",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "couch_132",
+        "wardrobe_135"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my bear table",
+      "frame_start": 76,
+      "frame_end": 76,
+      "frame_idx": 76,
+      "time_start_s": 19.0,
+      "time_end_s": 19.0,
+      "image_path": "frame_0076.png",
+      "position_start": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.047001361846924,
+          3.1633780002593994,
+          -4.622880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.6257274665233388,
+          0.0,
+          0.7800417537787858
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have we reached the right spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "path_pose_index_start": 80,
+      "path_pose_index_end": 80,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ],
+      "frame_start": 80,
+      "frame_end": 80,
+      "frame_idx": 80,
+      "time_start_s": 20.0,
+      "time_end_s": 20.0,
+      "image_path": "frame_0080.png",
+      "position_start": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "path_pose_index_start": 80,
+      "path_pose_index_end": 80,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 80,
+      "frame_end": 80,
+      "frame_idx": 80,
+      "time_start_s": 20.0,
+      "time_end_s": 20.0,
+      "image_path": "frame_0080.png",
+      "position_start": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      }
+    },
+    {
+      "speaker": "Sophia",
+      "text": "This nightstand is my comfort at bedtime.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "path_pose_index_start": 80,
+      "path_pose_index_end": 80,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0022_5",
+          "type": "significance",
+          "value": "Sophia's comfort at bedtime",
+          "person_id": "TEEsavR23oF_p6",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "nightstand_22"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "nightstand_22",
+          "category": "nightstand",
+          "short_referent": "the nightstand"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p6",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Sophia's comfort at bedtime",
+      "frame_start": 80,
+      "frame_end": 80,
+      "frame_idx": 80,
+      "time_start_s": 20.0,
+      "time_end_s": 20.0,
+      "image_path": "frame_0080.png",
+      "position_start": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Go to the wardrobe that contains a TV.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "path_pose_index_start": 80,
+      "path_pose_index_end": 80,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_11_0",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "contains",
+          "object": "tv",
+          "evidence_quote": "wardrobe that contains a tv",
+          "subject_object_id": "wardrobe_11",
+          "subject_desc_excerpt": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the wardrobe that contains a tv. the wardrobe is locate… (contains the tv) Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "frame_start": 80,
+      "frame_end": 80,
+      "frame_idx": 80,
+      "time_start_s": 20.0,
+      "time_end_s": 20.0,
+      "image_path": "frame_0080.png",
+      "position_start": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is the wardrobe you're referring to the one with the TV inside?",
+      "turn_type": "robot_goal_disambiguation_question",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "path_pose_index_start": 80,
+      "path_pose_index_end": 80,
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "wardrobe_11",
+          "clarify_about": "relation"
+        }
+      ],
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+      "frame_start": 80,
+      "frame_end": 80,
+      "frame_idx": 80,
+      "time_start_s": 20.0,
+      "time_end_s": 20.0,
+      "image_path": "frame_0080.png",
+      "position_start": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Yes, it's the one located below the TV.",
+      "turn_type": "user_goal_disambiguation_answer",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "path_pose_index_start": 80,
+      "path_pose_index_end": 80,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_11_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "tv",
+          "evidence_quote": "the wardrobe is located below the tv",
+          "subject_object_id": "wardrobe_11",
+          "subject_desc_excerpt": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the wardrobe that contains a tv. the wardrobe is locate… below the tv Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: the wardrobe is located below the tv",
+      "frame_start": 80,
+      "frame_end": 80,
+      "frame_idx": 80,
+      "time_start_s": 20.0,
+      "time_end_s": 20.0,
+      "image_path": "frame_0080.png",
+      "position_start": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "It's also to the right of the TV.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "path_pose_index_start": 80,
+      "path_pose_index_end": 80,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "TEEsavR23oF_pf_wardrobe_11_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "tv",
+          "evidence_quote": "to the right of it",
+          "subject_object_id": "wardrobe_11",
+          "subject_desc_excerpt": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the wardrobe that contains a tv. the wardrobe is locate… to the right of the tv Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: to the right of it",
+      "frame_start": 80,
+      "frame_end": 80,
+      "frame_idx": 80,
+      "time_start_s": 20.0,
+      "time_end_s": 20.0,
+      "image_path": "frame_0080.png",
+      "position_start": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "We call this Daniel's TV wardrobe.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 80,
+      "waypoint_end": 80,
+      "path_pose_index_start": 80,
+      "path_pose_index_end": 80,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0000_3",
+          "type": "alias",
+          "value": "Daniel's TV wardrobe",
+          "person_id": null,
+          "speaker_id": "TEEsavR23oF_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "nightstand_22"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Daniel's TV wardrobe",
+      "frame_start": 80,
+      "frame_end": 80,
+      "frame_idx": 80,
+      "time_start_s": 20.0,
+      "time_end_s": 20.0,
+      "image_path": "frame_0080.png",
+      "position_start": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.8970012664794922,
+          3.1633780002593994,
+          -5.872880458831787
+        ],
+        "rotation": [
+          0.0,
+          -0.07536708876953646,
+          0.0,
+          0.9971558563887618
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is this the right spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 89,
+      "waypoint_end": 89,
+      "path_pose_index_start": 89,
+      "path_pose_index_end": 89,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "wardrobe_11"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "frame_start": 89,
+      "frame_end": 89,
+      "frame_idx": 89,
+      "time_start_s": 22.25,
+      "time_end_s": 22.25,
+      "image_path": "frame_0089.png",
+      "position_start": {
+        "position": [
+          -0.9470014572143555,
+          3.1633780002593994,
+          -5.5228800773620605
+        ],
+        "rotation": [
+          0.0,
+          -0.6943733369363859,
+          0.0,
+          0.7196149449197315
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.9470014572143555,
+          3.1633780002593994,
+          -5.5228800773620605
+        ],
+        "rotation": [
+          0.0,
+          -0.6943733369363859,
+          0.0,
+          0.7196149449197315
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 89,
+      "waypoint_end": 89,
+      "path_pose_index_start": 89,
+      "path_pose_index_end": 89,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "wardrobe_11"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 89,
+      "frame_end": 89,
+      "frame_idx": 89,
+      "time_start_s": 22.25,
+      "time_end_s": 22.25,
+      "image_path": "frame_0089.png",
+      "position_start": {
+        "position": [
+          -0.9470014572143555,
+          3.1633780002593994,
+          -5.5228800773620605
+        ],
+        "rotation": [
+          0.0,
+          -0.6943733369363859,
+          0.0,
+          0.7196149449197315
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.9470014572143555,
+          3.1633780002593994,
+          -5.5228800773620605
+        ],
+        "rotation": [
+          0.0,
+          -0.6943733369363859,
+          0.0,
+          0.7196149449197315
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "This one holds our family movie night supplies.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 89,
+      "waypoint_end": 89,
+      "path_pose_index_start": 89,
+      "path_pose_index_end": 89,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "TEEsavR23oF_sf_0000_5",
+          "type": "significance",
+          "value": "holds family movie night supplies",
+          "person_id": "TEEsavR23oF_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "wardrobe_11"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_11"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_11",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "TEEsavR23oF_p2",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | holds family movie night supplies",
+      "frame_start": 89,
+      "frame_end": 89,
+      "frame_idx": 89,
+      "time_start_s": 22.25,
+      "time_end_s": 22.25,
+      "image_path": "frame_0089.png",
+      "position_start": {
+        "position": [
+          -0.9470014572143555,
+          3.1633780002593994,
+          -5.5228800773620605
+        ],
+        "rotation": [
+          0.0,
+          -0.6943733369363859,
+          0.0,
+          0.7196149449197315
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.9470014572143555,
+          3.1633780002593994,
+          -5.5228800773620605
+        ],
+        "rotation": [
+          0.0,
+          -0.6943733369363859,
+          0.0,
+          0.7196149449197315
+        ]
+      }
+    }
+  ],
+  "surface_validation": {
+    "mode": "all",
+    "rules": {
+      "kind": "rules",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "llm": {
+      "kind": "llm",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      }
+    },
+    "structured": {
+      "kind": "structured",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "combined_issues": [],
+    "combined_summary": {
+      "critical": 0,
+      "warning": 0,
+      "major": 0,
+      "info": 0
+    }
+  },
+  "surface_validation_repair": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "before_summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 2,
+        "info": 0
+      },
+      "after_summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      },
+      "raw_indices": [
+        29,
+        44
+      ],
+      "expanded_indices": [
+        29,
+        44
+      ],
+      "regenerated_turns": 2
+    }
+  ]
+}

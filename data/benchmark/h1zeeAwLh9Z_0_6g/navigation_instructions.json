@@ -1,0 +1,7155 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "h1zeeAwLh9Z_0_6g",
+ "scene_id": "h1zeeAwLh9Z",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located next to the sink",
+   "instruction_en": "Go to the cabinet next to the sink.",
+   "object_id": "cabinet_119",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_119",
+    "position_3d": [
+     -0.48164,
+     0.43046,
+     -5.59514
+    ],
+    "semantic_id": 119,
+    "label": "cabinet located next to the sink and mirror.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.03920269012451172,
+      0.04902343451976776,
+      -4.24191427230835
+     ],
+     "rotation": [
+      0.0,
+      -0.14521323393527608,
+      0.0,
+      0.9894003823983791
+     ]
+    },
+    "max_coverage": 0.088154296875,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "relation",
+     "evidence_text": "located next to the sink"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_1",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 10th one we noticed",
+   "instruction_en": "Head to the kitchen lower cabinet that was the 10th one we noticed.",
+   "object_id": "kitchen lower cabinet_228",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_228",
+    "position_3d": [
+     7.66097,
+     0.42995,
+     0.00171
+    ],
+    "semantic_id": 228,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.991115839882374,
+      0.0,
+      0.13300147342889254
+     ]
+    },
+    "max_coverage": 0.035732421875,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the kitchen cabinet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "order",
+     "evidence_text": "it was the 10th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Ava calls it \"Mom's mirror cabinet\"",
+   "instruction_en": "Go to the cabinet that Ava calls 'Mom's mirror cabinet.'",
+   "object_id": "cabinet_119",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_119",
+    "position_3d": [
+     -0.48164,
+     0.43046,
+     -5.59514
+    ],
+    "semantic_id": 119,
+    "label": "cabinet located next to the sink and mirror.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.03920269012451172,
+      0.04902343451976776,
+      -4.24191427230835
+     ],
+     "rotation": [
+      0.0,
+      -0.14521323393527608,
+      0.0,
+      0.9894003823983791
+     ]
+    },
+    "max_coverage": 0.088154296875,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Mom's mirror cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual relation and social dynamics cues.",
+   "cue_summary": "perceptual: located next to the sink; social: previously Sophia and Ava use this cabinet together; now Leo also keeps his things here",
+   "instruction_en": "Go to the cabinet next to the sink that Sophia and Ava used together before, and now Leo also keeps his things there.",
+   "object_id": "cabinet_119",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_119",
+    "position_3d": [
+     -0.48164,
+     0.43046,
+     -5.59514
+    ],
+    "semantic_id": 119,
+    "label": "cabinet located next to the sink and mirror.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.03920269012451172,
+      0.04902343451976776,
+      -4.24191427230835
+     ],
+     "rotation": [
+      0.0,
+      -0.14521323393527608,
+      0.0,
+      0.9894003823983791
+     ]
+    },
+    "max_coverage": 0.088154296875,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "relation",
+     "evidence_text": "located next to the sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Sophia and Ava use this cabinet together; now Leo also keeps his things here"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: located next to the sink; episodic: seen on the way to the couch",
+   "instruction_en": "Go to the cabinet next to the sink that you saw on the way to the couch.",
+   "object_id": "cabinet_119",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_119",
+    "position_3d": [
+     -0.48164,
+     0.43046,
+     -5.59514
+    ],
+    "semantic_id": 119,
+    "label": "cabinet located next to the sink and mirror.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.03920269012451172,
+      0.04902343451976776,
+      -4.24191427230835
+     ],
+     "rotation": [
+      0.0,
+      -0.14521323393527608,
+      0.0,
+      0.9894003823983791
+     ]
+    },
+    "max_coverage": 0.088154296875,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "relation",
+     "evidence_text": "located next to the sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: located next to the sink; episodic: seen on the way to the couch; social: previously Sophia and Ava use this cabinet together; now Leo also keeps his things here",
+   "instruction_en": "Go to the cabinet next to the sink that you saw on the way to the couch, which Sophia and Ava used together before and now also holds Leo's things.",
+   "object_id": "cabinet_119",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_119",
+    "position_3d": [
+     -0.48164,
+     0.43046,
+     -5.59514
+    ],
+    "semantic_id": 119,
+    "label": "cabinet located next to the sink and mirror.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.03920269012451172,
+      0.04902343451976776,
+      -4.24191427230835
+     ],
+     "rotation": [
+      0.0,
+      -0.14521323393527608,
+      0.0,
+      0.9894003823983791
+     ]
+    },
+    "max_coverage": 0.088154296875,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "relation",
+     "evidence_text": "located next to the sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Sophia and Ava use this cabinet together; now Leo also keeps his things here"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_8",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"Grandpa's writing cabinet\"",
+   "instruction_en": "Go to the cabinet that Amelia calls 'Grandpa's writing cabinet.'",
+   "object_id": "cabinet_146",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cabinet_146",
+    "position_3d": [
+     -3.29916,
+     0.37925,
+     -1.88806
+    ],
+    "semantic_id": 146,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.8035995960235596,
+      0.04902343451976776,
+      -5.091115951538086
+     ],
+     "rotation": [
+      0.0,
+      -0.984031588739104,
+      0.0,
+      0.17799391102954892
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0107972621917725,
+      0.04902343451976776,
+      -3.2419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.8754938266978509,
+      0.0,
+      0.48322930314081053
+     ]
+    },
+    "max_coverage": 0.10800455729166666,
+    "label": "wooden cabinet with a lamp and a typewriter on it. the cabinet is located below the window curtain and to the right of the table lamp.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     8,
+     15,
+     16,
+     17
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Grandpa's writing cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Sophia and Ava use this cabinet together; now Leo also keeps his things here",
+   "instruction_en": "Go to the cabinet that Sophia and Ava used together before, and now Leo also keeps his things there.",
+   "object_id": "cabinet_119",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_119",
+    "position_3d": [
+     -0.48164,
+     0.43046,
+     -5.59514
+    ],
+    "semantic_id": 119,
+    "label": "cabinet located next to the sink and mirror.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.03920269012451172,
+      0.04902343451976776,
+      -4.24191427230835
+     ],
+     "rotation": [
+      0.0,
+      -0.14521323393527608,
+      0.0,
+      0.9894003823983791
+     ]
+    },
+    "max_coverage": 0.088154296875,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Sophia and Ava use this cabinet together; now Leo also keeps his things here"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located next to the sink; social: Ava calls it \"Mom's mirror cabinet\"",
+   "instruction_en": "Go to the cabinet next to the sink that Ava calls 'Mom's mirror cabinet.'",
+   "object_id": "cabinet_119",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_119",
+    "position_3d": [
+     -0.48164,
+     0.43046,
+     -5.59514
+    ],
+    "semantic_id": 119,
+    "label": "cabinet located next to the sink and mirror.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.03920269012451172,
+      0.04902343451976776,
+      -4.24191427230835
+     ],
+     "rotation": [
+      0.0,
+      -0.14521323393527608,
+      0.0,
+      0.9894003823983791
+     ]
+    },
+    "max_coverage": 0.088154296875,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "relation",
+     "evidence_text": "located next to the sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_119",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Mom's mirror cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_12",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: wooden cabinet; episodic: seen on the way to the couch; social: previously Elijah uses the cabinet daily; now Ava has started using it for crafts",
+   "instruction_en": "Go to the wooden cabinet that you saw on the way to the couch, which Elijah used every day before Ava started using it for crafts.",
+   "object_id": "cabinet_146",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cabinet_146",
+    "position_3d": [
+     -3.29916,
+     0.37925,
+     -1.88806
+    ],
+    "semantic_id": 146,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.8035995960235596,
+      0.04902343451976776,
+      -5.091115951538086
+     ],
+     "rotation": [
+      0.0,
+      -0.984031588739104,
+      0.0,
+      0.17799391102954892
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0107972621917725,
+      0.04902343451976776,
+      -3.2419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.8754938266978509,
+      0.0,
+      0.48322930314081053
+     ]
+    },
+    "max_coverage": 0.10800455729166666,
+    "label": "wooden cabinet with a lamp and a typewriter on it. the cabinet is located below the window curtain and to the right of the table lamp.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     8,
+     15,
+     16,
+     17
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Elijah uses the cabinet daily; now Ava has started using it for crafts"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_13",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: cabinet with a lamp",
+   "instruction_en": "Go to the cabinet with a lamp on it.",
+   "object_id": "cabinet_146",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cabinet_146",
+    "position_3d": [
+     -3.29916,
+     0.37925,
+     -1.88806
+    ],
+    "semantic_id": 146,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.8035995960235596,
+      0.04902343451976776,
+      -5.091115951538086
+     ],
+     "rotation": [
+      0.0,
+      -0.984031588739104,
+      0.0,
+      0.17799391102954892
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0107972621917725,
+      0.04902343451976776,
+      -3.2419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.8754938266978509,
+      0.0,
+      0.48322930314081053
+     ]
+    },
+    "max_coverage": 0.10800455729166666,
+    "label": "wooden cabinet with a lamp and a typewriter on it. the cabinet is located below the window curtain and to the right of the table lamp.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     8,
+     15,
+     16,
+     17
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "relation",
+     "evidence_text": "cabinet with a lamp"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_15",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"Mason's laundry cabinet\"",
+   "instruction_en": "Go to the cabinet that Amelia calls Mason's laundry cabinet.",
+   "object_id": "cabinet_99",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cabinet_99",
+    "position_3d": [
+     3.18698,
+     0.36363,
+     -4.44811
+    ],
+    "semantic_id": 99,
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.08652018229166666,
+    "label": "cabinet located next to the countertop, sink, and bar. it is a wooden cabinet with a sink and a washer and dryer.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Mason's laundry cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Elijah uses the cabinet daily; now Ava has started using it for crafts",
+   "instruction_en": "Go to the cabinet that Elijah used daily before Ava started using it for crafts.",
+   "object_id": "cabinet_146",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cabinet_146",
+    "position_3d": [
+     -3.29916,
+     0.37925,
+     -1.88806
+    ],
+    "semantic_id": 146,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.8035995960235596,
+      0.04902343451976776,
+      -5.091115951538086
+     ],
+     "rotation": [
+      0.0,
+      -0.984031588739104,
+      0.0,
+      0.17799391102954892
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0107972621917725,
+      0.04902343451976776,
+      -3.2419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.8754938266978509,
+      0.0,
+      0.48322930314081053
+     ]
+    },
+    "max_coverage": 0.10800455729166666,
+    "label": "wooden cabinet with a lamp and a typewriter on it. the cabinet is located below the window curtain and to the right of the table lamp.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     8,
+     15,
+     16,
+     17
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Elijah uses the cabinet daily; now Ava has started using it for crafts"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: wooden cabinet; social: previously Elijah uses the cabinet daily; now Ava has started using it for crafts",
+   "instruction_en": "Go to the wooden cabinet that Elijah used every day before Ava started using it for crafts.",
+   "object_id": "cabinet_146",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cabinet_146",
+    "position_3d": [
+     -3.29916,
+     0.37925,
+     -1.88806
+    ],
+    "semantic_id": 146,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.8035995960235596,
+      0.04902343451976776,
+      -5.091115951538086
+     ],
+     "rotation": [
+      0.0,
+      -0.984031588739104,
+      0.0,
+      0.17799391102954892
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0107972621917725,
+      0.04902343451976776,
+      -3.2419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.8754938266978509,
+      0.0,
+      0.48322930314081053
+     ]
+    },
+    "max_coverage": 0.10800455729166666,
+    "label": "wooden cabinet with a lamp and a typewriter on it. the cabinet is located below the window curtain and to the right of the table lamp.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     8,
+     15,
+     16,
+     17
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Elijah uses the cabinet daily; now Ava has started using it for crafts"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_19",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden cabinet; episodic: seen on the way to the couch; social: Amelia calls it \"Grandpa's writing cabinet\"",
+   "instruction_en": "Go to the wooden cabinet Amelia calls \"Grandpa's writing cabinet\" that we saw on the way to the couch.",
+   "object_id": "cabinet_146",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cabinet_146",
+    "position_3d": [
+     -3.29916,
+     0.37925,
+     -1.88806
+    ],
+    "semantic_id": 146,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.8035995960235596,
+      0.04902343451976776,
+      -5.091115951538086
+     ],
+     "rotation": [
+      0.0,
+      -0.984031588739104,
+      0.0,
+      0.17799391102954892
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0107972621917725,
+      0.04902343451976776,
+      -3.2419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.8754938266978509,
+      0.0,
+      0.48322930314081053
+     ]
+    },
+    "max_coverage": 0.10800455729166666,
+    "label": "wooden cabinet with a lamp and a typewriter on it. the cabinet is located below the window curtain and to the right of the table lamp.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     8,
+     15,
+     16,
+     17
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_146",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Grandpa's writing cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_22",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Ava calls it \"Grandpa’s leather couch\"",
+   "instruction_en": "Go to the couch that Ava calls Grandpa’s leather couch.",
+   "object_id": "couch_154",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_154",
+    "position_3d": [
+     -1.89091,
+     0.4787,
+     -4.87994
+    ],
+    "semantic_id": 154,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.3181018829345703,
+      0.04902343451976776,
+      -2.4184391498565674
+     ],
+     "rotation": [
+      0.0,
+      -0.09494579732964879,
+      0.0,
+      0.9954824436269267
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160797119140625,
+      0.04902343451976776,
+      -3.7419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.2566680453660863,
+      0.0,
+      0.9664996194970554
+     ]
+    },
+    "max_coverage": 0.10455729166666666,
+    "label": "brown leather couch in the room. it is located near a pillow and a blanket.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 19,
+    "observed_path_pose_indices": [
+     8,
+     19
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Grandpa’s leather couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_23",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Sophia cooks dinner daily; now Mason started cooking more",
+   "instruction_en": "Go to the oven and stove that Sophia used to cook dinner daily before Mason started cooking more.",
+   "object_id": "oven and stove_218",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "oven and stove_218",
+    "position_3d": [
+     4.32314,
+     0.50485,
+     -0.95805
+    ],
+    "semantic_id": 218,
+    "label": "oven and stove. the oven and stove are located within the region of the kitchen. look for the stainless steel appliances in the kitchen area. they can be found near the kitchen cabinet, refrigerator, and kitchen top.",
+    "first_observed_pose": {
+     "position": [
+      8.658856391906738,
+      0.04902343451976776,
+      -0.5066826939582825
+     ],
+     "rotation": [
+      0.0,
+      0.5794055772078368,
+      0.0,
+      0.815039371503275
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289454614786,
+      0.0,
+      0.8280671382869571
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289439817714,
+      0.0,
+      0.828067139288768
+     ]
+    },
+    "max_coverage": 0.0633984375,
+    "room_id": "room_5",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     0,
+     1
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_218",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Sophia cooks dinner daily; now Mason started cooking more"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_24",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden cabinet; social: Amelia calls it \"Mason's laundry cabinet\"",
+   "instruction_en": "Go to the wooden cabinet that Amelia refers to as Mason's laundry cabinet.",
+   "object_id": "cabinet_99",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cabinet_99",
+    "position_3d": [
+     3.18698,
+     0.36363,
+     -4.44811
+    ],
+    "semantic_id": 99,
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.08652018229166666,
+    "label": "cabinet located next to the countertop, sink, and bar. it is a wooden cabinet with a sink and a washer and dryer.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Mason's laundry cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: wooden cabinet; episodic: seen on the way to the couch; social: Amelia calls it \"Mason's laundry cabinet\"",
+   "instruction_en": "Go to the wooden cabinet that was seen on the way to the couch and is called Mason's laundry cabinet by Amelia.",
+   "object_id": "cabinet_99",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cabinet_99",
+    "position_3d": [
+     3.18698,
+     0.36363,
+     -4.44811
+    ],
+    "semantic_id": 99,
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.08652018229166666,
+    "label": "cabinet located next to the countertop, sink, and bar. it is a wooden cabinet with a sink and a washer and dryer.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Mason's laundry cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located next to the countertop",
+   "instruction_en": "Go to the cabinet next to the countertop.",
+   "object_id": "cabinet_99",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cabinet_99",
+    "position_3d": [
+     3.18698,
+     0.36363,
+     -4.44811
+    ],
+    "semantic_id": 99,
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.08652018229166666,
+    "label": "cabinet located next to the countertop, sink, and bar. it is a wooden cabinet with a sink and a washer and dryer.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "relation",
+     "evidence_text": "located next to the countertop"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_29",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Elijah because Elijah’s favorite for resting",
+   "instruction_en": "Go to the couch that is Elijah’s favorite spot for resting.",
+   "object_id": "couch_154",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_154",
+    "position_3d": [
+     -1.89091,
+     0.4787,
+     -4.87994
+    ],
+    "semantic_id": 154,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.3181018829345703,
+      0.04902343451976776,
+      -2.4184391498565674
+     ],
+     "rotation": [
+      0.0,
+      -0.09494579732964879,
+      0.0,
+      0.9954824436269267
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160797119140625,
+      0.04902343451976776,
+      -3.7419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.2566680453660863,
+      0.0,
+      0.9664996194970554
+     ]
+    },
+    "max_coverage": 0.10455729166666666,
+    "label": "brown leather couch in the room. it is located near a pillow and a blanket.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 19,
+    "observed_path_pose_indices": [
+     8,
+     19
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "significance",
+     "evidence_text": "important to Elijah because Elijah’s favorite for resting"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_30",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: wooden cabinet; social: important to Mason because keeps laundry essentials organized",
+   "instruction_en": "Go to the wooden cabinet that is important to Mason because it keeps laundry essentials organized.",
+   "object_id": "cabinet_99",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cabinet_99",
+    "position_3d": [
+     3.18698,
+     0.36363,
+     -4.44811
+    ],
+    "semantic_id": 99,
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.08652018229166666,
+    "label": "cabinet located next to the countertop, sink, and bar. it is a wooden cabinet with a sink and a washer and dryer.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "significance",
+     "evidence_text": "important to Mason because keeps laundry essentials organized"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_31",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: wooden cabinet; episodic: we only came across it once",
+   "instruction_en": "Go to the wooden cabinet that we only encountered once.",
+   "object_id": "cabinet_99",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cabinet_99",
+    "position_3d": [
+     3.18698,
+     0.36363,
+     -4.44811
+    ],
+    "semantic_id": 99,
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.08652018229166666,
+    "label": "cabinet located next to the countertop, sink, and bar. it is a wooden cabinet with a sink and a washer and dryer.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_32",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: wooden cabinet; episodic: seen on the way to the couch; social: important to Mason because keeps laundry essentials organized",
+   "instruction_en": "Go to the wooden cabinet that was seen on the way to the couch and is important to Mason for organizing laundry essentials.",
+   "object_id": "cabinet_99",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cabinet_99",
+    "position_3d": [
+     3.18698,
+     0.36363,
+     -4.44811
+    ],
+    "semantic_id": 99,
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.08652018229166666,
+    "label": "cabinet located next to the countertop, sink, and bar. it is a wooden cabinet with a sink and a washer and dryer.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "attribute",
+     "evidence_text": "wooden cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_99",
+     "fact_type": "significance",
+     "evidence_text": "important to Mason because keeps laundry essentials organized"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_33",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: brown leather couch",
+   "instruction_en": "Go to the brown leather couch.",
+   "object_id": "couch_154",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_154",
+    "position_3d": [
+     -1.89091,
+     0.4787,
+     -4.87994
+    ],
+    "semantic_id": 154,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.3181018829345703,
+      0.04902343451976776,
+      -2.4184391498565674
+     ],
+     "rotation": [
+      0.0,
+      -0.09494579732964879,
+      0.0,
+      0.9954824436269267
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160797119140625,
+      0.04902343451976776,
+      -3.7419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.2566680453660863,
+      0.0,
+      0.9664996194970554
+     ]
+    },
+    "max_coverage": 0.10455729166666666,
+    "label": "brown leather couch in the room. it is located near a pillow and a blanket.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 19,
+    "observed_path_pose_indices": [
+     8,
+     19
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Leo calls it \"the hangout couch\"",
+   "instruction_en": "Go to the couch that Leo calls the hangout couch.",
+   "object_id": "couch_440",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_440",
+    "position_3d": [
+     7.49617,
+     0.46113,
+     -8.75111
+    ],
+    "semantic_id": 440,
+    "label": "brown couch located near the decorative plant, table lamp, lampshade, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.4919142723083496
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659681975,
+      0.0,
+      0.9238792283822045
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.72039270401001,
+      0.04902343824505806,
+      -8.291677474975586
+     ],
+     "rotation": [
+      0.0,
+      -0.8345404739367656,
+      0.0,
+      0.5509466374898742
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.839203357696533,
+      0.04902343451976776,
+      -4.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      0.017212463460226802,
+      0.0,
+      0.9998518545772821
+     ]
+    },
+    "max_coverage": 0.0423828125,
+    "room_id": "room_7",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"the hangout couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_36",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: brown leather couch; social: Ava calls it \"Grandpa’s leather couch\"",
+   "instruction_en": "Go to the brown leather couch that Ava calls Grandpa’s leather couch.",
+   "object_id": "couch_154",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_154",
+    "position_3d": [
+     -1.89091,
+     0.4787,
+     -4.87994
+    ],
+    "semantic_id": 154,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.3181018829345703,
+      0.04902343451976776,
+      -2.4184391498565674
+     ],
+     "rotation": [
+      0.0,
+      -0.09494579732964879,
+      0.0,
+      0.9954824436269267
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160797119140625,
+      0.04902343451976776,
+      -3.7419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.2566680453660863,
+      0.0,
+      0.9664996194970554
+     ]
+    },
+    "max_coverage": 0.10455729166666666,
+    "label": "brown leather couch in the room. it is located near a pillow and a blanket.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 19,
+    "observed_path_pose_indices": [
+     8,
+     19
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Grandpa’s leather couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_37",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: brown leather couch; episodic: seen on the way to the kitchen lower cabinet",
+   "instruction_en": "Go to the brown leather couch you saw on the way to the kitchen lower cabinet.",
+   "object_id": "couch_154",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_154",
+    "position_3d": [
+     -1.89091,
+     0.4787,
+     -4.87994
+    ],
+    "semantic_id": 154,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.3181018829345703,
+      0.04902343451976776,
+      -2.4184391498565674
+     ],
+     "rotation": [
+      0.0,
+      -0.09494579732964879,
+      0.0,
+      0.9954824436269267
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160797119140625,
+      0.04902343451976776,
+      -3.7419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.2566680453660863,
+      0.0,
+      0.9664996194970554
+     ]
+    },
+    "max_coverage": 0.10455729166666666,
+    "label": "brown leather couch in the room. it is located near a pillow and a blanket.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 19,
+    "observed_path_pose_indices": [
+     8,
+     19
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the kitchen lower cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_38",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: brown leather couch; episodic: seen on the way to the kitchen lower cabinet; social: Ava calls it \"Grandpa’s leather couch\"",
+   "instruction_en": "Go to the brown leather couch you saw on the way to the kitchen lower cabinet that Ava calls Grandpa’s leather couch.",
+   "object_id": "couch_154",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_154",
+    "position_3d": [
+     -1.89091,
+     0.4787,
+     -4.87994
+    ],
+    "semantic_id": 154,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.3181018829345703,
+      0.04902343451976776,
+      -2.4184391498565674
+     ],
+     "rotation": [
+      0.0,
+      -0.09494579732964879,
+      0.0,
+      0.9954824436269267
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160797119140625,
+      0.04902343451976776,
+      -3.7419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.2566680453660863,
+      0.0,
+      0.9664996194970554
+     ]
+    },
+    "max_coverage": 0.10455729166666666,
+    "label": "brown leather couch in the room. it is located near a pillow and a blanket.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 19,
+    "observed_path_pose_indices": [
+     8,
+     19
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the kitchen lower cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"Grandpa’s leather couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_39",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: couch in the room",
+   "instruction_en": "Go to the couch in the room.",
+   "object_id": "couch_154",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_154",
+    "position_3d": [
+     -1.89091,
+     0.4787,
+     -4.87994
+    ],
+    "semantic_id": 154,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.3181018829345703,
+      0.04902343451976776,
+      -2.4184391498565674
+     ],
+     "rotation": [
+      0.0,
+      -0.09494579732964879,
+      0.0,
+      0.9954824436269267
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160797119140625,
+      0.04902343451976776,
+      -3.7419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.2566680453660863,
+      0.0,
+      0.9664996194970554
+     ]
+    },
+    "max_coverage": 0.10455729166666666,
+    "label": "brown leather couch in the room. it is located near a pillow and a blanket.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 19,
+    "observed_path_pose_indices": [
+     8,
+     19
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "relation",
+     "evidence_text": "couch in the room"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_40",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the kitchen lower cabinet",
+   "instruction_en": "Go to the couch you saw on the way to the kitchen lower cabinet.",
+   "object_id": "couch_154",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_154",
+    "position_3d": [
+     -1.89091,
+     0.4787,
+     -4.87994
+    ],
+    "semantic_id": 154,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.3181018829345703,
+      0.04902343451976776,
+      -2.4184391498565674
+     ],
+     "rotation": [
+      0.0,
+      -0.09494579732964879,
+      0.0,
+      0.9954824436269267
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160797119140625,
+      0.04902343451976776,
+      -3.7419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.2566680453660863,
+      0.0,
+      0.9664996194970554
+     ]
+    },
+    "max_coverage": 0.10455729166666666,
+    "label": "brown leather couch in the room. it is located near a pillow and a blanket.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 19,
+    "observed_path_pose_indices": [
+     8,
+     19
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the kitchen lower cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Ava calls it \"the breakfast spot\"",
+   "instruction_en": "Go to the countertop that Ava calls the breakfast spot.",
+   "object_id": "countertop_100",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_100",
+    "position_3d": [
+     3.22297,
+     0.88009,
+     -5.03153
+    ],
+    "semantic_id": 100,
+    "label": "white quartzite countertop located on the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.012353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"the breakfast spot\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_42",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: brown leather couch; social: important to Elijah because Elijah’s favorite for resting",
+   "instruction_en": "Go to the brown leather couch that is Elijah’s favorite for resting.",
+   "object_id": "couch_154",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_154",
+    "position_3d": [
+     -1.89091,
+     0.4787,
+     -4.87994
+    ],
+    "semantic_id": 154,
+    "first_observed_pose": {
+     "position": [
+      -4.208077907562256,
+      0.04902343824505806,
+      -5.891256332397461
+     ],
+     "rotation": [
+      0.0,
+      -0.928463627721442,
+      0.0,
+      0.371423332598182
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.3181018829345703,
+      0.04902343451976776,
+      -2.4184391498565674
+     ],
+     "rotation": [
+      0.0,
+      -0.09494579732964879,
+      0.0,
+      0.9954824436269267
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160797119140625,
+      0.04902343451976776,
+      -3.7419142723083496
+     ],
+     "rotation": [
+      0.0,
+      0.2566680453660863,
+      0.0,
+      0.9664996194970554
+     ]
+    },
+    "max_coverage": 0.10455729166666666,
+    "label": "brown leather couch in the room. it is located near a pillow and a blanket.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 19,
+    "observed_path_pose_indices": [
+     8,
+     19
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_154",
+     "fact_type": "significance",
+     "evidence_text": "important to Elijah because Elijah’s favorite for resting"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_43",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: brown couch; episodic: seen on the way to the piano",
+   "instruction_en": "Go to the brown couch you saw on the way to the piano.",
+   "object_id": "couch_440",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_440",
+    "position_3d": [
+     7.49617,
+     0.46113,
+     -8.75111
+    ],
+    "semantic_id": 440,
+    "label": "brown couch located near the decorative plant, table lamp, lampshade, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.4919142723083496
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659681975,
+      0.0,
+      0.9238792283822045
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.72039270401001,
+      0.04902343824505806,
+      -8.291677474975586
+     ],
+     "rotation": [
+      0.0,
+      -0.8345404739367656,
+      0.0,
+      0.5509466374898742
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.839203357696533,
+      0.04902343451976776,
+      -4.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      0.017212463460226802,
+      0.0,
+      0.9998518545772821
+     ]
+    },
+    "max_coverage": 0.0423828125,
+    "room_id": "room_7",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "attribute",
+     "evidence_text": "brown couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the piano"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_44",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: brown couch; episodic: seen on the way to the piano; social: Leo calls it \"the hangout couch\"",
+   "instruction_en": "Go to the brown couch you saw on the way to the piano that Leo calls the hangout couch.",
+   "object_id": "couch_440",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_440",
+    "position_3d": [
+     7.49617,
+     0.46113,
+     -8.75111
+    ],
+    "semantic_id": 440,
+    "label": "brown couch located near the decorative plant, table lamp, lampshade, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.4919142723083496
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659681975,
+      0.0,
+      0.9238792283822045
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.72039270401001,
+      0.04902343824505806,
+      -8.291677474975586
+     ],
+     "rotation": [
+      0.0,
+      -0.8345404739367656,
+      0.0,
+      0.5509466374898742
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.839203357696533,
+      0.04902343451976776,
+      -4.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      0.017212463460226802,
+      0.0,
+      0.9998518545772821
+     ]
+    },
+    "max_coverage": 0.0423828125,
+    "room_id": "room_7",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "attribute",
+     "evidence_text": "brown couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the piano"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"the hangout couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_45",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: brown couch",
+   "instruction_en": "Go to the brown couch.",
+   "object_id": "couch_440",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_440",
+    "position_3d": [
+     7.49617,
+     0.46113,
+     -8.75111
+    ],
+    "semantic_id": 440,
+    "label": "brown couch located near the decorative plant, table lamp, lampshade, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.4919142723083496
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659681975,
+      0.0,
+      0.9238792283822045
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.72039270401001,
+      0.04902343824505806,
+      -8.291677474975586
+     ],
+     "rotation": [
+      0.0,
+      -0.8345404739367656,
+      0.0,
+      0.5509466374898742
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.839203357696533,
+      0.04902343451976776,
+      -4.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      0.017212463460226802,
+      0.0,
+      0.9998518545772821
+     ]
+    },
+    "max_coverage": 0.0423828125,
+    "room_id": "room_7",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "attribute",
+     "evidence_text": "brown couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_47",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Mason calls it \"Mason's lunch counter\"",
+   "instruction_en": "Go to the countertop that Mason calls Mason's lunch counter.",
+   "object_id": "countertop_118",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_118",
+    "position_3d": [
+     -0.68817,
+     0.86489,
+     -4.978
+    ],
+    "semantic_id": 118,
+    "label": "white quartzite countertop located on a cabinet.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734089337877,
+      0.0,
+      0.999147314204444
+     ]
+    },
+    "max_coverage": 0.017652994791666668,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mason calls it \"Mason's lunch counter\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_48",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: brown couch; social: Leo calls it \"the hangout couch\"",
+   "instruction_en": "Go to the brown couch that Leo refers to as the hangout couch.",
+   "object_id": "couch_440",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_440",
+    "position_3d": [
+     7.49617,
+     0.46113,
+     -8.75111
+    ],
+    "semantic_id": 440,
+    "label": "brown couch located near the decorative plant, table lamp, lampshade, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.4919142723083496
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659681975,
+      0.0,
+      0.9238792283822045
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.72039270401001,
+      0.04902343824505806,
+      -8.291677474975586
+     ],
+     "rotation": [
+      0.0,
+      -0.8345404739367656,
+      0.0,
+      0.5509466374898742
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.839203357696533,
+      0.04902343451976776,
+      -4.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      0.017212463460226802,
+      0.0,
+      0.9998518545772821
+     ]
+    },
+    "max_coverage": 0.0423828125,
+    "room_id": "room_7",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "attribute",
+     "evidence_text": "brown couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"the hangout couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the decorative plant",
+   "instruction_en": "Go to the couch located near the decorative plant.",
+   "object_id": "couch_440",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_440",
+    "position_3d": [
+     7.49617,
+     0.46113,
+     -8.75111
+    ],
+    "semantic_id": 440,
+    "label": "brown couch located near the decorative plant, table lamp, lampshade, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.4919142723083496
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659681975,
+      0.0,
+      0.9238792283822045
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.72039270401001,
+      0.04902343824505806,
+      -8.291677474975586
+     ],
+     "rotation": [
+      0.0,
+      -0.8345404739367656,
+      0.0,
+      0.5509466374898742
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.839203357696533,
+      0.04902343451976776,
+      -4.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      0.017212463460226802,
+      0.0,
+      0.9998518545772821
+     ]
+    },
+    "max_coverage": 0.0423828125,
+    "room_id": "room_7",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "relation",
+     "evidence_text": "located near the decorative plant"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_52",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the piano",
+   "instruction_en": "Go to the couch that was seen on the way to the piano.",
+   "object_id": "couch_440",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_440",
+    "position_3d": [
+     7.49617,
+     0.46113,
+     -8.75111
+    ],
+    "semantic_id": 440,
+    "label": "brown couch located near the decorative plant, table lamp, lampshade, and pillow.",
+    "first_observed_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.4919142723083496
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659681975,
+      0.0,
+      0.9238792283822045
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.72039270401001,
+      0.04902343824505806,
+      -8.291677474975586
+     ],
+     "rotation": [
+      0.0,
+      -0.8345404739367656,
+      0.0,
+      0.5509466374898742
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.839203357696533,
+      0.04902343451976776,
+      -4.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      0.017212463460226802,
+      0.0,
+      0.9998518545772821
+     ]
+    },
+    "max_coverage": 0.0423828125,
+    "room_id": "room_7",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_440",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the piano"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_53",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Leo calls it \"Dad’s pan cupboard\"",
+   "instruction_en": "Go to the kitchen lower cabinet that Leo calls Dad’s pan cupboard.",
+   "object_id": "kitchen lower cabinet_224",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_224",
+    "position_3d": [
+     5.68084,
+     0.44939,
+     -0.32814
+    ],
+    "semantic_id": 224,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678196320871,
+      0.0,
+      0.45758123708334053
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678166781865,
+      0.0,
+      0.45758124282333407
+     ]
+    },
+    "max_coverage": 0.11234375,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the sink. it is near the dishwasher. the lower cabinet is made of wood.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"Dad’s pan cupboard\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_54",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: white quartzite countertop; social: Ava calls it \"the breakfast spot\"",
+   "instruction_en": "Go to the white quartzite countertop that Ava calls the breakfast spot.",
+   "object_id": "countertop_100",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_100",
+    "position_3d": [
+     3.22297,
+     0.88009,
+     -5.03153
+    ],
+    "semantic_id": 100,
+    "label": "white quartzite countertop located on the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.012353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "attribute",
+     "evidence_text": "white quartzite countertop"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"the breakfast spot\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_56",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: white quartzite countertop; episodic: seen on the way to the couch; social: Ava calls it \"the breakfast spot\"",
+   "instruction_en": "Go to the white quartzite countertop that Ava calls the breakfast spot and that was seen on the way to the couch.",
+   "object_id": "countertop_100",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_100",
+    "position_3d": [
+     3.22297,
+     0.88009,
+     -5.03153
+    ],
+    "semantic_id": 100,
+    "label": "white quartzite countertop located on the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.012353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "attribute",
+     "evidence_text": "white quartzite countertop"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"the breakfast spot\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_59",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Mason because holds all the main cookware",
+   "instruction_en": "Go to the kitchen lower cabinet that is important to Mason because it holds all the main cookware.",
+   "object_id": "kitchen lower cabinet_224",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_224",
+    "position_3d": [
+     5.68084,
+     0.44939,
+     -0.32814
+    ],
+    "semantic_id": 224,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678196320871,
+      0.0,
+      0.45758123708334053
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678166781865,
+      0.0,
+      0.45758124282333407
+     ]
+    },
+    "max_coverage": 0.11234375,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the sink. it is near the dishwasher. the lower cabinet is made of wood.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "significance",
+     "evidence_text": "important to Mason because holds all the main cookware"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_60",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located on the cabinet; social: Ava calls it \"the breakfast spot\"",
+   "instruction_en": "Go to the countertop that is on the cabinet and that Ava refers to as the breakfast spot.",
+   "object_id": "countertop_100",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_100",
+    "position_3d": [
+     3.22297,
+     0.88009,
+     -5.03153
+    ],
+    "semantic_id": 100,
+    "label": "white quartzite countertop located on the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.012353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "relation",
+     "evidence_text": "located on the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"the breakfast spot\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_61",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: white quartzite countertop; episodic: we only came across it once",
+   "instruction_en": "Head to the white quartzite countertop that we only encountered once.",
+   "object_id": "countertop_100",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_100",
+    "position_3d": [
+     3.22297,
+     0.88009,
+     -5.03153
+    ],
+    "semantic_id": 100,
+    "label": "white quartzite countertop located on the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.012353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "attribute",
+     "evidence_text": "white quartzite countertop"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_62",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: white quartzite countertop; episodic: we only came across it once; social: Ava calls it \"the breakfast spot\"",
+   "instruction_en": "Go to the white quartzite countertop that we only saw once and that Ava calls the breakfast spot.",
+   "object_id": "countertop_100",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_100",
+    "position_3d": [
+     3.22297,
+     0.88009,
+     -5.03153
+    ],
+    "semantic_id": 100,
+    "label": "white quartzite countertop located on the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.012353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "attribute",
+     "evidence_text": "white quartzite countertop"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ava calls it \"the breakfast spot\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_63",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located on the cabinet",
+   "instruction_en": "Go to the countertop that is on the cabinet.",
+   "object_id": "countertop_100",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_100",
+    "position_3d": [
+     3.22297,
+     0.88009,
+     -5.03153
+    ],
+    "semantic_id": 100,
+    "label": "white quartzite countertop located on the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886523755601,
+      0.0,
+      0.9353253922835011
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      1.839202880859375,
+      0.04902343451976776,
+      -3.541914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.3537886565058156,
+      0.0,
+      0.9353253907212239
+     ]
+    },
+    "max_coverage": 0.012353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 67,
+    "last_waypoint_idx": 67,
+    "observed_path_pose_indices": [
+     67
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_100",
+     "fact_type": "relation",
+     "evidence_text": "located on the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_65",
+   "reason": "The instruction uses the social cue by referencing Sophia's name for the kitchen lower cabinet.",
+   "cue_summary": "social: Sophia calls it \"Sophia's baking cabinet\"",
+   "instruction_en": "Go to the kitchen lower cabinet Sophia calls Sophia's baking cabinet.",
+   "object_id": "kitchen lower cabinet_228",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_228",
+    "position_3d": [
+     7.66097,
+     0.42995,
+     0.00171
+    ],
+    "semantic_id": 228,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.991115839882374,
+      0.0,
+      0.13300147342889254
+     ]
+    },
+    "max_coverage": 0.035732421875,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the kitchen cabinet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's baking cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_66",
+   "reason": "This instruction combines the perceptual attribute (white quartzite) and the social cue (Mason's name) to identify the countertop.",
+   "cue_summary": "perceptual: white quartzite countertop; social: Mason calls it \"Mason's lunch counter\"",
+   "instruction_en": "Go to the white quartzite countertop Mason calls Mason's lunch counter.",
+   "object_id": "countertop_118",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_118",
+    "position_3d": [
+     -0.68817,
+     0.86489,
+     -4.978
+    ],
+    "semantic_id": 118,
+    "label": "white quartzite countertop located on a cabinet.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734089337877,
+      0.0,
+      0.999147314204444
+     ]
+    },
+    "max_coverage": 0.017652994791666668,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "attribute",
+     "evidence_text": "white quartzite countertop"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mason calls it \"Mason's lunch counter\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_68",
+   "reason": "The instruction expresses the perceptual (white quartzite), episodic (seen on the way to the couch), and social (Mason's name) cues to specify the countertop.",
+   "cue_summary": "perceptual: white quartzite countertop; episodic: seen on the way to the couch; social: Mason calls it \"Mason's lunch counter\"",
+   "instruction_en": "Go to the white quartzite countertop seen on the way to the couch that Mason calls Mason's lunch counter.",
+   "object_id": "countertop_118",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_118",
+    "position_3d": [
+     -0.68817,
+     0.86489,
+     -4.978
+    ],
+    "semantic_id": 118,
+    "label": "white quartzite countertop located on a cabinet.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734089337877,
+      0.0,
+      0.999147314204444
+     ]
+    },
+    "max_coverage": 0.017652994791666668,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "attribute",
+     "evidence_text": "white quartzite countertop"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mason calls it \"Mason's lunch counter\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_71",
+   "reason": "This instruction uses the social cue by referencing Amelia's name for the oven and stove.",
+   "cue_summary": "social: Amelia calls it \"Sophia’s stove\"",
+   "instruction_en": "Go to the oven and stove Amelia calls Sophia’s stove.",
+   "object_id": "oven and stove_218",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "oven and stove_218",
+    "position_3d": [
+     4.32314,
+     0.50485,
+     -0.95805
+    ],
+    "semantic_id": 218,
+    "label": "oven and stove. the oven and stove are located within the region of the kitchen. look for the stainless steel appliances in the kitchen area. they can be found near the kitchen cabinet, refrigerator, and kitchen top.",
+    "first_observed_pose": {
+     "position": [
+      8.658856391906738,
+      0.04902343451976776,
+      -0.5066826939582825
+     ],
+     "rotation": [
+      0.0,
+      0.5794055772078368,
+      0.0,
+      0.815039371503275
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289454614786,
+      0.0,
+      0.8280671382869571
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289439817714,
+      0.0,
+      0.828067139288768
+     ]
+    },
+    "max_coverage": 0.0633984375,
+    "room_id": "room_5",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     0,
+     1
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_218",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Sophia’s stove\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_72",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located on a cabinet; social: Mason calls it \"Mason's lunch counter\"",
+   "instruction_en": "Go to the countertop that sits on a cabinet and is called \"Mason's lunch counter\" by Mason.",
+   "object_id": "countertop_118",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_118",
+    "position_3d": [
+     -0.68817,
+     0.86489,
+     -4.978
+    ],
+    "semantic_id": 118,
+    "label": "white quartzite countertop located on a cabinet.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734089337877,
+      0.0,
+      0.999147314204444
+     ]
+    },
+    "max_coverage": 0.017652994791666668,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "relation",
+     "evidence_text": "located on a cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mason calls it \"Mason's lunch counter\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_73",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: white quartzite countertop; episodic: we came across it twice",
+   "instruction_en": "Head to the white quartzite countertop that we passed by twice.",
+   "object_id": "countertop_118",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_118",
+    "position_3d": [
+     -0.68817,
+     0.86489,
+     -4.978
+    ],
+    "semantic_id": 118,
+    "label": "white quartzite countertop located on a cabinet.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734089337877,
+      0.0,
+      0.999147314204444
+     ]
+    },
+    "max_coverage": 0.017652994791666668,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "attribute",
+     "evidence_text": "white quartzite countertop"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_74",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: white quartzite countertop; episodic: we came across it twice; social: Mason calls it \"Mason's lunch counter\"",
+   "instruction_en": "Go to the white quartzite countertop that we came across twice and that Mason refers to as \"Mason's lunch counter.\"",
+   "object_id": "countertop_118",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_118",
+    "position_3d": [
+     -0.68817,
+     0.86489,
+     -4.978
+    ],
+    "semantic_id": 118,
+    "label": "white quartzite countertop located on a cabinet.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734089337877,
+      0.0,
+      0.999147314204444
+     ]
+    },
+    "max_coverage": 0.017652994791666668,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "attribute",
+     "evidence_text": "white quartzite countertop"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mason calls it \"Mason's lunch counter\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_75",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: lower cabinet is made of wood",
+   "instruction_en": "Go to the lower kitchen cabinet made of wood.",
+   "object_id": "kitchen lower cabinet_224",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_224",
+    "position_3d": [
+     5.68084,
+     0.44939,
+     -0.32814
+    ],
+    "semantic_id": 224,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678196320871,
+      0.0,
+      0.45758123708334053
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678166781865,
+      0.0,
+      0.45758124282333407
+     ]
+    },
+    "max_coverage": 0.11234375,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the sink. it is near the dishwasher. the lower cabinet is made of wood.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "attribute",
+     "evidence_text": "lower cabinet is made of wood"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_76",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the countertop that we encountered twice.",
+   "object_id": "countertop_118",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "countertop_118",
+    "position_3d": [
+     -0.68817,
+     0.86489,
+     -4.978
+    ],
+    "semantic_id": 118,
+    "label": "white quartzite countertop located on a cabinet.",
+    "first_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734163901015,
+      0.0,
+      0.9991473141736327
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.21079730987548828,
+      0.04902343451976776,
+      -3.6919140815734863
+     ],
+     "rotation": [
+      0.0,
+      -0.04128734089337877,
+      0.0,
+      0.999147314204444
+     ]
+    },
+    "max_coverage": 0.017652994791666668,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     13
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "countertop_118",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_77",
+   "reason": "The instruction uses the social cue by stating Amelia's name for the piano.",
+   "cue_summary": "social: Amelia calls it \"Amelia's grand piano\"",
+   "instruction_en": "Go to the piano Amelia calls Amelia's grand piano.",
+   "object_id": "piano_430",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "piano_430",
+    "position_3d": [
+     4.16825,
+     0.53993,
+     -6.33556
+    ],
+    "semantic_id": 430,
+    "first_observed_pose": {
+     "position": [
+      4.839203357696533,
+      0.04902343451976776,
+      -4.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      0.01721246315429587,
+      0.0,
+      0.9998518545825487
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.124871253967285,
+      0.04902343824505806,
+      -7.691572189331055
+     ],
+     "rotation": [
+      0.0,
+      0.9194102763021961,
+      0.0,
+      0.39329981417478416
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.124871253967285,
+      0.04902343824505806,
+      -7.691572189331055
+     ],
+     "rotation": [
+      0.0,
+      0.919410266643511,
+      0.0,
+      0.3932998367537268
+     ]
+    },
+    "max_coverage": 0.07214192708333333,
+    "label": "the grand piano located to the right and below the cabinet in a log cabin.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     28,
+     30
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "piano_430",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Amelia's grand piano\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_78",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: lower cabinet is made of wood; social: Leo calls it \"Dad’s pan cupboard\"",
+   "instruction_en": "Go to the wooden lower kitchen cabinet that Leo calls \"Dad’s pan cupboard.\"",
+   "object_id": "kitchen lower cabinet_224",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_224",
+    "position_3d": [
+     5.68084,
+     0.44939,
+     -0.32814
+    ],
+    "semantic_id": 224,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678196320871,
+      0.0,
+      0.45758123708334053
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678166781865,
+      0.0,
+      0.45758124282333407
+     ]
+    },
+    "max_coverage": 0.11234375,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the sink. it is near the dishwasher. the lower cabinet is made of wood.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "attribute",
+     "evidence_text": "lower cabinet is made of wood"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"Dad’s pan cupboard\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_79",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: lower cabinet is made of wood; episodic: seen on the way to the couch",
+   "instruction_en": "Go to the wooden lower kitchen cabinet that was seen on the way to the couch.",
+   "object_id": "kitchen lower cabinet_224",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_224",
+    "position_3d": [
+     5.68084,
+     0.44939,
+     -0.32814
+    ],
+    "semantic_id": 224,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678196320871,
+      0.0,
+      0.45758123708334053
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678166781865,
+      0.0,
+      0.45758124282333407
+     ]
+    },
+    "max_coverage": 0.11234375,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the sink. it is near the dishwasher. the lower cabinet is made of wood.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "attribute",
+     "evidence_text": "lower cabinet is made of wood"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_80",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: lower cabinet is made of wood; episodic: seen on the way to the couch; social: Leo calls it \"Dad’s pan cupboard\"",
+   "instruction_en": "Go to the wooden lower kitchen cabinet that was seen on the way to the couch and is called \"Dad’s pan cupboard\" by Leo.",
+   "object_id": "kitchen lower cabinet_224",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_224",
+    "position_3d": [
+     5.68084,
+     0.44939,
+     -0.32814
+    ],
+    "semantic_id": 224,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678196320871,
+      0.0,
+      0.45758123708334053
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678166781865,
+      0.0,
+      0.45758124282333407
+     ]
+    },
+    "max_coverage": 0.11234375,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the sink. it is near the dishwasher. the lower cabinet is made of wood.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "attribute",
+     "evidence_text": "lower cabinet is made of wood"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"Dad’s pan cupboard\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_82",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the couch",
+   "instruction_en": "Go to the kitchen lower cabinet that was seen on the way to the couch.",
+   "object_id": "kitchen lower cabinet_224",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_224",
+    "position_3d": [
+     5.68084,
+     0.44939,
+     -0.32814
+    ],
+    "semantic_id": 224,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678196320871,
+      0.0,
+      0.45758123708334053
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678166781865,
+      0.0,
+      0.45758124282333407
+     ]
+    },
+    "max_coverage": 0.11234375,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the sink. it is near the dishwasher. the lower cabinet is made of wood.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_83",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Amelia because Amelia’s creative escape",
+   "instruction_en": "Go to the piano that is important to Amelia because it is her creative escape.",
+   "object_id": "piano_430",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "piano_430",
+    "position_3d": [
+     4.16825,
+     0.53993,
+     -6.33556
+    ],
+    "semantic_id": 430,
+    "first_observed_pose": {
+     "position": [
+      4.839203357696533,
+      0.04902343451976776,
+      -4.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      0.01721246315429587,
+      0.0,
+      0.9998518545825487
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.124871253967285,
+      0.04902343824505806,
+      -7.691572189331055
+     ],
+     "rotation": [
+      0.0,
+      0.9194102763021961,
+      0.0,
+      0.39329981417478416
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.124871253967285,
+      0.04902343824505806,
+      -7.691572189331055
+     ],
+     "rotation": [
+      0.0,
+      0.919410266643511,
+      0.0,
+      0.3932998367537268
+     ]
+    },
+    "max_coverage": 0.07214192708333333,
+    "label": "the grand piano located to the right and below the cabinet in a log cabin.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 30,
+    "observed_path_pose_indices": [
+     28,
+     30
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "piano_430",
+     "fact_type": "significance",
+     "evidence_text": "important to Amelia because Amelia’s creative escape"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_84",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: lower cabinet is made of wood; social: important to Mason because holds all the main cookware",
+   "instruction_en": "Go to the wooden lower cabinet in the kitchen that Mason values because it stores all the main cookware.",
+   "object_id": "kitchen lower cabinet_224",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_224",
+    "position_3d": [
+     5.68084,
+     0.44939,
+     -0.32814
+    ],
+    "semantic_id": 224,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678196320871,
+      0.0,
+      0.45758123708334053
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8891678166781865,
+      0.0,
+      0.45758124282333407
+     ]
+    },
+    "max_coverage": 0.11234375,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the sink. it is near the dishwasher. the lower cabinet is made of wood.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "attribute",
+     "evidence_text": "lower cabinet is made of wood"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_224",
+     "fact_type": "significance",
+     "evidence_text": "important to Mason because holds all the main cookware"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_85",
+   "reason": "The instruction combines perceptual relation and episodic frequency cues.",
+   "cue_summary": "perceptual: located below the kitchen top; episodic: we came across it twice",
+   "instruction_en": "Head to the lower cabinet beneath the kitchen top that we encountered twice.",
+   "object_id": "kitchen lower cabinet_228",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_228",
+    "position_3d": [
+     7.66097,
+     0.42995,
+     0.00171
+    ],
+    "semantic_id": 228,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.991115839882374,
+      0.0,
+      0.13300147342889254
+     ]
+    },
+    "max_coverage": 0.035732421875,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the kitchen cabinet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "relation",
+     "evidence_text": "located below the kitchen top"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_86",
+   "reason": "The instruction combines perceptual relation, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: located below the kitchen top; episodic: we came across it twice; social: Sophia calls it \"Sophia's baking cabinet\"",
+   "instruction_en": "Go to the lower cabinet below the kitchen top, which we saw twice and Sophia calls \"Sophia's baking cabinet.\"",
+   "object_id": "kitchen lower cabinet_228",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_228",
+    "position_3d": [
+     7.66097,
+     0.42995,
+     0.00171
+    ],
+    "semantic_id": 228,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.991115839882374,
+      0.0,
+      0.13300147342889254
+     ]
+    },
+    "max_coverage": 0.035732421875,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the kitchen cabinet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "relation",
+     "evidence_text": "located below the kitchen top"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's baking cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_89",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Leo calls it \"Aunt Amelia’s blue rug\"",
+   "instruction_en": "Go to the rug that Leo refers to as \"Aunt Amelia’s blue rug.\"",
+   "object_id": "rug_183",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rug_183",
+    "position_3d": [
+     11.22021,
+     0.00287,
+     -1.4081
+    ],
+    "semantic_id": 183,
+    "label": "blue rug located near the dining table, decorative plant, and kitchen island.",
+    "first_observed_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.041914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.9238797606081689,
+      0.0,
+      0.38268288169003956
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.041914463043213
+     ],
+     "rotation": [
+      0.0,
+      -0.923879750410296,
+      0.0,
+      0.38268290630992285
+     ]
+    },
+    "max_coverage": 0.009514973958333334,
+    "room_id": "room_5",
+    "first_waypoint_idx": 88,
+    "last_waypoint_idx": 91,
+    "observed_path_pose_indices": [
+     88,
+     91
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rug_183",
+     "fact_type": "shared-reference",
+     "evidence_text": "Leo calls it \"Aunt Amelia’s blue rug\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_90",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located below the kitchen top; social: Sophia calls it \"Sophia's baking cabinet\"",
+   "instruction_en": "Go to the lower cabinet below the kitchen top that Sophia calls \"Sophia's baking cabinet.\"",
+   "object_id": "kitchen lower cabinet_228",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_228",
+    "position_3d": [
+     7.66097,
+     0.42995,
+     0.00171
+    ],
+    "semantic_id": 228,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.991115839882374,
+      0.0,
+      0.13300147342889254
+     ]
+    },
+    "max_coverage": 0.035732421875,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the kitchen cabinet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "relation",
+     "evidence_text": "located below the kitchen top"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's baking cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_91",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: located below the kitchen top; episodic: it was the 10th one we noticed",
+   "instruction_en": "Go to the lower cabinet beneath the kitchen top that was the 10th one we noticed.",
+   "object_id": "kitchen lower cabinet_228",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_228",
+    "position_3d": [
+     7.66097,
+     0.42995,
+     0.00171
+    ],
+    "semantic_id": 228,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.991115839882374,
+      0.0,
+      0.13300147342889254
+     ]
+    },
+    "max_coverage": 0.035732421875,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the kitchen cabinet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "relation",
+     "evidence_text": "located below the kitchen top"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "order",
+     "evidence_text": "it was the 10th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_92",
+   "reason": "The instruction combines perceptual relation, episodic order, and social shared-reference cues.",
+   "cue_summary": "perceptual: located below the kitchen top; episodic: it was the 10th one we noticed; social: Sophia calls it \"Sophia's baking cabinet\"",
+   "instruction_en": "Go to the lower cabinet below the kitchen top that was the 10th one we noticed and Sophia calls \"Sophia's baking cabinet.\"",
+   "object_id": "kitchen lower cabinet_228",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_228",
+    "position_3d": [
+     7.66097,
+     0.42995,
+     0.00171
+    ],
+    "semantic_id": 228,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.991115839882374,
+      0.0,
+      0.13300147342889254
+     ]
+    },
+    "max_coverage": 0.035732421875,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the kitchen cabinet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "order",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "relation",
+     "evidence_text": "located below the kitchen top"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "order",
+     "evidence_text": "it was the 10th one we noticed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's baking cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_93",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: stainless steel appliances",
+   "instruction_en": "Go to the oven and stove with stainless steel appliances.",
+   "object_id": "oven and stove_218",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "oven and stove_218",
+    "position_3d": [
+     4.32314,
+     0.50485,
+     -0.95805
+    ],
+    "semantic_id": 218,
+    "label": "oven and stove. the oven and stove are located within the region of the kitchen. look for the stainless steel appliances in the kitchen area. they can be found near the kitchen cabinet, refrigerator, and kitchen top.",
+    "first_observed_pose": {
+     "position": [
+      8.658856391906738,
+      0.04902343451976776,
+      -0.5066826939582825
+     ],
+     "rotation": [
+      0.0,
+      0.5794055772078368,
+      0.0,
+      0.815039371503275
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289454614786,
+      0.0,
+      0.8280671382869571
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289439817714,
+      0.0,
+      0.828067139288768
+     ]
+    },
+    "max_coverage": 0.0633984375,
+    "room_id": "room_5",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     0,
+     1
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_218",
+     "fact_type": "attribute",
+     "evidence_text": "stainless steel appliances"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_94",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the lower cabinet in the kitchen that we came across twice.",
+   "object_id": "kitchen lower cabinet_228",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_228",
+    "position_3d": [
+     7.66097,
+     0.42995,
+     0.00171
+    ],
+    "semantic_id": 228,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.991115839882374,
+      0.0,
+      0.13300147342889254
+     ]
+    },
+    "max_coverage": 0.035732421875,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the kitchen cabinet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_95",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Elijah calls it \"Elijah's reading rug\"",
+   "instruction_en": "Go to the rug that Elijah calls \"Elijah's reading rug.\"",
+   "object_id": "rug_415",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rug_415",
+    "position_3d": [
+     7.57094,
+     0.00078,
+     -7.83779
+    ],
+    "semantic_id": 415,
+    "label": "wool rug located near the couch, side table, piano, pillow, and table lamp.",
+    "first_observed_pose": {
+     "position": [
+      4.689202785491943,
+      0.04902343451976776,
+      -3.4919142723083496
+     ],
+     "rotation": [
+      0.0,
+      -0.38268416659681975,
+      0.0,
+      0.9238792283822045
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.72039270401001,
+      0.04902343824505806,
+      -8.291677474975586
+     ],
+     "rotation": [
+      0.0,
+      -0.8345404739367656,
+      0.0,
+      0.5509466374898742
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.72039270401001,
+      0.04902343824505806,
+      -8.291677474975586
+     ],
+     "rotation": [
+      0.0,
+      -0.8345404931644126,
+      0.0,
+      0.5509466083650022
+     ]
+    },
+    "max_coverage": 0.18306315104166668,
+    "room_id": "room_7",
+    "first_waypoint_idx": 26,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rug_415",
+     "fact_type": "shared-reference",
+     "evidence_text": "Elijah calls it \"Elijah's reading rug\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_96",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: stainless steel appliances; social: previously Sophia cooks dinner daily; now Mason started cooking more",
+   "instruction_en": "Go to the stainless steel oven and stove where Mason has recently started cooking more often, after Sophia used to cook dinner daily.",
+   "object_id": "oven and stove_218",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "oven and stove_218",
+    "position_3d": [
+     4.32314,
+     0.50485,
+     -0.95805
+    ],
+    "semantic_id": 218,
+    "label": "oven and stove. the oven and stove are located within the region of the kitchen. look for the stainless steel appliances in the kitchen area. they can be found near the kitchen cabinet, refrigerator, and kitchen top.",
+    "first_observed_pose": {
+     "position": [
+      8.658856391906738,
+      0.04902343451976776,
+      -0.5066826939582825
+     ],
+     "rotation": [
+      0.0,
+      0.5794055772078368,
+      0.0,
+      0.815039371503275
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289454614786,
+      0.0,
+      0.8280671382869571
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289439817714,
+      0.0,
+      0.828067139288768
+     ]
+    },
+    "max_coverage": 0.0633984375,
+    "room_id": "room_5",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     0,
+     1
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_218",
+     "fact_type": "attribute",
+     "evidence_text": "stainless steel appliances"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_218",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Sophia cooks dinner daily; now Mason started cooking more"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_97",
+   "reason": "The instruction combines perceptual relation and episodic relative-order cues.",
+   "cue_summary": "perceptual: located below the kitchen top; episodic: we noticed it earlier or later than the couch",
+   "instruction_en": "Go to the kitchen lower cabinet beneath the countertop that was noticed either before or after the couch.",
+   "object_id": "kitchen lower cabinet_228",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "kitchen lower cabinet_228",
+    "position_3d": [
+     7.66097,
+     0.42995,
+     0.00171
+    ],
+    "semantic_id": 228,
+    "first_observed_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.9911158244543938,
+      0.0,
+      0.13300158839685827
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.689202785491943,
+      0.04902343451976776,
+      -1.591914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.8521485496909491,
+      0.0,
+      0.5232999610735818
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.339203357696533,
+      0.04902343451976776,
+      -1.841914176940918
+     ],
+     "rotation": [
+      0.0,
+      -0.991115839882374,
+      0.0,
+      0.13300147342889254
+     ]
+    },
+    "max_coverage": 0.035732421875,
+    "label": "kitchen lower cabinet. it is located below the kitchen top and to the right of the kitchen cabinet.",
+    "room_id": "room_5",
+    "first_waypoint_idx": 35,
+    "last_waypoint_idx": 35,
+    "observed_path_pose_indices": [
+     35
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "relative-order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "relation",
+     "evidence_text": "located below the kitchen top"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "kitchen lower cabinet_228",
+     "fact_type": "relative-order",
+     "evidence_text": "we noticed it earlier or later than the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_98",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: stainless steel appliances; episodic: seen on the way to the couch; social: previously Sophia cooks dinner daily; now Mason started cooking more",
+   "instruction_en": "Head to the stainless steel oven and stove that you saw on the way to the couch, where Mason now cooks more often instead of Sophia.",
+   "object_id": "oven and stove_218",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "oven and stove_218",
+    "position_3d": [
+     4.32314,
+     0.50485,
+     -0.95805
+    ],
+    "semantic_id": 218,
+    "label": "oven and stove. the oven and stove are located within the region of the kitchen. look for the stainless steel appliances in the kitchen area. they can be found near the kitchen cabinet, refrigerator, and kitchen top.",
+    "first_observed_pose": {
+     "position": [
+      8.658856391906738,
+      0.04902343451976776,
+      -0.5066826939582825
+     ],
+     "rotation": [
+      0.0,
+      0.5794055772078368,
+      0.0,
+      0.815039371503275
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289454614786,
+      0.0,
+      0.8280671382869571
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289439817714,
+      0.0,
+      0.828067139288768
+     ]
+    },
+    "max_coverage": 0.0633984375,
+    "room_id": "room_5",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     0,
+     1
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_218",
+     "fact_type": "attribute",
+     "evidence_text": "stainless steel appliances"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_218",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_218",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Sophia cooks dinner daily; now Mason started cooking more"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_99",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located within the region of the kitchen",
+   "instruction_en": "Go to the oven and stove located in the kitchen area.",
+   "object_id": "oven and stove_218",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "oven and stove_218",
+    "position_3d": [
+     4.32314,
+     0.50485,
+     -0.95805
+    ],
+    "semantic_id": 218,
+    "label": "oven and stove. the oven and stove are located within the region of the kitchen. look for the stainless steel appliances in the kitchen area. they can be found near the kitchen cabinet, refrigerator, and kitchen top.",
+    "first_observed_pose": {
+     "position": [
+      8.658856391906738,
+      0.04902343451976776,
+      -0.5066826939582825
+     ],
+     "rotation": [
+      0.0,
+      0.5794055772078368,
+      0.0,
+      0.815039371503275
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289454614786,
+      0.0,
+      0.8280671382869571
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      6.689202785491943,
+      0.04902343451976776,
+      -1.1919145584106445
+     ],
+     "rotation": [
+      0.0,
+      0.5606289439817714,
+      0.0,
+      0.828067139288768
+     ]
+    },
+    "max_coverage": 0.0633984375,
+    "room_id": "room_5",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     0,
+     1
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "oven and stove_218",
+     "fact_type": "relation",
+     "evidence_text": "located within the region of the kitchen"
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [
+    {
+     "index": 0,
+     "object_id": "cabinet_146",
+     "result": {
+      "valid": true,
+      "findings": [],
+      "summary": {
+       "critical": 0,
+       "major": 0,
+       "warning": 0,
+       "info": 0
+      }
+     }
+    }
+   ],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

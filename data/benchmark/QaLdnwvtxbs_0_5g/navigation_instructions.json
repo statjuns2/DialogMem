@@ -1,0 +1,7681 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "QaLdnwvtxbs_0_5g",
+ "scene_id": "QaLdnwvtxbs",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: king-sized bed",
+   "instruction_en": "Go to the king-sized bed.",
+   "object_id": "bed_20",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_20",
+    "position_3d": [
+     5.53368,
+     0.67629,
+     0.21397
+    ],
+    "semantic_id": 20,
+    "first_observed_pose": {
+     "position": [
+      2.0074503421783447,
+      0.13573911786079407,
+      -2.199160099029541
+     ],
+     "rotation": [
+      0.0,
+      -0.7031895585710001,
+      0.0,
+      0.7110024224408255
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.011557579040527,
+      0.13573911786079407,
+      -2.7696473598480225
+     ],
+     "rotation": [
+      0.0,
+      -0.9980676376478507,
+      0.0,
+      0.0621368705362499
+     ]
+    },
+    "max_coverage": 0.14313151041666666,
+    "label": "king-sized bed located near the curtain and sofa.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 7,
+    "observed_path_pose_indices": [
+     7
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "attribute",
+     "evidence_text": "king-sized bed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_1",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the bed that was seen on the way to the mirror.",
+   "object_id": "bed_20",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_20",
+    "position_3d": [
+     5.53368,
+     0.67629,
+     0.21397
+    ],
+    "semantic_id": 20,
+    "first_observed_pose": {
+     "position": [
+      2.0074503421783447,
+      0.13573911786079407,
+      -2.199160099029541
+     ],
+     "rotation": [
+      0.0,
+      -0.7031895585710001,
+      0.0,
+      0.7110024224408255
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.011557579040527,
+      0.13573911786079407,
+      -2.7696473598480225
+     ],
+     "rotation": [
+      0.0,
+      -0.9980676376478507,
+      0.0,
+      0.0621368705362499
+     ]
+    },
+    "max_coverage": 0.14313151041666666,
+    "label": "king-sized bed located near the curtain and sofa.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 7,
+    "observed_path_pose_indices": [
+     7
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Yuna calls it \"Mom's comfy bed\"",
+   "instruction_en": "Go to the bed that Yuna calls 'Mom's comfy bed.'",
+   "object_id": "bed_20",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_20",
+    "position_3d": [
+     5.53368,
+     0.67629,
+     0.21397
+    ],
+    "semantic_id": 20,
+    "first_observed_pose": {
+     "position": [
+      2.0074503421783447,
+      0.13573911786079407,
+      -2.199160099029541
+     ],
+     "rotation": [
+      0.0,
+      -0.7031895585710001,
+      0.0,
+      0.7110024224408255
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.011557579040527,
+      0.13573911786079407,
+      -2.7696473598480225
+     ],
+     "rotation": [
+      0.0,
+      -0.9980676376478507,
+      0.0,
+      0.0621368705362499
+     ]
+    },
+    "max_coverage": 0.14313151041666666,
+    "label": "king-sized bed located near the curtain and sofa.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 7,
+    "observed_path_pose_indices": [
+     7
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"Mom's comfy bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: king-sized bed; social: previously Mina and Daehyun occasionally share the bed for naps.; now Only Mina uses the bed now.",
+   "instruction_en": "Go to the king-sized bed that used to be shared by Mina and Daehyun for naps but now only Mina uses.",
+   "object_id": "bed_20",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_20",
+    "position_3d": [
+     5.53368,
+     0.67629,
+     0.21397
+    ],
+    "semantic_id": 20,
+    "first_observed_pose": {
+     "position": [
+      2.0074503421783447,
+      0.13573911786079407,
+      -2.199160099029541
+     ],
+     "rotation": [
+      0.0,
+      -0.7031895585710001,
+      0.0,
+      0.7110024224408255
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.011557579040527,
+      0.13573911786079407,
+      -2.7696473598480225
+     ],
+     "rotation": [
+      0.0,
+      -0.9980676376478507,
+      0.0,
+      0.0621368705362499
+     ]
+    },
+    "max_coverage": 0.14313151041666666,
+    "label": "king-sized bed located near the curtain and sofa.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 7,
+    "observed_path_pose_indices": [
+     7
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "attribute",
+     "evidence_text": "king-sized bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Mina and Daehyun occasionally share the bed for naps.; now Only Mina uses the bed now."
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: king-sized bed; episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the king-sized bed that was seen on the way to the mirror.",
+   "object_id": "bed_20",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_20",
+    "position_3d": [
+     5.53368,
+     0.67629,
+     0.21397
+    ],
+    "semantic_id": 20,
+    "first_observed_pose": {
+     "position": [
+      2.0074503421783447,
+      0.13573911786079407,
+      -2.199160099029541
+     ],
+     "rotation": [
+      0.0,
+      -0.7031895585710001,
+      0.0,
+      0.7110024224408255
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.011557579040527,
+      0.13573911786079407,
+      -2.7696473598480225
+     ],
+     "rotation": [
+      0.0,
+      -0.9980676376478507,
+      0.0,
+      0.0621368705362499
+     ]
+    },
+    "max_coverage": 0.14313151041666666,
+    "label": "king-sized bed located near the curtain and sofa.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 7,
+    "observed_path_pose_indices": [
+     7
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "attribute",
+     "evidence_text": "king-sized bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: king-sized bed; episodic: seen on the way to the mirror; social: previously Mina and Daehyun occasionally share the bed for naps.; now Only Mina uses the bed now.",
+   "instruction_en": "Go to the king-sized bed that was seen on the way to the mirror and is now only used by Mina, though Mina and Daehyun used to share it for naps.",
+   "object_id": "bed_20",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_20",
+    "position_3d": [
+     5.53368,
+     0.67629,
+     0.21397
+    ],
+    "semantic_id": 20,
+    "first_observed_pose": {
+     "position": [
+      2.0074503421783447,
+      0.13573911786079407,
+      -2.199160099029541
+     ],
+     "rotation": [
+      0.0,
+      -0.7031895585710001,
+      0.0,
+      0.7110024224408255
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.011557579040527,
+      0.13573911786079407,
+      -2.7696473598480225
+     ],
+     "rotation": [
+      0.0,
+      -0.9980676376478507,
+      0.0,
+      0.0621368705362499
+     ]
+    },
+    "max_coverage": 0.14313151041666666,
+    "label": "king-sized bed located near the curtain and sofa.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 7,
+    "observed_path_pose_indices": [
+     7
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "attribute",
+     "evidence_text": "king-sized bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Mina and Daehyun occasionally share the bed for naps.; now Only Mina uses the bed now."
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_6",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the curtain",
+   "instruction_en": "Go to the bed located near the curtain.",
+   "object_id": "bed_20",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_20",
+    "position_3d": [
+     5.53368,
+     0.67629,
+     0.21397
+    ],
+    "semantic_id": 20,
+    "first_observed_pose": {
+     "position": [
+      2.0074503421783447,
+      0.13573911786079407,
+      -2.199160099029541
+     ],
+     "rotation": [
+      0.0,
+      -0.7031895585710001,
+      0.0,
+      0.7110024224408255
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.011557579040527,
+      0.13573911786079407,
+      -2.7696473598480225
+     ],
+     "rotation": [
+      0.0,
+      -0.9980676376478507,
+      0.0,
+      0.0621368705362499
+     ]
+    },
+    "max_coverage": 0.14313151041666666,
+    "label": "king-sized bed located near the curtain and sofa.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 7,
+    "observed_path_pose_indices": [
+     7
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "relation",
+     "evidence_text": "located near the curtain"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_8",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Mina calls it \"the mirror cabinet\"",
+   "instruction_en": "Go to the cabinet that Mina calls 'the mirror cabinet.'",
+   "object_id": "cabinet_51",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_51",
+    "position_3d": [
+     2.9374,
+     0.29471,
+     -3.1064
+    ],
+    "semantic_id": 51,
+    "label": "the cabinet that has a mirror inside. the cabinet is located on the right side of the mirror.",
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.08698567708333334,
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"the mirror cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Mina and Daehyun occasionally share the bed for naps.; now Only Mina uses the bed now.",
+   "instruction_en": "Go to the bed that Mina and Daehyun used to share for naps but now only Mina uses.",
+   "object_id": "bed_20",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_20",
+    "position_3d": [
+     5.53368,
+     0.67629,
+     0.21397
+    ],
+    "semantic_id": 20,
+    "first_observed_pose": {
+     "position": [
+      2.0074503421783447,
+      0.13573911786079407,
+      -2.199160099029541
+     ],
+     "rotation": [
+      0.0,
+      -0.7031895585710001,
+      0.0,
+      0.7110024224408255
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.011557579040527,
+      0.13573911786079407,
+      -2.7696473598480225
+     ],
+     "rotation": [
+      0.0,
+      -0.9980676376478507,
+      0.0,
+      0.0621368705362499
+     ]
+    },
+    "max_coverage": 0.14313151041666666,
+    "label": "king-sized bed located near the curtain and sofa.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 7,
+    "observed_path_pose_indices": [
+     7
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Mina and Daehyun occasionally share the bed for naps.; now Only Mina uses the bed now."
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: king-sized bed; social: Yuna calls it \"Mom's comfy bed\"",
+   "instruction_en": "Go to the king-sized bed that Yuna calls 'Mom's comfy bed.'",
+   "object_id": "bed_20",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_20",
+    "position_3d": [
+     5.53368,
+     0.67629,
+     0.21397
+    ],
+    "semantic_id": 20,
+    "first_observed_pose": {
+     "position": [
+      2.0074503421783447,
+      0.13573911786079407,
+      -2.199160099029541
+     ],
+     "rotation": [
+      0.0,
+      -0.7031895585710001,
+      0.0,
+      0.7110024224408255
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.011557579040527,
+      0.13573911786079407,
+      -2.7696473598480225
+     ],
+     "rotation": [
+      0.0,
+      -0.9980676376478507,
+      0.0,
+      0.0621368705362499
+     ]
+    },
+    "max_coverage": 0.14313151041666666,
+    "label": "king-sized bed located near the curtain and sofa.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 7,
+    "observed_path_pose_indices": [
+     7
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "attribute",
+     "evidence_text": "king-sized bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_20",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"Mom's comfy bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_11",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: cabinet that has a mirror inside; episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the cabinet that has a mirror inside and was seen on the way to the mirror.",
+   "object_id": "cabinet_51",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_51",
+    "position_3d": [
+     2.9374,
+     0.29471,
+     -3.1064
+    ],
+    "semantic_id": 51,
+    "label": "the cabinet that has a mirror inside. the cabinet is located on the right side of the mirror.",
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.08698567708333334,
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "attribute",
+     "evidence_text": "cabinet that has a mirror inside"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_12",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: cabinet that has a mirror inside; episodic: seen on the way to the mirror; social: Mina calls it \"the mirror cabinet\"",
+   "instruction_en": "Go to the cabinet with a mirror inside that Mina calls the mirror cabinet, which you saw on the way to the mirror.",
+   "object_id": "cabinet_51",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_51",
+    "position_3d": [
+     2.9374,
+     0.29471,
+     -3.1064
+    ],
+    "semantic_id": 51,
+    "label": "the cabinet that has a mirror inside. the cabinet is located on the right side of the mirror.",
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.08698567708333334,
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "attribute",
+     "evidence_text": "cabinet that has a mirror inside"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"the mirror cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_13",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: cabinet that has a mirror inside",
+   "instruction_en": "Go to the cabinet that has a mirror inside.",
+   "object_id": "cabinet_51",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_51",
+    "position_3d": [
+     2.9374,
+     0.29471,
+     -3.1064
+    ],
+    "semantic_id": 51,
+    "label": "the cabinet that has a mirror inside. the cabinet is located on the right side of the mirror.",
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.08698567708333334,
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "attribute",
+     "evidence_text": "cabinet that has a mirror inside"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_15",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Mina calls it \"Mina's closet\"",
+   "instruction_en": "Go to the cabinet that Mina refers to as 'Mina's closet.'",
+   "object_id": "cabinet_66",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_66",
+    "position_3d": [
+     4.46678,
+     0.55259,
+     -4.85256
+    ],
+    "semantic_id": 66,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.7717061042785645,
+      0.13573911786079407,
+      -2.167079210281372
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.42591471354166666,
+    "label": "walk-in closet in relation to other objects in the scene. the cabinet is located at the bottom right section of the view. the magazine is positioned towards the right of the cabinet. the picture is situated at the top left of the cabinet. lastly, the shelf can be found at the top left corner of the view.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's closet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: They actually say 'the table mirror'.",
+   "instruction_en": "Go to the mirror that they refer to as the table mirror.",
+   "object_id": "mirror_82",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "mirror_82",
+    "position_3d": [
+     6.28969,
+     1.48112,
+     -3.11943
+    ],
+    "semantic_id": 82,
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.036259765625,
+    "label": "mirror in the bathroom. the mirror is located on top of the table.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "dynamics",
+     "evidence_text": "They actually say 'the table mirror'."
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: cabinet that has a mirror inside; social: Mina calls it \"the mirror cabinet\"",
+   "instruction_en": "Go to the cabinet with a mirror inside that Mina calls the mirror cabinet.",
+   "object_id": "cabinet_51",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_51",
+    "position_3d": [
+     2.9374,
+     0.29471,
+     -3.1064
+    ],
+    "semantic_id": 51,
+    "label": "the cabinet that has a mirror inside. the cabinet is located on the right side of the mirror.",
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.08698567708333334,
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "attribute",
+     "evidence_text": "cabinet that has a mirror inside"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"the mirror cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_20",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located on the right side of the mirror",
+   "instruction_en": "Go to the cabinet located on the right side of the mirror.",
+   "object_id": "cabinet_51",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_51",
+    "position_3d": [
+     2.9374,
+     0.29471,
+     -3.1064
+    ],
+    "semantic_id": 51,
+    "label": "the cabinet that has a mirror inside. the cabinet is located on the right side of the mirror.",
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.08698567708333334,
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_51",
+     "fact_type": "relation",
+     "evidence_text": "located on the right side of the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_22",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Yuna because favorite place to store outfits",
+   "instruction_en": "Go to the cabinet that is Yuna's favorite place to store outfits.",
+   "object_id": "cabinet_66",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_66",
+    "position_3d": [
+     4.46678,
+     0.55259,
+     -4.85256
+    ],
+    "semantic_id": 66,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.7717061042785645,
+      0.13573911786079407,
+      -2.167079210281372
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.42591471354166666,
+    "label": "walk-in closet in relation to other objects in the scene. the cabinet is located at the bottom right section of the view. the magazine is positioned towards the right of the cabinet. the picture is situated at the top left of the cabinet. lastly, the shelf can be found at the top left corner of the view.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "significance",
+     "evidence_text": "important to Yuna because favorite place to store outfits"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_23",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Daehyun points it out; now guests to Mina starts showing it to visitors instead",
+   "instruction_en": "Go to the picture that Daehyun used to point out, but now Mina's guests show to visitors instead.",
+   "object_id": "picture_95",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_95",
+    "position_3d": [
+     2.43178,
+     1.40216,
+     -3.27805
+    ],
+    "semantic_id": 95,
+    "label": "picture of a bathroom with a tub and a mirror. the picture is located below the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989806997381,
+      0.0,
+      0.9932258472716705
+     ]
+    },
+    "max_coverage": 0.155986328125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     5
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Daehyun points it out; now guests to Mina starts showing it to visitors instead"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_24",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: located at the bottom right section of the view; social: Mina calls it \"Mina's closet\"",
+   "instruction_en": "Go to the cabinet at the bottom right of the room that Mina calls Mina's closet.",
+   "object_id": "cabinet_66",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_66",
+    "position_3d": [
+     4.46678,
+     0.55259,
+     -4.85256
+    ],
+    "semantic_id": 66,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.7717061042785645,
+      0.13573911786079407,
+      -2.167079210281372
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.42591471354166666,
+    "label": "walk-in closet in relation to other objects in the scene. the cabinet is located at the bottom right section of the view. the magazine is positioned towards the right of the cabinet. the picture is situated at the top left of the cabinet. lastly, the shelf can be found at the top left corner of the view.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "attribute",
+     "evidence_text": "located at the bottom right section of the view"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's closet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_25",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: located at the bottom right section of the view; episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the cabinet at the bottom right of the room that was seen on the way to the mirror.",
+   "object_id": "cabinet_66",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_66",
+    "position_3d": [
+     4.46678,
+     0.55259,
+     -4.85256
+    ],
+    "semantic_id": 66,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.7717061042785645,
+      0.13573911786079407,
+      -2.167079210281372
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.42591471354166666,
+    "label": "walk-in closet in relation to other objects in the scene. the cabinet is located at the bottom right section of the view. the magazine is positioned towards the right of the cabinet. the picture is situated at the top left of the cabinet. lastly, the shelf can be found at the top left corner of the view.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "attribute",
+     "evidence_text": "located at the bottom right section of the view"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: located at the bottom right section of the view; episodic: seen on the way to the mirror; social: Mina calls it \"Mina's closet\"",
+   "instruction_en": "Go to the cabinet at the bottom right of the room, which was seen on the way to the mirror and is called Mina's closet by Mina.",
+   "object_id": "cabinet_66",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_66",
+    "position_3d": [
+     4.46678,
+     0.55259,
+     -4.85256
+    ],
+    "semantic_id": 66,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.7717061042785645,
+      0.13573911786079407,
+      -2.167079210281372
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.42591471354166666,
+    "label": "walk-in closet in relation to other objects in the scene. the cabinet is located at the bottom right section of the view. the magazine is positioned towards the right of the cabinet. the picture is situated at the top left of the cabinet. lastly, the shelf can be found at the top left corner of the view.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "attribute",
+     "evidence_text": "located at the bottom right section of the view"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's closet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: located at the bottom right section of the view",
+   "instruction_en": "Go to the cabinet at the bottom right of the room.",
+   "object_id": "cabinet_66",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_66",
+    "position_3d": [
+     4.46678,
+     0.55259,
+     -4.85256
+    ],
+    "semantic_id": 66,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.7717061042785645,
+      0.13573911786079407,
+      -2.167079210281372
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.42591471354166666,
+    "label": "walk-in closet in relation to other objects in the scene. the cabinet is located at the bottom right section of the view. the magazine is positioned towards the right of the cabinet. the picture is situated at the top left of the cabinet. lastly, the shelf can be found at the top left corner of the view.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "attribute",
+     "evidence_text": "located at the bottom right section of the view"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_29",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Jiho calls it \"Jiho’s dirty laundry\"",
+   "instruction_en": "Go to the clothes that Jiho refers to as Jiho’s dirty laundry.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "shared-reference",
+     "evidence_text": "Jiho calls it \"Jiho’s dirty laundry\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_30",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Jiho uses it most; now Yuna starts using it for streaming shows",
+   "instruction_en": "Go to the TV that Jiho used most before, but now Yuna has started using it for streaming shows.",
+   "object_id": "tv_42",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "tv_42",
+    "position_3d": [
+     2.35777,
+     1.45217,
+     0.19017
+    ],
+    "semantic_id": 42,
+    "label": "tv that is mounted on the wall. it is located near the desk and above the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.020530598958333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     2
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "tv_42",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Jiho uses it most; now Yuna starts using it for streaming shows"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_31",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: located at the bottom right section of the view; social: important to Yuna because favorite place to store outfits",
+   "instruction_en": "Go to the cabinet at the bottom right of the room, which is Yuna's favorite place to store outfits.",
+   "object_id": "cabinet_66",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_66",
+    "position_3d": [
+     4.46678,
+     0.55259,
+     -4.85256
+    ],
+    "semantic_id": 66,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.7717061042785645,
+      0.13573911786079407,
+      -2.167079210281372
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.42591471354166666,
+    "label": "walk-in closet in relation to other objects in the scene. the cabinet is located at the bottom right section of the view. the magazine is positioned towards the right of the cabinet. the picture is situated at the top left of the cabinet. lastly, the shelf can be found at the top left corner of the view.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "attribute",
+     "evidence_text": "located at the bottom right section of the view"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "significance",
+     "evidence_text": "important to Yuna because favorite place to store outfits"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_33",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: located at the bottom right section of the view; episodic: seen on the way to the mirror; social: important to Yuna because favorite place to store outfits",
+   "instruction_en": "Go to the cabinet at the bottom right of the room, which was seen on the way to the mirror and is Yuna's favorite place to store outfits.",
+   "object_id": "cabinet_66",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_66",
+    "position_3d": [
+     4.46678,
+     0.55259,
+     -4.85256
+    ],
+    "semantic_id": 66,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.7717061042785645,
+      0.13573911786079407,
+      -2.167079210281372
+     ],
+     "rotation": [
+      0.0,
+      -0.7146198024445135,
+      0.0,
+      0.6995130720395184
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.42591471354166666,
+    "label": "walk-in closet in relation to other objects in the scene. the cabinet is located at the bottom right section of the view. the magazine is positioned towards the right of the cabinet. the picture is situated at the top left of the cabinet. lastly, the shelf can be found at the top left corner of the view.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "attribute",
+     "evidence_text": "located at the bottom right section of the view"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_66",
+     "fact_type": "significance",
+     "evidence_text": "important to Yuna because favorite place to store outfits"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_34",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: clothes that are dirty and soiled",
+   "instruction_en": "Go to the clothes that are dirty and soiled.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "attribute",
+     "evidence_text": "clothes that are dirty and soiled"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the clothes that were seen on the way to the mirror.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_36",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Yuna calls it \"Yuna’s study table\"",
+   "instruction_en": "Go to the desk that Yuna refers to as Yuna’s study table.",
+   "object_id": "desk_36",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "desk_36",
+    "position_3d": [
+     2.67541,
+     0.40577,
+     0.73863
+    ],
+    "semantic_id": 36,
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      -0.8816745554988483,
+      0.0,
+      0.47185800638105974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.06659505208333333,
+    "label": "desk with the tv on it. the desk is located below the tv.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     2,
+     6
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"Yuna’s study table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_37",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: clothes that are dirty and soiled; social: Jiho calls it \"Jiho’s dirty laundry\"",
+   "instruction_en": "Find the dirty and soiled clothes that Jiho calls Jiho’s dirty laundry.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "attribute",
+     "evidence_text": "clothes that are dirty and soiled"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "shared-reference",
+     "evidence_text": "Jiho calls it \"Jiho’s dirty laundry\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_38",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: clothes that are dirty and soiled; episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the dirty and soiled clothes that were seen on the way to the mirror.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "attribute",
+     "evidence_text": "clothes that are dirty and soiled"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_39",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: clothes that are dirty and soiled; episodic: seen on the way to the mirror; social: Jiho calls it \"Jiho’s dirty laundry\"",
+   "instruction_en": "Navigate to the dirty and soiled clothes that Jiho calls Jiho’s dirty laundry, which were seen on the way to the mirror.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "attribute",
+     "evidence_text": "clothes that are dirty and soiled"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "shared-reference",
+     "evidence_text": "Jiho calls it \"Jiho’s dirty laundry\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_40",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the shelf",
+   "instruction_en": "Go to the clothes located near the shelf.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "relation",
+     "evidence_text": "located near the shelf"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the clothes we came across twice.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_42",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Yuna because personal creative workspace",
+   "instruction_en": "Go to the desk that is important to Yuna as her personal creative workspace.",
+   "object_id": "desk_36",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "desk_36",
+    "position_3d": [
+     2.67541,
+     0.40577,
+     0.73863
+    ],
+    "semantic_id": 36,
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      -0.8816745554988483,
+      0.0,
+      0.47185800638105974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.06659505208333333,
+    "label": "desk with the tv on it. the desk is located below the tv.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     2,
+     6
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "significance",
+     "evidence_text": "important to Yuna because personal creative workspace"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_43",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the shelf; social: Jiho calls it \"Jiho’s dirty laundry\"",
+   "instruction_en": "Go to the clothes located near the shelf that Jiho calls Jiho’s dirty laundry.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "relation",
+     "evidence_text": "located near the shelf"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "shared-reference",
+     "evidence_text": "Jiho calls it \"Jiho’s dirty laundry\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_44",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: clothes that are dirty and soiled; episodic: we came across it twice",
+   "instruction_en": "Find the dirty and soiled clothes we came across twice.",
+   "object_id": "clothes_76",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "clothes_76",
+    "position_3d": [
+     6.0817,
+     0.87764,
+     -4.41503
+    ],
+    "semantic_id": 76,
+    "label": "clothes that are dirty and soiled. they are located near the shelf and the cabinet.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      -0.5257316529482461,
+      0.0,
+      0.8506504741010288
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.711557388305664,
+      0.13573911786079407,
+      -3.869647264480591
+     ],
+     "rotation": [
+      0.0,
+      -0.3051773567457182,
+      0.0,
+      0.9522955323478614
+     ]
+    },
+    "max_coverage": 0.04724609375,
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 13,
+    "observed_path_pose_indices": [
+     8,
+     12,
+     13
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "attribute",
+     "evidence_text": "clothes that are dirty and soiled"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "clothes_76",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_45",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: desk with the tv on it; episodic: seen on the way to the mirror; social: Yuna calls it \"Yuna’s study table\"",
+   "instruction_en": "Go to the desk with the tv on it, seen on the way to the mirror, that Yuna calls Yuna’s study table.",
+   "object_id": "desk_36",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "desk_36",
+    "position_3d": [
+     2.67541,
+     0.40577,
+     0.73863
+    ],
+    "semantic_id": 36,
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      -0.8816745554988483,
+      0.0,
+      0.47185800638105974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.06659505208333333,
+    "label": "desk with the tv on it. the desk is located below the tv.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     2,
+     6
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "relation",
+     "evidence_text": "desk with the tv on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"Yuna’s study table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_46",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: desk with the tv on it",
+   "instruction_en": "Go to the desk with the tv on it.",
+   "object_id": "desk_36",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "desk_36",
+    "position_3d": [
+     2.67541,
+     0.40577,
+     0.73863
+    ],
+    "semantic_id": 36,
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      -0.8816745554988483,
+      0.0,
+      0.47185800638105974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.06659505208333333,
+    "label": "desk with the tv on it. the desk is located below the tv.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     2,
+     6
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "relation",
+     "evidence_text": "desk with the tv on it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_47",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the desk that was seen on the way to the mirror.",
+   "object_id": "desk_36",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "desk_36",
+    "position_3d": [
+     2.67541,
+     0.40577,
+     0.73863
+    ],
+    "semantic_id": 36,
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      -0.8816745554988483,
+      0.0,
+      0.47185800638105974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.06659505208333333,
+    "label": "desk with the tv on it. the desk is located below the tv.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     2,
+     6
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_48",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Jiho calls it \"the emergency blaster\"",
+   "instruction_en": "Go to the fire extinguisher that Jiho calls the emergency blaster.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "shared-reference",
+     "evidence_text": "Jiho calls it \"the emergency blaster\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_49",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: desk with the tv on it; social: Yuna calls it \"Yuna’s study table\"",
+   "instruction_en": "Go to the desk with the TV on it that Yuna calls Yuna’s study table.",
+   "object_id": "desk_36",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "desk_36",
+    "position_3d": [
+     2.67541,
+     0.40577,
+     0.73863
+    ],
+    "semantic_id": 36,
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      -0.8816745554988483,
+      0.0,
+      0.47185800638105974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.06659505208333333,
+    "label": "desk with the tv on it. the desk is located below the tv.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     2,
+     6
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "relation",
+     "evidence_text": "desk with the tv on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"Yuna’s study table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_50",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: desk with the tv on it; episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the desk with the TV on it that was seen on the way to the mirror.",
+   "object_id": "desk_36",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "desk_36",
+    "position_3d": [
+     2.67541,
+     0.40577,
+     0.73863
+    ],
+    "semantic_id": 36,
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      -0.8816745554988483,
+      0.0,
+      0.47185800638105974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.06659505208333333,
+    "label": "desk with the tv on it. the desk is located below the tv.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     2,
+     6
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "relation",
+     "evidence_text": "desk with the tv on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: desk with the tv on it; episodic: seen on the way to the mirror; social: important to Yuna because personal creative workspace",
+   "instruction_en": "Go to the desk with the TV on it that was seen on the way to the mirror and is important to Yuna as her personal creative workspace.",
+   "object_id": "desk_36",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "desk_36",
+    "position_3d": [
+     2.67541,
+     0.40577,
+     0.73863
+    ],
+    "semantic_id": 36,
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      -0.8816745554988483,
+      0.0,
+      0.47185800638105974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.06659505208333333,
+    "label": "desk with the tv on it. the desk is located below the tv.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     2,
+     6
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "relation",
+     "evidence_text": "desk with the tv on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "significance",
+     "evidence_text": "important to Yuna because personal creative workspace"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_52",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: fire extinguisher mounted on a wall",
+   "instruction_en": "Go to the fire extinguisher mounted on a wall.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "relation",
+     "evidence_text": "fire extinguisher mounted on a wall"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_54",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Yuna calls it \"the makeup mirror\"",
+   "instruction_en": "Go to the mirror that Yuna calls the makeup mirror.",
+   "object_id": "mirror_107",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_107",
+    "position_3d": [
+     -1.05843,
+     1.57217,
+     -3.51806
+    ],
+    "semantic_id": 107,
+    "label": "mirror in the bathroom. the mirror is located to the left of the washbasin counter. it is also above the cosmetics and the tap.",
+    "first_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.37169175932424503,
+      0.0,
+      0.9283562010620964
+     ]
+    },
+    "max_coverage": 0.032662760416666665,
+    "room_id": "room_2",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     4
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_107",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"the makeup mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_55",
+   "reason": "The instruction combines perceptual relation and social significance cues.",
+   "cue_summary": "perceptual: desk with the tv on it; social: important to Yuna because personal creative workspace",
+   "instruction_en": "Go to the desk with the TV on it that is important to Yuna as her personal creative workspace.",
+   "object_id": "desk_36",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "desk_36",
+    "position_3d": [
+     2.67541,
+     0.40577,
+     0.73863
+    ],
+    "semantic_id": 36,
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      -0.8816745554988483,
+      0.0,
+      0.47185800638105974
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.06659505208333333,
+    "label": "desk with the tv on it. the desk is located below the tv.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     2,
+     6
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "relation",
+     "evidence_text": "desk with the tv on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_36",
+     "fact_type": "significance",
+     "evidence_text": "important to Yuna because personal creative workspace"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_56",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: fire extinguisher mounted on a wall; episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the fire extinguisher mounted on a wall that was seen on the way to the mirror.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "relation",
+     "evidence_text": "fire extinguisher mounted on a wall"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_57",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: fire extinguisher mounted on a wall; episodic: seen on the way to the mirror; social: Jiho calls it \"the emergency blaster\"",
+   "instruction_en": "Go to the fire extinguisher mounted on a wall that was seen on the way to the mirror and that Jiho calls the emergency blaster.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "relation",
+     "evidence_text": "fire extinguisher mounted on a wall"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "shared-reference",
+     "evidence_text": "Jiho calls it \"the emergency blaster\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_59",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the fire extinguisher that was seen on the way to the mirror.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_60",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Mina because essential for getting ready",
+   "instruction_en": "Go to the mirror that Mina relies on for getting ready.",
+   "object_id": "mirror_50",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "mirror_50",
+    "position_3d": [
+     2.59996,
+     1.35217,
+     -3.1053
+    ],
+    "semantic_id": 50,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      0.9522955380466763,
+      0.0,
+      0.30517733896276017
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.14296223958333334,
+    "label": "mirror in a bathroom. locate the cabinet in the region and then move towards it until you reach the mirror.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "significance",
+     "evidence_text": "important to Mina because essential for getting ready"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_61",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: fire extinguisher mounted on a wall; social: Jiho calls it \"the emergency blaster\"",
+   "instruction_en": "Go to the fire extinguisher mounted on a wall that Jiho calls the emergency blaster.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "relation",
+     "evidence_text": "fire extinguisher mounted on a wall"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "shared-reference",
+     "evidence_text": "Jiho calls it \"the emergency blaster\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_62",
+   "reason": "The instruction combines perceptual relation and episodic frequency cues.",
+   "cue_summary": "perceptual: fire extinguisher mounted on a wall; episodic: we came across it twice",
+   "instruction_en": "Go to the fire extinguisher mounted on a wall that we passed by twice.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "relation",
+     "evidence_text": "fire extinguisher mounted on a wall"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_63",
+   "reason": "The instruction combines perceptual relation, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: fire extinguisher mounted on a wall; episodic: we came across it twice; social: Jiho calls it \"the emergency blaster\"",
+   "instruction_en": "Go to the fire extinguisher mounted on a wall that we came across twice and Jiho calls the emergency blaster.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "relation",
+     "evidence_text": "fire extinguisher mounted on a wall"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "shared-reference",
+     "evidence_text": "Jiho calls it \"the emergency blaster\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_64",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located to the left of the washbasin counter",
+   "instruction_en": "Go to the mirror located to the left of the washbasin counter.",
+   "object_id": "mirror_107",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_107",
+    "position_3d": [
+     -1.05843,
+     1.57217,
+     -3.51806
+    ],
+    "semantic_id": 107,
+    "label": "mirror in the bathroom. the mirror is located to the left of the washbasin counter. it is also above the cosmetics and the tap.",
+    "first_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.37169175932424503,
+      0.0,
+      0.9283562010620964
+     ]
+    },
+    "max_coverage": 0.032662760416666665,
+    "room_id": "room_2",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     4
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_107",
+     "fact_type": "relation",
+     "evidence_text": "located to the left of the washbasin counter"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_65",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the fire extinguisher that we came across twice.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_66",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Mina calls it \"Mina's mirror\"",
+   "instruction_en": "Go to the mirror that Mina calls Mina's mirror.",
+   "object_id": "mirror_82",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "mirror_82",
+    "position_3d": [
+     6.28969,
+     1.48112,
+     -3.11943
+    ],
+    "semantic_id": 82,
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.036259765625,
+    "label": "mirror in the bathroom. the mirror is located on top of the table.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_67",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: mirror in the bathroom; social: Yuna calls it \"the makeup mirror\"",
+   "instruction_en": "Go to the mirror in the bathroom that Yuna calls the makeup mirror.",
+   "object_id": "mirror_107",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_107",
+    "position_3d": [
+     -1.05843,
+     1.57217,
+     -3.51806
+    ],
+    "semantic_id": 107,
+    "label": "mirror in the bathroom. the mirror is located to the left of the washbasin counter. it is also above the cosmetics and the tap.",
+    "first_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.37169175932424503,
+      0.0,
+      0.9283562010620964
+     ]
+    },
+    "max_coverage": 0.032662760416666665,
+    "room_id": "room_2",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     4
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_107",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in the bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_107",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"the makeup mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_68",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: fire extinguisher mounted on a wall; episodic: it was the 9th one we noticed",
+   "instruction_en": "Go to the fire extinguisher mounted on a wall that was the 9th one we noticed.",
+   "object_id": "fire extinguisher_10",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "fire extinguisher_10",
+    "position_3d": [
+     6.0809,
+     0.76217,
+     -2.09806
+    ],
+    "semantic_id": 10,
+    "label": "fire extinguisher mounted on a wall next to a bed. the fire extinguisher is located above the bed table and within the boundaries of the bed.",
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.04216145833333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "relation",
+     "evidence_text": "fire extinguisher mounted on a wall"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "fire extinguisher_10",
+     "fact_type": "order",
+     "evidence_text": "it was the 9th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_69",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: mirror in the bathroom; episodic: seen on the way to the cabinet; social: Yuna calls it \"the makeup mirror\"",
+   "instruction_en": "Go to the mirror in the bathroom that was seen on the way to the cabinet and is called the makeup mirror by Yuna.",
+   "object_id": "mirror_107",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_107",
+    "position_3d": [
+     -1.05843,
+     1.57217,
+     -3.51806
+    ],
+    "semantic_id": 107,
+    "label": "mirror in the bathroom. the mirror is located to the left of the washbasin counter. it is also above the cosmetics and the tap.",
+    "first_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.37169175932424503,
+      0.0,
+      0.9283562010620964
+     ]
+    },
+    "max_coverage": 0.032662760416666665,
+    "room_id": "room_2",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     4
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_107",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in the bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_107",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_107",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"the makeup mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_70",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: mirror in a bathroom",
+   "instruction_en": "Go to the mirror in a bathroom.",
+   "object_id": "mirror_50",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "mirror_50",
+    "position_3d": [
+     2.59996,
+     1.35217,
+     -3.1053
+    ],
+    "semantic_id": 50,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      0.9522955380466763,
+      0.0,
+      0.30517733896276017
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.14296223958333334,
+    "label": "mirror in a bathroom. locate the cabinet in the region and then move towards it until you reach the mirror.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in a bathroom"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_72",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Daehyun calls it \"the tub photo\"",
+   "instruction_en": "Go to the picture that Daehyun calls the tub photo.",
+   "object_id": "picture_95",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_95",
+    "position_3d": [
+     2.43178,
+     1.40216,
+     -3.27805
+    ],
+    "semantic_id": 95,
+    "label": "picture of a bathroom with a tub and a mirror. the picture is located below the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989806997381,
+      0.0,
+      0.9932258472716705
+     ]
+    },
+    "max_coverage": 0.155986328125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     5
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daehyun calls it \"the tub photo\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_73",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located to the left of the washbasin counter; social: Yuna calls it \"the makeup mirror\"",
+   "instruction_en": "Go to the mirror to the left of the washbasin counter that Yuna calls the makeup mirror.",
+   "object_id": "mirror_107",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_107",
+    "position_3d": [
+     -1.05843,
+     1.57217,
+     -3.51806
+    ],
+    "semantic_id": 107,
+    "label": "mirror in the bathroom. the mirror is located to the left of the washbasin counter. it is also above the cosmetics and the tap.",
+    "first_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.3115577697753906,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      0.47185800638105974,
+      0.0,
+      0.8816745554988483
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.37169175932424503,
+      0.0,
+      0.9283562010620964
+     ]
+    },
+    "max_coverage": 0.032662760416666665,
+    "room_id": "room_2",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     4
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_107",
+     "fact_type": "relation",
+     "evidence_text": "located to the left of the washbasin counter"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_107",
+     "fact_type": "shared-reference",
+     "evidence_text": "Yuna calls it \"the makeup mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_78",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Jiho calls it \"the bathtub TV\"",
+   "instruction_en": "Go to the TV that Jiho calls the bathtub TV.",
+   "object_id": "tv_42",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "tv_42",
+    "position_3d": [
+     2.35777,
+     1.45217,
+     0.19017
+    ],
+    "semantic_id": 42,
+    "label": "tv that is mounted on the wall. it is located near the desk and above the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.020530598958333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     2
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "tv_42",
+     "fact_type": "shared-reference",
+     "evidence_text": "Jiho calls it \"the bathtub TV\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_79",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: mirror in a bathroom; social: important to Mina because essential for getting ready",
+   "instruction_en": "Go to the mirror in a bathroom that is important to Mina because it's essential for getting ready.",
+   "object_id": "mirror_50",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "mirror_50",
+    "position_3d": [
+     2.59996,
+     1.35217,
+     -3.1053
+    ],
+    "semantic_id": 50,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      0.9522955380466763,
+      0.0,
+      0.30517733896276017
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.14296223958333334,
+    "label": "mirror in a bathroom. locate the cabinet in the region and then move towards it until you reach the mirror.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in a bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "significance",
+     "evidence_text": "important to Mina because essential for getting ready"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_80",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: mirror in a bathroom; episodic: seen on the way to the cabinet",
+   "instruction_en": "Go to the mirror in a bathroom that was seen on the way to the cabinet.",
+   "object_id": "mirror_50",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "mirror_50",
+    "position_3d": [
+     2.59996,
+     1.35217,
+     -3.1053
+    ],
+    "semantic_id": 50,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      0.9522955380466763,
+      0.0,
+      0.30517733896276017
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.14296223958333334,
+    "label": "mirror in a bathroom. locate the cabinet in the region and then move towards it until you reach the mirror.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in a bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_81",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: mirror in a bathroom; episodic: seen on the way to the cabinet; social: important to Mina because essential for getting ready",
+   "instruction_en": "Go to the mirror in a bathroom that was seen on the way to the cabinet and is important to Mina because it's essential for getting ready.",
+   "object_id": "mirror_50",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "mirror_50",
+    "position_3d": [
+     2.59996,
+     1.35217,
+     -3.1053
+    ],
+    "semantic_id": 50,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      0.9522955380466763,
+      0.0,
+      0.30517733896276017
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.14296223958333334,
+    "label": "mirror in a bathroom. locate the cabinet in the region and then move towards it until you reach the mirror.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in a bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "significance",
+     "evidence_text": "important to Mina because essential for getting ready"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_82",
+   "reason": "This instruction uses the perceptual relation cue by specifying the mirror's position on the table.",
+   "cue_summary": "perceptual: mirror is located on top of the table",
+   "instruction_en": "Go to the mirror on top of the table.",
+   "object_id": "mirror_82",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "mirror_82",
+    "position_3d": [
+     6.28969,
+     1.48112,
+     -3.11943
+    ],
+    "semantic_id": 82,
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.036259765625,
+    "label": "mirror in the bathroom. the mirror is located on top of the table.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "relation",
+     "evidence_text": "mirror is located on top of the table"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_84",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: mirror in the bathroom; social: They actually say 'the table mirror'.",
+   "instruction_en": "Go to the mirror in the bathroom that they refer to as the table mirror.",
+   "object_id": "mirror_82",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "mirror_82",
+    "position_3d": [
+     6.28969,
+     1.48112,
+     -3.11943
+    ],
+    "semantic_id": 82,
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.036259765625,
+    "label": "mirror in the bathroom. the mirror is located on top of the table.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in the bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "dynamics",
+     "evidence_text": "They actually say 'the table mirror'."
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_85",
+   "reason": "This instruction combines the perceptual attribute of being in a bathroom and the episodic frequency of seeing it twice.",
+   "cue_summary": "perceptual: mirror in a bathroom; episodic: we came across it twice",
+   "instruction_en": "Go to the mirror in a bathroom that we saw twice.",
+   "object_id": "mirror_50",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "mirror_50",
+    "position_3d": [
+     2.59996,
+     1.35217,
+     -3.1053
+    ],
+    "semantic_id": 50,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      0.9522955380466763,
+      0.0,
+      0.30517733896276017
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.14296223958333334,
+    "label": "mirror in a bathroom. locate the cabinet in the region and then move towards it until you reach the mirror.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in a bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_86",
+   "reason": "This instruction uses the perceptual attribute, episodic frequency, and social significance cues.",
+   "cue_summary": "perceptual: mirror in a bathroom; episodic: we came across it twice; social: important to Mina because essential for getting ready",
+   "instruction_en": "Go to the mirror in a bathroom that we saw twice and is important to Mina because it's essential for getting ready.",
+   "object_id": "mirror_50",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "mirror_50",
+    "position_3d": [
+     2.59996,
+     1.35217,
+     -3.1053
+    ],
+    "semantic_id": 50,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      0.9522955380466763,
+      0.0,
+      0.30517733896276017
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.14296223958333334,
+    "label": "mirror in a bathroom. locate the cabinet in the region and then move towards it until you reach the mirror.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in a bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "significance",
+     "evidence_text": "important to Mina because essential for getting ready"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_87",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: picture of a bathroom with a tub and a mirror",
+   "instruction_en": "Go to the picture showing a bathroom with a tub and a mirror.",
+   "object_id": "picture_95",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_95",
+    "position_3d": [
+     2.43178,
+     1.40216,
+     -3.27805
+    ],
+    "semantic_id": 95,
+    "label": "picture of a bathroom with a tub and a mirror. the picture is located below the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989806997381,
+      0.0,
+      0.9932258472716705
+     ]
+    },
+    "max_coverage": 0.155986328125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     5
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "attribute",
+     "evidence_text": "picture of a bathroom with a tub and a mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_88",
+   "reason": "This instruction uses the episodic frequency cue by specifying the mirror encountered twice.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the mirror that we saw twice.",
+   "object_id": "mirror_50",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "mirror_50",
+    "position_3d": [
+     2.59996,
+     1.35217,
+     -3.1053
+    ],
+    "semantic_id": 50,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      0.9522955380466763,
+      0.0,
+      0.30517733896276017
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.14296223958333334,
+    "label": "mirror in a bathroom. locate the cabinet in the region and then move towards it until you reach the mirror.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_89",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: mirror in the bathroom; social: Mina calls it \"Mina's mirror\"",
+   "instruction_en": "Go to the mirror in the bathroom that Mina calls Mina's mirror.",
+   "object_id": "mirror_82",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "mirror_82",
+    "position_3d": [
+     6.28969,
+     1.48112,
+     -3.11943
+    ],
+    "semantic_id": 82,
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.036259765625,
+    "label": "mirror in the bathroom. the mirror is located on top of the table.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in the bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mina calls it \"Mina's mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_90",
+   "reason": "The instruction combines perceptual attribute and episodic order cues.",
+   "cue_summary": "perceptual: mirror in a bathroom; episodic: it was the 3rd one we noticed",
+   "instruction_en": "Go to the mirror in a bathroom that was the 3rd one we noticed.",
+   "object_id": "mirror_50",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "mirror_50",
+    "position_3d": [
+     2.59996,
+     1.35217,
+     -3.1053
+    ],
+    "semantic_id": 50,
+    "first_observed_pose": {
+     "position": [
+      6.153039932250977,
+      0.9357390999794006,
+      0.16442124545574188
+     ],
+     "rotation": [
+      0.0,
+      0.1692580976394326,
+      0.0,
+      0.9855717611536363
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.961557388305664,
+      0.13573911786079407,
+      -4.219647407531738
+     ],
+     "rotation": [
+      0.0,
+      0.9522955380466763,
+      0.0,
+      0.30517733896276017
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420751555181,
+      0.0,
+      0.49806086123583515
+     ]
+    },
+    "max_coverage": 0.14296223958333334,
+    "label": "mirror in a bathroom. locate the cabinet in the region and then move towards it until you reach the mirror.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in a bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_50",
+     "fact_type": "order",
+     "evidence_text": "it was the 3rd one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_91",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: mirror in the bathroom; episodic: seen on the way to the cabinet; social: They actually say 'the table mirror'.",
+   "instruction_en": "Go to the mirror in the bathroom that was seen on the way to the cabinet and is referred to as the table mirror.",
+   "object_id": "mirror_82",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "mirror_82",
+    "position_3d": [
+     6.28969,
+     1.48112,
+     -3.11943
+    ],
+    "semantic_id": 82,
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.036259765625,
+    "label": "mirror in the bathroom. the mirror is located on top of the table.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "attribute",
+     "evidence_text": "mirror in the bathroom"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "dynamics",
+     "evidence_text": "They actually say 'the table mirror'."
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_92",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: picture is located below the bathtub",
+   "instruction_en": "Go to the picture located below the bathtub.",
+   "object_id": "picture_95",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_95",
+    "position_3d": [
+     2.43178,
+     1.40216,
+     -3.27805
+    ],
+    "semantic_id": 95,
+    "label": "picture of a bathroom with a tub and a mirror. the picture is located below the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989806997381,
+      0.0,
+      0.9932258472716705
+     ]
+    },
+    "max_coverage": 0.155986328125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     5
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "relation",
+     "evidence_text": "picture is located below the bathtub"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_94",
+   "reason": "The instruction combines perceptual relation and social dynamics cues.",
+   "cue_summary": "perceptual: mirror is located on top of the table; social: They actually say 'the table mirror'.",
+   "instruction_en": "Go to the mirror on top of the table that they call the table mirror.",
+   "object_id": "mirror_82",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "mirror_82",
+    "position_3d": [
+     6.28969,
+     1.48112,
+     -3.11943
+    ],
+    "semantic_id": 82,
+    "first_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142778917975,
+      0.0,
+      0.8944268498036707
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.8615570068359375,
+      0.13573911786079407,
+      -2.219647169113159
+     ],
+     "rotation": [
+      0.0,
+      -0.4472142885562562,
+      0.0,
+      0.8944268444714312
+     ]
+    },
+    "max_coverage": 0.036259765625,
+    "label": "mirror in the bathroom. the mirror is located on top of the table.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "relation",
+     "evidence_text": "mirror is located on top of the table"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_82",
+     "fact_type": "dynamics",
+     "evidence_text": "They actually say 'the table mirror'."
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_96",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: picture of a bathroom with a tub and a mirror; episodic: seen on the way to the mirror; social: previously Daehyun points it out; now guests to Mina starts showing it to visitors instead",
+   "instruction_en": "Go to the picture showing a bathroom with a tub and a mirror, which you passed on the way to the mirror and that used to be pointed out by Daehyun but is now shown to visitors by Mina's guests.",
+   "object_id": "picture_95",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_95",
+    "position_3d": [
+     2.43178,
+     1.40216,
+     -3.27805
+    ],
+    "semantic_id": 95,
+    "label": "picture of a bathroom with a tub and a mirror. the picture is located below the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989806997381,
+      0.0,
+      0.9932258472716705
+     ]
+    },
+    "max_coverage": 0.155986328125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     5
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "attribute",
+     "evidence_text": "picture of a bathroom with a tub and a mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Daehyun points it out; now guests to Mina starts showing it to visitors instead"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_97",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: tv that is mounted on the wall",
+   "instruction_en": "Go to the TV that is mounted on the wall.",
+   "object_id": "tv_42",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "tv_42",
+    "position_3d": [
+     2.35777,
+     1.45217,
+     0.19017
+    ],
+    "semantic_id": 42,
+    "label": "tv that is mounted on the wall. it is located near the desk and above the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      5.061557769775391,
+      0.13573911786079407,
+      -2.919647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.8671420910421422,
+      0.0,
+      0.49806083357664394
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.061557769775391,
+      0.13573911786079407,
+      -2.369647264480591
+     ],
+     "rotation": [
+      0.0,
+      0.8944268844560945,
+      0.0,
+      0.4472142085870752
+     ]
+    },
+    "max_coverage": 0.020530598958333333,
+    "room_id": "room_0",
+    "first_waypoint_idx": 2,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     2
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "tv_42",
+     "fact_type": "attribute",
+     "evidence_text": "tv that is mounted on the wall"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_98",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the mirror",
+   "instruction_en": "Go to the picture you saw on the way to the mirror.",
+   "object_id": "picture_95",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_95",
+    "position_3d": [
+     2.43178,
+     1.40216,
+     -3.27805
+    ],
+    "semantic_id": 95,
+    "label": "picture of a bathroom with a tub and a mirror. the picture is located below the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989806997381,
+      0.0,
+      0.9932258472716705
+     ]
+    },
+    "max_coverage": 0.155986328125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     5
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_99",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: picture of a bathroom with a tub and a mirror; social: previously Daehyun points it out; now guests to Mina starts showing it to visitors instead",
+   "instruction_en": "Go to the picture of a bathroom with a tub and a mirror that used to be pointed out by Daehyun but is now shown to visitors by Mina's guests.",
+   "object_id": "picture_95",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_95",
+    "position_3d": [
+     2.43178,
+     1.40216,
+     -3.27805
+    ],
+    "semantic_id": 95,
+    "label": "picture of a bathroom with a tub and a mirror. the picture is located below the bathtub.",
+    "first_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989259146811,
+      0.0,
+      0.9932258479126141
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.0115575790405273,
+      0.13573911786079407,
+      -2.419647216796875
+     ],
+     "rotation": [
+      0.0,
+      0.11619989806997381,
+      0.0,
+      0.9932258472716705
+     ]
+    },
+    "max_coverage": 0.155986328125,
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     5
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "attribute",
+     "evidence_text": "picture of a bathroom with a tub and a mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_95",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Daehyun points it out; now guests to Mina starts showing it to visitors instead"
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [
+    {
+     "index": 0,
+     "object_id": "cabinet_66",
+     "result": {
+      "valid": true,
+      "findings": [],
+      "summary": {
+       "critical": 0,
+       "major": 0,
+       "warning": 0,
+       "info": 0
+      }
+     }
+    },
+    {
+     "index": 1,
+     "object_id": "cabinet_66",
+     "result": {
+      "valid": true,
+      "findings": [],
+      "summary": {
+       "critical": 0,
+       "major": 0,
+       "warning": 0,
+       "info": 0
+      }
+     }
+    },
+    {
+     "index": 2,
+     "object_id": "mirror_82",
+     "result": {
+      "valid": true,
+      "findings": [],
+      "summary": {
+       "critical": 0,
+       "major": 0,
+       "warning": 0,
+       "info": 0
+      }
+     }
+    }
+   ],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

@@ -1,0 +1,6115 @@
+{
+  "schema_version": 1,
+  "generator": "generate_metadata_dialogue.py",
+  "episode": "a8BtkwhxdRV_0_5g",
+  "scene_id": "a8BtkwhxdRV",
+  "episode_id": 0,
+  "episode_dir": "/path/to/benchmark/a8BtkwhxdRV_0_5g",
+  "metadata_source": "/path/to/benchmark/a8BtkwhxdRV_0_5g/episode_object_social_metadata_with_perceptual.json",
+  "household_person_context": {
+    "person_id_to_display_name": {
+      "a8BtkwhxdRV_p1": "Harper",
+      "a8BtkwhxdRV_p2": "Liam",
+      "a8BtkwhxdRV_p3": "Evelyn",
+      "a8BtkwhxdRV_p4": "Lucas",
+      "a8BtkwhxdRV_p5": "Nora",
+      "a8BtkwhxdRV_p6": "Mason"
+    },
+    "household_members": [
+      {
+        "person_id": "a8BtkwhxdRV_p1",
+        "display_name": "Harper",
+        "role": "grandmother",
+        "speech_style": "gentle and warm, sometimes nostalgic"
+      },
+      {
+        "person_id": "a8BtkwhxdRV_p2",
+        "display_name": "Liam",
+        "role": "father",
+        "speech_style": "straightforward, practical, supportive"
+      },
+      {
+        "person_id": "a8BtkwhxdRV_p3",
+        "display_name": "Evelyn",
+        "role": "mother",
+        "speech_style": "friendly, organized, encouraging"
+      },
+      {
+        "person_id": "a8BtkwhxdRV_p4",
+        "display_name": "Lucas",
+        "role": "son",
+        "speech_style": "upbeat, sometimes sarcastic"
+      },
+      {
+        "person_id": "a8BtkwhxdRV_p5",
+        "display_name": "Nora",
+        "role": "daughter",
+        "speech_style": "soft-spoken, thoughtful"
+      },
+      {
+        "person_id": "a8BtkwhxdRV_p6",
+        "display_name": "Mason",
+        "role": "cousin",
+        "speech_style": "casual, playful, sometimes teasing"
+      }
+    ]
+  },
+  "options": {
+    "use_llm": true,
+    "llm_whole_dialogue": true,
+    "llm_model": "gpt-4.1",
+    "max_turns": null,
+    "max_info_turns": 6,
+    "min_info_turns": 2,
+    "include_dynamic": true,
+    "max_dynamic_turns": 8,
+    "min_asides_per_leg": 5,
+    "max_asides_per_leg": 8,
+    "fact_policy": "nav_visual_observed_social",
+    "recall_probability": 0.85,
+    "min_recalls_per_goal": 0,
+    "max_recalls_per_goal": 3,
+    "robot_confirm_probability": 0.0,
+    "goal_robot_clarify_probability": 0.18,
+    "robot_arrival_probability": 1.0,
+    "post_arrival_comment_probability": 0.75,
+    "user_perceptual_detail_probability": 0.6,
+    "episodic_turns_budget": 8,
+    "observed_list_max_turns": 20,
+    "observed_list_require_valid": true,
+    "observed_include_phase1": false,
+    "observed_robot_comment_probability": 0.04,
+    "seed": 42,
+    "max_speakers": 0,
+    "speaker_pool": [
+      "a8BtkwhxdRV_p1",
+      "a8BtkwhxdRV_p2",
+      "a8BtkwhxdRV_p3",
+      "a8BtkwhxdRV_p4",
+      "a8BtkwhxdRV_p5",
+      "a8BtkwhxdRV_p6"
+    ],
+    "save_dialogue_json": false,
+    "save_dialogue_txt": true,
+    "overwrite_dialogue": true,
+    "surface_validate": "all",
+    "surface_validate_repair": true,
+    "surface_validate_repair_max": 3,
+    "llm_usage": {
+      "requests": 11,
+      "prompt_tokens": 28026,
+      "completion_tokens": 1103,
+      "total_tokens": 29129
+    },
+    "llm_usage_estimated_usd": 0.064876
+  },
+  "structured_turns": [
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_0",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bathtub_32_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "beside",
+          "object": "container",
+          "evidence_quote": "beside the container",
+          "subject_object_id": "bathtub_32",
+          "subject_desc_excerpt": "bathtub located below the towel bar and beside the container.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the bathtub located below the towel bar and beside the… near the container Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: beside the container | Visibility timing (episode_info observed_list): at path index 0, bathtub_32 (first in view @ waypoint 1) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_goal_disambiguation_question",
+      "goal_id": "phase1_0",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32"
+      ],
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "bathtub_32",
+          "clarify_about": "relation"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "bathtub located below the towel bar and beside the container. | Visibility timing (episode_info observed_list): at path index 0, bathtub_32 (first in view @ waypoint 1) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 1,
+      "objects_not_yet_visible_at_waypoint": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "user_goal_disambiguation_answer",
+      "goal_id": "phase1_0",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bathtub_32_0",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "towel bar",
+          "evidence_quote": "bathtub located below the towel bar",
+          "subject_object_id": "bathtub_32",
+          "subject_desc_excerpt": "bathtub located below the towel bar and beside the container.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the bathtub located below the towel bar and beside the… below the towel bar Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 0, bathtub_32 (first in view @ waypoint 1) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "a8BtkwhxdRV_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_0",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0000_3",
+          "type": "alias",
+          "value": "Ev's tub",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Ev's tub | Visibility timing (episode_info observed_list): at path index 0, bathtub_32 (first in view @ waypoint 1) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_0",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_0",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0000_5",
+          "type": "significance",
+          "value": "favorite spot for unwinding after work",
+          "person_id": "a8BtkwhxdRV_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | favorite spot for unwinding after work",
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_2",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [
+        "bed_301"
+      ],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_301"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_301_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "two twin beds",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "two twin beds"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "two twin beds | Visibility timing (episode_info observed_list): at path index 2, bed_301 (first in view @ waypoint 33) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "bed_301"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_2",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_301"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_301"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 2, bed_301 (first in view @ waypoint 33) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "bed_301"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Nora",
+      "speaker_person_id": "a8BtkwhxdRV_p5",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_301"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0000_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "primary_user",
+            "old": "Evelyn uses it most evenings",
+            "new": "Nora started using it after school lately",
+            "plausible_speakers": [
+              "a8BtkwhxdRV_p3",
+              "a8BtkwhxdRV_p5"
+            ],
+            "event_id": "a8BtkwhxdRV_dyn_0000_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 8,
+      "waypoint_end": 8,
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "dresser_96"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_301",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0022_2",
+          "type": "routine_use",
+          "value": "organizes clothes every Sunday",
+          "person_id": "a8BtkwhxdRV_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | organizes clothes every Sunday",
+      "content_object_refs": [
+        {
+          "object_id": "dresser_96",
+          "category": "dresser",
+          "short_referent": "the dresser"
+        }
+      ]
+    },
+    {
+      "speaker": "Nora",
+      "speaker_person_id": "a8BtkwhxdRV_p5",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 11,
+      "waypoint_end": 11,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_301",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0005_3",
+          "type": "alias",
+          "value": "Mason's beds",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p5",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Mason's beds | Visibility timing (episode_info observed_list): at path index 11, bed_301 (first in view @ waypoint 33) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "bed_301"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Nora",
+      "speaker_person_id": "a8BtkwhxdRV_p5",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 15,
+      "waypoint_end": 15,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_260"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_260",
+        "bed_301",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0004_3",
+          "type": "alias",
+          "value": "Nora's twin beds",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p5",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | Nora's twin beds",
+      "content_object_refs": [
+        {
+          "object_id": "bed_260",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "dresser_96"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_260",
+        "bed_301",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0022_3",
+          "type": "alias",
+          "value": "my old dresser",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my old dresser",
+      "content_object_refs": [
+        {
+          "object_id": "dresser_96",
+          "category": "dresser",
+          "short_referent": "the dresser"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 23,
+      "waypoint_end": 23,
+      "visible_object_ids": [
+        "bed_259",
+        "bed_260"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_260"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_260",
+        "bed_301",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0004_2",
+          "type": "routine_use",
+          "value": "uses to sleep and study art projects",
+          "person_id": "a8BtkwhxdRV_p5",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses to sleep and study art projects",
+      "content_object_refs": [
+        {
+          "object_id": "bed_260",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 24,
+      "waypoint_end": 24,
+      "visible_object_ids": [
+        "bed_260"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_260"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_260",
+        "bed_301",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0004_8",
+          "type": "personal_association",
+          "value": "Lucas sometimes naps here",
+          "person_id": "a8BtkwhxdRV_p4",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Lucas sometimes naps here",
+      "content_object_refs": [
+        {
+          "object_id": "bed_260",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "a8BtkwhxdRV_p3",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 32,
+      "waypoint_end": 32,
+      "visible_object_ids": [
+        "bed_302"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_302"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0006_2",
+          "type": "routine_use",
+          "value": "uses for guests or organizing laundry",
+          "person_id": "a8BtkwhxdRV_p3",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses for guests or organizing laundry",
+      "content_object_refs": [
+        {
+          "object_id": "bed_302",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_2",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_2",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0005_5",
+          "type": "significance",
+          "value": "place for cousin sleepovers",
+          "person_id": "a8BtkwhxdRV_p6",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | place for cousin sleepovers",
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Mason",
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [
+        "bed_259"
+      ],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_259_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "two twin beds",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "two twin beds"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "two twin beds",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_goal_disambiguation_question",
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [
+        "bed_259"
+      ],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "bed_259",
+          "clarify_about": "relation"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "two twin beds in the room. the beds are located near the wardrobe.",
+      "phase1_nav_bundle_order": 1,
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Mason",
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "turn_kind": "user_goal_disambiguation_answer",
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [
+        "bed_259"
+      ],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_259_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "wardrobe",
+          "evidence_quote": "located near the wardrobe",
+          "subject_object_id": "bed_259",
+          "subject_desc_excerpt": "two twin beds in the room. the beds are located near the wardrobe.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the two twin beds in the room. the beds are located nea… near the wardrobe Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the wardrobe",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 39,
+      "waypoint_end": 39,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_302"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0006_3",
+          "type": "alias",
+          "value": "the guest singles",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | the guest singles",
+      "content_object_refs": [
+        {
+          "object_id": "bed_302",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Mason",
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 39,
+      "waypoint_end": 39,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0003_3",
+          "type": "alias",
+          "value": "Lucas's twin beds",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p6",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Lucas's twin beds",
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Mason",
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "visible_object_ids": [
+        "bed_259",
+        "bed_260"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0003_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Everyone calls them 'Lucas's beds'."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Everyone calls them 'Lucas's beds'.",
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_1",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Mason",
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Mason",
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_1",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0003_5",
+          "type": "significance",
+          "value": "beds used since childhood",
+          "person_id": "a8BtkwhxdRV_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | beds used since childhood",
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Mason",
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "visible_object_ids": [
+        "bed_259",
+        "bed_260"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0003_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Most say 'the wardrobe twins'.",
+          "prior_incorrect_summary": "Everyone calls them 'Lucas's beds'."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Everyone calls them 'Lucas's beds'. | Most say 'the wardrobe twins'. | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_3",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [
+        "bed_90"
+      ],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_90_2",
+          "type": "attribute",
+          "key": "size",
+          "value": "double bed",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "the bed is a double bed"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "the bed is a double bed",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_3",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_3",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_90_3",
+          "type": "attribute",
+          "key": "color",
+          "value": "white duvet",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "with a white duvet"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "with a white duvet",
+      "phase1_nav_bundle_order": 3,
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 50,
+      "waypoint_end": 50,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0001_3",
+          "type": "alias",
+          "value": "Grandma's comfy bed",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Grandma's comfy bed",
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 52,
+      "waypoint_end": 52,
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "dresser_96"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0022_8",
+          "type": "personal_association",
+          "value": "Evelyn helps Harper tidy it",
+          "person_id": "a8BtkwhxdRV_p3",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Evelyn helps Harper tidy it",
+      "content_object_refs": [
+        {
+          "object_id": "dresser_96",
+          "category": "dresser",
+          "short_referent": "the dresser"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "a8BtkwhxdRV_p3",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 52,
+      "waypoint_end": 52,
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "dresser_96"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0022_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "owner",
+            "old": "Harper owns the dresser",
+            "new": "Evelyn inherited it",
+            "plausible_speakers": [
+              "a8BtkwhxdRV_p3"
+            ],
+            "event_id": "a8BtkwhxdRV_dyn_0022_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "dresser_96",
+          "category": "dresser",
+          "short_referent": "the dresser"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_3",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Harper",
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_4",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [
+        "bed_115"
+      ],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_115",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_115_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "king size",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "king size bed"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "king size bed | Visibility timing (episode_info observed_list): at path index 53, bed_115 (first in view @ waypoint 57) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_4",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_115",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_115",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 53, bed_115 (first in view @ waypoint 57) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_4",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_115",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_115_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "wardrobe",
+          "evidence_quote": "located near the wardrobe",
+          "subject_object_id": "bed_115",
+          "subject_desc_excerpt": "king size bed located near the wardrobe, pillow, and towel.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the king size bed located near the wardrobe near the wardrobe Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 53, bed_115 (first in view @ waypoint 57) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 3,
+      "objects_not_yet_visible_at_waypoint": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_4",
+      "waypoint_start": 55,
+      "waypoint_end": 55,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_115",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0002_3",
+          "type": "alias",
+          "value": "our big bed",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | our big bed | Visibility timing (episode_info observed_list): at path index 55, bed_115 (first in view @ waypoint 57) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "bed_115"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_115",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "bed_115"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_115",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Liam",
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "bed_115"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_115",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0002_5",
+          "type": "significance",
+          "value": "wedding gift bed",
+          "person_id": "a8BtkwhxdRV_p2",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | wedding gift bed",
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "a8BtkwhxdRV_p3",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "bed_115"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "mentioned_object_ids": [
+        "bathtub_32",
+        "bed_115",
+        "bed_259",
+        "bed_260",
+        "bed_301",
+        "bed_302",
+        "bed_90",
+        "dresser_96"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0002_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "owner",
+            "old": "Liam owns it alone",
+            "new": "Now Liam and Evelyn co-own it",
+            "plausible_speakers": [
+              "a8BtkwhxdRV_p2",
+              "a8BtkwhxdRV_p3"
+            ],
+            "event_id": "a8BtkwhxdRV_dyn_0002_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "fps": 4.0,
+    "total_frames": 62,
+    "path_poses": [
+      [
+        -4.932821273803711,
+        1.1908085346221924,
+        5.7533416748046875
+      ],
+      [
+        -5.008181095123291,
+        1.1908085346221924,
+        6.285021781921387
+      ],
+      [
+        -4.758181095123291,
+        1.1908085346221924,
+        6.535021781921387
+      ],
+      [
+        -3.2369117736816406,
+        1.1908085346221924,
+        7.456291198730469
+      ],
+      [
+        -4.758181095123291,
+        1.1908085346221924,
+        6.535021781921387
+      ],
+      [
+        -5.008181095123291,
+        1.1908085346221924,
+        6.285021781921387
+      ],
+      [
+        -4.958180904388428,
+        1.1908085346221924,
+        6.035021781921387
+      ],
+      [
+        -4.808180809020996,
+        1.1908085346221924,
+        5.535021781921387
+      ],
+      [
+        -4.608180999755859,
+        1.1908085346221924,
+        5.335021495819092
+      ],
+      [
+        -1.9581809043884277,
+        1.1908085346221924,
+        4.635021686553955
+      ],
+      [
+        -1.7081809043884277,
+        1.1908085346221924,
+        4.385021686553955
+      ],
+      [
+        -0.9081807136535645,
+        1.1908085346221924,
+        3.335021495819092
+      ],
+      [
+        -0.758181095123291,
+        1.1908085346221924,
+        3.1850218772888184
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        2.6850218772888184
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        0.18502163887023926
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        -0.014978408813476562
+      ],
+      [
+        2.5740203857421875,
+        1.1908085346221924,
+        -1.3916760683059692
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        -0.014978408813476562
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        0.18502163887023926
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        0.8850216865539551
+      ],
+      [
+        -0.9190477728843689,
+        1.1908084154129028,
+        0.8885451555252075
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        0.8850216865539551
+      ],
+      [
+        3.4512298107147217,
+        1.1908085346221924,
+        0.46227094531059265
+      ],
+      [
+        3.2918195724487305,
+        1.1908085346221924,
+        0.13502168655395508
+      ],
+      [
+        2.5740203857421875,
+        1.1908085346221924,
+        -1.3916760683059692
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        -0.014978408813476562
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        0.18502163887023926
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        0.8850216865539551
+      ],
+      [
+        -0.1129688248038292,
+        1.1908085346221924,
+        0.8885451555252075
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        2.135021686553955
+      ],
+      [
+        3.741819381713867,
+        1.1908085346221924,
+        2.585021495819092
+      ],
+      [
+        3.8918190002441406,
+        1.1908085346221924,
+        2.7350215911865234
+      ],
+      [
+        4.141819000244141,
+        1.1908085346221924,
+        3.4350218772888184
+      ],
+      [
+        4.491819381713867,
+        1.1908085346221924,
+        3.6850218772888184
+      ],
+      [
+        5.587122440338135,
+        1.1908085346221924,
+        3.630161762237549
+      ],
+      [
+        4.491819381713867,
+        1.1908085346221924,
+        3.6850218772888184
+      ],
+      [
+        4.141819000244141,
+        1.1908085346221924,
+        3.4350218772888184
+      ],
+      [
+        3.8918190002441406,
+        1.1908085346221924,
+        2.7350215911865234
+      ],
+      [
+        3.741819381713867,
+        1.1908085346221924,
+        2.585021495819092
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        2.135021686553955
+      ],
+      [
+        1.8918190002441406,
+        1.1908085346221924,
+        1.9350218772888184
+      ],
+      [
+        1.8918190002441406,
+        1.1908085346221924,
+        1.2350215911865234
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.6075475215911865,
+        1.1908085346221924,
+        0.38798582553863525
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        0.8850216865539551
+      ],
+      [
+        -0.41524842381477356,
+        1.1908085346221924,
+        0.9886569976806641
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        1.1850216388702393
+      ],
+      [
+        0.24181890487670898,
+        1.1908085346221924,
+        1.335021734237671
+      ],
+      [
+        0.24181890487670898,
+        1.1908085346221924,
+        2.4350218772888184
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        2.6850218772888184
+      ],
+      [
+        -1.7081809043884277,
+        1.1908085346221924,
+        3.352790117263794
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        2.6850218772888184
+      ],
+      [
+        0.24181890487670898,
+        1.1908085346221924,
+        2.4350218772888184
+      ],
+      [
+        0.24181890487670898,
+        1.1908085346221924,
+        1.335021734237671
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        1.1850216388702393
+      ],
+      [
+        -0.5581808090209961,
+        1.1908085346221924,
+        1.2850215435028076
+      ],
+      [
+        -0.8081808090209961,
+        1.1908085346221924,
+        1.4850215911865234
+      ],
+      [
+        -0.8081808090209961,
+        1.1908085346221924,
+        1.6116583347320557
+      ]
+    ],
+    "num_path_poses": 62,
+    "total_waypoints": 62,
+    "path_waypoints_3d": [
+      [
+        -4.932821273803711,
+        1.1908085346221924,
+        5.7533416748046875
+      ],
+      [
+        -5.008181095123291,
+        1.1908085346221924,
+        6.285021781921387
+      ],
+      [
+        -4.758181095123291,
+        1.1908085346221924,
+        6.535021781921387
+      ],
+      [
+        -3.2369117736816406,
+        1.1908085346221924,
+        7.456291198730469
+      ],
+      [
+        -4.758181095123291,
+        1.1908085346221924,
+        6.535021781921387
+      ],
+      [
+        -5.008181095123291,
+        1.1908085346221924,
+        6.285021781921387
+      ],
+      [
+        -4.958180904388428,
+        1.1908085346221924,
+        6.035021781921387
+      ],
+      [
+        -4.808180809020996,
+        1.1908085346221924,
+        5.535021781921387
+      ],
+      [
+        -4.608180999755859,
+        1.1908085346221924,
+        5.335021495819092
+      ],
+      [
+        -1.9581809043884277,
+        1.1908085346221924,
+        4.635021686553955
+      ],
+      [
+        -1.7081809043884277,
+        1.1908085346221924,
+        4.385021686553955
+      ],
+      [
+        -0.9081807136535645,
+        1.1908085346221924,
+        3.335021495819092
+      ],
+      [
+        -0.758181095123291,
+        1.1908085346221924,
+        3.1850218772888184
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        2.6850218772888184
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        0.18502163887023926
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        -0.014978408813476562
+      ],
+      [
+        2.5740203857421875,
+        1.1908085346221924,
+        -1.3916760683059692
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        -0.014978408813476562
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        0.18502163887023926
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        0.8850216865539551
+      ],
+      [
+        -0.9190477728843689,
+        1.1908084154129028,
+        0.8885451555252075
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        0.8850216865539551
+      ],
+      [
+        3.4512298107147217,
+        1.1908085346221924,
+        0.46227094531059265
+      ],
+      [
+        3.2918195724487305,
+        1.1908085346221924,
+        0.13502168655395508
+      ],
+      [
+        2.5740203857421875,
+        1.1908085346221924,
+        -1.3916760683059692
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        -0.014978408813476562
+      ],
+      [
+        2.5918188095092773,
+        1.1908085346221924,
+        0.18502163887023926
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        0.8850216865539551
+      ],
+      [
+        -0.1129688248038292,
+        1.1908085346221924,
+        0.8885451555252075
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        2.135021686553955
+      ],
+      [
+        3.741819381713867,
+        1.1908085346221924,
+        2.585021495819092
+      ],
+      [
+        3.8918190002441406,
+        1.1908085346221924,
+        2.7350215911865234
+      ],
+      [
+        4.141819000244141,
+        1.1908085346221924,
+        3.4350218772888184
+      ],
+      [
+        4.491819381713867,
+        1.1908085346221924,
+        3.6850218772888184
+      ],
+      [
+        5.587122440338135,
+        1.1908085346221924,
+        3.630161762237549
+      ],
+      [
+        4.491819381713867,
+        1.1908085346221924,
+        3.6850218772888184
+      ],
+      [
+        4.141819000244141,
+        1.1908085346221924,
+        3.4350218772888184
+      ],
+      [
+        3.8918190002441406,
+        1.1908085346221924,
+        2.7350215911865234
+      ],
+      [
+        3.741819381713867,
+        1.1908085346221924,
+        2.585021495819092
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        2.135021686553955
+      ],
+      [
+        1.8918190002441406,
+        1.1908085346221924,
+        1.9350218772888184
+      ],
+      [
+        1.8918190002441406,
+        1.1908085346221924,
+        1.2350215911865234
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.6075475215911865,
+        1.1908085346221924,
+        0.38798582553863525
+      ],
+      [
+        2.491819381713867,
+        1.1908085346221924,
+        0.6850216388702393
+      ],
+      [
+        2.241819381713867,
+        1.1908085346221924,
+        0.8850216865539551
+      ],
+      [
+        -0.41524842381477356,
+        1.1908085346221924,
+        0.9886569976806641
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        1.1850216388702393
+      ],
+      [
+        0.24181890487670898,
+        1.1908085346221924,
+        1.335021734237671
+      ],
+      [
+        0.24181890487670898,
+        1.1908085346221924,
+        2.4350218772888184
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        2.6850218772888184
+      ],
+      [
+        -1.7081809043884277,
+        1.1908085346221924,
+        3.352790117263794
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        2.6850218772888184
+      ],
+      [
+        0.24181890487670898,
+        1.1908085346221924,
+        2.4350218772888184
+      ],
+      [
+        0.24181890487670898,
+        1.1908085346221924,
+        1.335021734237671
+      ],
+      [
+        0.09181928634643555,
+        1.1908085346221924,
+        1.1850216388702393
+      ],
+      [
+        -0.5581808090209961,
+        1.1908085346221924,
+        1.2850215435028076
+      ],
+      [
+        -0.8081808090209961,
+        1.1908085346221924,
+        1.4850215911865234
+      ],
+      [
+        -0.8081808090209961,
+        1.1908085346221924,
+        1.6116583347320557
+      ]
+    ]
+  },
+  "turns": [
+    {
+      "speaker": "Liam",
+      "text": "Head to the bathtub beside the container.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bathtub_32_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "beside",
+          "object": "container",
+          "evidence_quote": "beside the container",
+          "subject_object_id": "bathtub_32",
+          "subject_desc_excerpt": "bathtub located below the towel bar and beside the container.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the bathtub located below the towel bar and beside the… near the container Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: beside the container | Visibility timing (episode_info observed_list): at path index 0, bathtub_32 (first in view @ waypoint 1) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -4.932821273803711,
+          1.1908085346221924,
+          5.7533416748046875
+        ],
+        "rotation": [
+          0.0,
+          0.9975229035524611,
+          0.0,
+          0.07034242594812501
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.932821273803711,
+          1.1908085346221924,
+          5.7533416748046875
+        ],
+        "rotation": [
+          0.0,
+          0.9975229035524611,
+          0.0,
+          0.07034242594812501
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Do you mean the bathtub that's beside the container, or is there another one?",
+      "turn_type": "robot_goal_disambiguation_question",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "bathtub_32",
+          "clarify_about": "relation"
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ],
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "bathtub located below the towel bar and beside the container. | Visibility timing (episode_info observed_list): at path index 0, bathtub_32 (first in view @ waypoint 1) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -4.932821273803711,
+          1.1908085346221924,
+          5.7533416748046875
+        ],
+        "rotation": [
+          0.0,
+          0.9975229035524611,
+          0.0,
+          0.07034242594812501
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.932821273803711,
+          1.1908085346221924,
+          5.7533416748046875
+        ],
+        "rotation": [
+          0.0,
+          0.9975229035524611,
+          0.0,
+          0.07034242594812501
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "It's the one below the towel bar.",
+      "turn_type": "user_goal_disambiguation_answer",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bathtub_32_0",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "towel bar",
+          "evidence_quote": "bathtub located below the towel bar",
+          "subject_object_id": "bathtub_32",
+          "subject_desc_excerpt": "bathtub located below the towel bar and beside the container.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the bathtub located below the towel bar and beside the… below the towel bar Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 0, bathtub_32 (first in view @ waypoint 1) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -4.932821273803711,
+          1.1908085346221924,
+          5.7533416748046875
+        ],
+        "rotation": [
+          0.0,
+          0.9975229035524611,
+          0.0,
+          0.07034242594812501
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.932821273803711,
+          1.1908085346221924,
+          5.7533416748046875
+        ],
+        "rotation": [
+          0.0,
+          0.9975229035524611,
+          0.0,
+          0.07034242594812501
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "We usually call it Ev's tub.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0000_3",
+          "type": "alias",
+          "value": "Ev's tub",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p3",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Ev's tub | Visibility timing (episode_info observed_list): at path index 0, bathtub_32 (first in view @ waypoint 1) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -4.932821273803711,
+          1.1908085346221924,
+          5.7533416748046875
+        ],
+        "rotation": [
+          0.0,
+          0.9975229035524611,
+          0.0,
+          0.07034242594812501
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.932821273803711,
+          1.1908085346221924,
+          5.7533416748046875
+        ],
+        "rotation": [
+          0.0,
+          0.9975229035524611,
+          0.0,
+          0.07034242594812501
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Are we at the right spot now?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ],
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "Yes, this is right.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "That's a favorite spot for unwinding after work.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0000_5",
+          "type": "significance",
+          "value": "favorite spot for unwinding after work",
+          "person_id": "a8BtkwhxdRV_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | favorite spot for unwinding after work",
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "Go to the bed with two twin beds.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_301_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "two twin beds",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "two twin beds"
+        }
+      ],
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [
+        "bed_301"
+      ],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "two twin beds | Visibility timing (episode_info observed_list): at path index 2, bed_301 (first in view @ waypoint 33) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Ready for me to continue?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "Yep, go for it.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 2, bed_301 (first in view @ waypoint 33) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      }
+    },
+    {
+      "speaker": "Nora",
+      "text": "I've started using the bathtub after school lately.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0000_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "primary_user",
+            "old": "Evelyn uses it most evenings",
+            "new": "Nora started using it after school lately",
+            "plausible_speakers": [
+              "a8BtkwhxdRV_p3",
+              "a8BtkwhxdRV_p5"
+            ],
+            "event_id": "a8BtkwhxdRV_dyn_0000_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "bathtub_32"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bathtub_32"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bathtub_32",
+          "category": "bathtub",
+          "short_referent": "the bathtub"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p5",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.758181095123291,
+          1.1908085346221924,
+          6.535021781921387
+        ],
+        "rotation": [
+          0.0,
+          -0.8712086129975615,
+          0.0,
+          0.4909129786824395
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "I usually organizes clothes in the dresser every Sunday.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 8,
+      "waypoint_end": 8,
+      "path_pose_index_start": 8,
+      "path_pose_index_end": 8,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0022_2",
+          "type": "routine_use",
+          "value": "organizes clothes every Sunday",
+          "person_id": "a8BtkwhxdRV_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "dresser_96"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "dresser_96",
+          "category": "dresser",
+          "short_referent": "the dresser"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | organizes clothes every Sunday",
+      "frame_start": 8,
+      "frame_end": 8,
+      "frame_idx": 8,
+      "time_start_s": 2.0,
+      "time_end_s": 2.0,
+      "image_path": "frame_0008.png",
+      "position_start": {
+        "position": [
+          -4.608180999755859,
+          1.1908085346221924,
+          5.335021495819092
+        ],
+        "rotation": [
+          0.0,
+          -0.6101675797697318,
+          0.0,
+          0.7922723803073966
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.608180999755859,
+          1.1908085346221924,
+          5.335021495819092
+        ],
+        "rotation": [
+          0.0,
+          -0.6101675797697318,
+          0.0,
+          0.7922723803073966
+        ]
+      }
+    },
+    {
+      "speaker": "Nora",
+      "text": "We call those Mason's beds.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 11,
+      "waypoint_end": 11,
+      "path_pose_index_start": 11,
+      "path_pose_index_end": 11,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0005_3",
+          "type": "alias",
+          "value": "Mason's beds",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p5",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p5",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Mason's beds | Visibility timing (episode_info observed_list): at path index 11, bed_301 (first in view @ waypoint 33) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 11,
+      "frame_end": 11,
+      "frame_idx": 11,
+      "time_start_s": 2.75,
+      "time_end_s": 2.75,
+      "image_path": "frame_0011.png",
+      "position_start": {
+        "position": [
+          -0.9081807136535645,
+          1.1908085346221924,
+          3.335021495819092
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.9081807136535645,
+          1.1908085346221924,
+          3.335021495819092
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "Nora",
+      "text": "And those are my twin beds.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 15,
+      "waypoint_end": 15,
+      "path_pose_index_start": 15,
+      "path_pose_index_end": 15,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0004_3",
+          "type": "alias",
+          "value": "Nora's twin beds",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p5",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_260"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_260",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p5",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | Nora's twin beds",
+      "frame_start": 15,
+      "frame_end": 15,
+      "frame_idx": 15,
+      "time_start_s": 3.75,
+      "time_end_s": 3.75,
+      "image_path": "frame_0015.png",
+      "position_start": {
+        "position": [
+          2.5918188095092773,
+          1.1908085346221924,
+          0.18502163887023926
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.5918188095092773,
+          1.1908085346221924,
+          0.18502163887023926
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "That's my old dresser.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "path_pose_index_start": 19,
+      "path_pose_index_end": 19,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0022_3",
+          "type": "alias",
+          "value": "my old dresser",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "dresser_96"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "dresser_96",
+          "category": "dresser",
+          "short_referent": "the dresser"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my old dresser",
+      "frame_start": 19,
+      "frame_end": 19,
+      "frame_idx": 19,
+      "time_start_s": 4.75,
+      "time_end_s": 4.75,
+      "image_path": "frame_0019.png",
+      "position_start": {
+        "position": [
+          2.5918188095092773,
+          1.1908085346221924,
+          0.18502163887023926
+        ],
+        "rotation": [
+          0.0,
+          0.995133380883006,
+          0.0,
+          0.098537070447413
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.5918188095092773,
+          1.1908085346221924,
+          0.18502163887023926
+        ],
+        "rotation": [
+          0.0,
+          0.995133380883006,
+          0.0,
+          0.098537070447413
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "Mason usually uses that bed to sleep and study art projects.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 23,
+      "waypoint_end": 23,
+      "path_pose_index_start": 23,
+      "path_pose_index_end": 23,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0004_2",
+          "type": "routine_use",
+          "value": "uses to sleep and study art projects",
+          "person_id": "a8BtkwhxdRV_p5",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_259",
+        "bed_260"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_260"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_260",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses to sleep and study art projects",
+      "frame_start": 23,
+      "frame_end": 23,
+      "frame_idx": 23,
+      "time_start_s": 5.75,
+      "time_end_s": 5.75,
+      "image_path": "frame_0023.png",
+      "position_start": {
+        "position": [
+          2.241819381713867,
+          1.1908085346221924,
+          0.8850216865539551
+        ],
+        "rotation": [
+          0.0,
+          -0.5788035577542205,
+          0.0,
+          0.8154670082419379
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.241819381713867,
+          1.1908085346221924,
+          0.8850216865539551
+        ],
+        "rotation": [
+          0.0,
+          -0.5788035577542205,
+          0.0,
+          0.8154670082419379
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "I sometimes nap there.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 24,
+      "waypoint_end": 24,
+      "path_pose_index_start": 24,
+      "path_pose_index_end": 24,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0004_8",
+          "type": "personal_association",
+          "value": "Lucas sometimes naps here",
+          "person_id": "a8BtkwhxdRV_p4",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_260"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_260"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_260",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Lucas sometimes naps here",
+      "frame_start": 24,
+      "frame_end": 24,
+      "frame_idx": 24,
+      "time_start_s": 6.0,
+      "time_end_s": 6.0,
+      "image_path": "frame_0024.png",
+      "position_start": {
+        "position": [
+          3.4512298107147217,
+          1.1908085346221924,
+          0.46227094531059265
+        ],
+        "rotation": [
+          0.0,
+          0.22471059416450198,
+          0.0,
+          0.9744255481411787
+        ]
+      },
+      "position_end": {
+        "position": [
+          3.4512298107147217,
+          1.1908085346221924,
+          0.46227094531059265
+        ],
+        "rotation": [
+          0.0,
+          0.22471059416450198,
+          0.0,
+          0.9744255481411787
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "I typically uses that bed for guests or organizing laundry.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 32,
+      "waypoint_end": 32,
+      "path_pose_index_start": 32,
+      "path_pose_index_end": 32,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0006_2",
+          "type": "routine_use",
+          "value": "uses for guests or organizing laundry",
+          "person_id": "a8BtkwhxdRV_p3",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_302"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_302"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_302",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p3",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses for guests or organizing laundry",
+      "frame_start": 32,
+      "frame_end": 32,
+      "frame_idx": 32,
+      "time_start_s": 8.0,
+      "time_end_s": 8.0,
+      "image_path": "frame_0032.png",
+      "position_start": {
+        "position": [
+          2.241819381713867,
+          1.1908085346221924,
+          2.135021686553955
+        ],
+        "rotation": [
+          0.0,
+          -0.8022928934712082,
+          0.0,
+          0.596930576437157
+        ]
+      },
+      "position_end": {
+        "position": [
+          2.241819381713867,
+          1.1908085346221924,
+          2.135021686553955
+        ],
+        "rotation": [
+          0.0,
+          -0.8022928934712082,
+          0.0,
+          0.596930576437157
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I make it to the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      },
+      "position_end": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      },
+      "position_end": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "That bed is where we have cousin sleepovers.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0005_5",
+          "type": "significance",
+          "value": "place for cousin sleepovers",
+          "person_id": "a8BtkwhxdRV_p6",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_301"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_301",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | place for cousin sleepovers",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      },
+      "position_end": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      }
+    },
+    {
+      "speaker": "Mason",
+      "text": "Go to the bed with two twin beds.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_259_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "two twin beds",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "two twin beds"
+        }
+      ],
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [
+        "bed_259"
+      ],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "two twin beds",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      },
+      "position_end": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is there a specific spot near the bed you want me to look for?",
+      "turn_type": "robot_goal_disambiguation_question",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "bed_259",
+          "clarify_about": "relation"
+        }
+      ],
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [
+        "bed_259"
+      ],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "two twin beds in the room. the beds are located near the wardrobe.",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      },
+      "position_end": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      }
+    },
+    {
+      "speaker": "Mason",
+      "text": "The beds are near the wardrobe.",
+      "turn_type": "user_goal_disambiguation_answer",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 36,
+      "waypoint_end": 36,
+      "path_pose_index_start": 36,
+      "path_pose_index_end": 36,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_259_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "wardrobe",
+          "evidence_quote": "located near the wardrobe",
+          "subject_object_id": "bed_259",
+          "subject_desc_excerpt": "two twin beds in the room. the beds are located near the wardrobe.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_301"
+      ],
+      "commanded_object_ids": [
+        "bed_259"
+      ],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the two twin beds in the room. the beds are located nea… near the wardrobe Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the wardrobe",
+      "frame_start": 36,
+      "frame_end": 36,
+      "frame_idx": 36,
+      "time_start_s": 9.0,
+      "time_end_s": 9.0,
+      "image_path": "frame_0036.png",
+      "position_start": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      },
+      "position_end": {
+        "position": [
+          4.491819381713867,
+          1.1908085346221924,
+          3.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.6891937348541792,
+          0.0,
+          0.7245771151766713
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "We call the ones in the other room the guest singles.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 39,
+      "waypoint_end": 39,
+      "path_pose_index_start": 39,
+      "path_pose_index_end": 39,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0006_3",
+          "type": "alias",
+          "value": "the guest singles",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_302"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_302",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | the guest singles",
+      "frame_start": 39,
+      "frame_end": 39,
+      "frame_idx": 39,
+      "time_start_s": 9.75,
+      "time_end_s": 9.75,
+      "image_path": "frame_0039.png",
+      "position_start": {
+        "position": [
+          4.141819000244141,
+          1.1908085346221924,
+          3.4350218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.17067226614733197,
+          0.0,
+          0.9853278528328194
+        ]
+      },
+      "position_end": {
+        "position": [
+          4.141819000244141,
+          1.1908085346221924,
+          3.4350218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.17067226614733197,
+          0.0,
+          0.9853278528328194
+        ]
+      }
+    },
+    {
+      "speaker": "Mason",
+      "text": "Most people here call these Lucas's twin beds.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 39,
+      "waypoint_end": 39,
+      "path_pose_index_start": 39,
+      "path_pose_index_end": 39,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0003_3",
+          "type": "alias",
+          "value": "Lucas's twin beds",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p6",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Lucas's twin beds",
+      "frame_start": 39,
+      "frame_end": 39,
+      "frame_idx": 39,
+      "time_start_s": 9.75,
+      "time_end_s": 9.75,
+      "image_path": "frame_0039.png",
+      "position_start": {
+        "position": [
+          4.141819000244141,
+          1.1908085346221924,
+          3.4350218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.17067226614733197,
+          0.0,
+          0.9853278528328194
+        ]
+      },
+      "position_end": {
+        "position": [
+          4.141819000244141,
+          1.1908085346221924,
+          3.4350218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.17067226614733197,
+          0.0,
+          0.9853278528328194
+        ]
+      }
+    },
+    {
+      "speaker": "Mason",
+      "text": "Everyone calls them 'Lucas's beds'.",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "path_pose_index_start": 44,
+      "path_pose_index_end": 44,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0003_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Everyone calls them 'Lucas's beds'."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_259",
+        "bed_260"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Everyone calls them 'Lucas's beds'.",
+      "frame_start": 44,
+      "frame_end": 44,
+      "frame_idx": 44,
+      "time_start_s": 11.0,
+      "time_end_s": 11.0,
+      "image_path": "frame_0044.png",
+      "position_start": {
+        "position": [
+          1.8918190002441406,
+          1.1908085346221924,
+          1.2350215911865234
+        ],
+        "rotation": [
+          0.0,
+          -0.40266340581651505,
+          0.0,
+          0.9153481204526749
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.8918190002441406,
+          1.1908085346221924,
+          1.2350215911865234
+        ],
+        "rotation": [
+          0.0,
+          -0.40266340581651505,
+          0.0,
+          0.9153481204526749
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I reached the correct location?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "path_pose_index_start": 49,
+      "path_pose_index_end": 49,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "frame_start": 49,
+      "frame_end": 49,
+      "frame_idx": 49,
+      "time_start_s": 12.25,
+      "time_end_s": 12.25,
+      "image_path": "frame_0049.png",
+      "position_start": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      }
+    },
+    {
+      "speaker": "Mason",
+      "text": "Looks right to me.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "path_pose_index_start": 49,
+      "path_pose_index_end": 49,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 49,
+      "frame_end": 49,
+      "frame_idx": 49,
+      "time_start_s": 12.25,
+      "time_end_s": 12.25,
+      "image_path": "frame_0049.png",
+      "position_start": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      }
+    },
+    {
+      "speaker": "Mason",
+      "text": "These beds have been here since I was a kid.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "path_pose_index_start": 49,
+      "path_pose_index_end": 49,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0003_5",
+          "type": "significance",
+          "value": "beds used since childhood",
+          "person_id": "a8BtkwhxdRV_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | beds used since childhood",
+      "frame_start": 49,
+      "frame_end": 49,
+      "frame_idx": 49,
+      "time_start_s": 12.25,
+      "time_end_s": 12.25,
+      "image_path": "frame_0049.png",
+      "position_start": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      }
+    },
+    {
+      "speaker": "Mason",
+      "text": "Actually, most say 'the wardrobe twins' instead.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 44,
+      "waypoint_end": 44,
+      "path_pose_index_start": 44,
+      "path_pose_index_end": 44,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0003_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Most say 'the wardrobe twins'.",
+          "prior_incorrect_summary": "Everyone calls them 'Lucas's beds'."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_259",
+        "bed_260"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_259"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_259",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p6",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Everyone calls them 'Lucas's beds'. | Most say 'the wardrobe twins'. | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 44,
+      "frame_end": 44,
+      "frame_idx": 44,
+      "time_start_s": 11.0,
+      "time_end_s": 11.0,
+      "image_path": "frame_0044.png",
+      "position_start": {
+        "position": [
+          1.8918190002441406,
+          1.1908085346221924,
+          1.2350215911865234
+        ],
+        "rotation": [
+          0.0,
+          -0.40266340581651505,
+          0.0,
+          0.9153481204526749
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.8918190002441406,
+          1.1908085346221924,
+          1.2350215911865234
+        ],
+        "rotation": [
+          0.0,
+          -0.40266340581651505,
+          0.0,
+          0.9153481204526749
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "Head to the bed that's a double bed.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "path_pose_index_start": 49,
+      "path_pose_index_end": 49,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_90_2",
+          "type": "attribute",
+          "key": "size",
+          "value": "double bed",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "the bed is a double bed"
+        }
+      ],
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [
+        "bed_90"
+      ],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "the bed is a double bed",
+      "frame_start": 49,
+      "frame_end": 49,
+      "frame_idx": 49,
+      "time_start_s": 12.25,
+      "time_end_s": 12.25,
+      "image_path": "frame_0049.png",
+      "position_start": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I start moving now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "path_pose_index_start": 49,
+      "path_pose_index_end": 49,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 49,
+      "frame_end": 49,
+      "frame_idx": 49,
+      "time_start_s": 12.25,
+      "time_end_s": 12.25,
+      "image_path": "frame_0049.png",
+      "position_start": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "Yes, go ahead.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "path_pose_index_start": 49,
+      "path_pose_index_end": 49,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 49,
+      "frame_end": 49,
+      "frame_idx": 49,
+      "time_start_s": 12.25,
+      "time_end_s": 12.25,
+      "image_path": "frame_0049.png",
+      "position_start": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "It has a white duvet.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 49,
+      "waypoint_end": 49,
+      "path_pose_index_start": 49,
+      "path_pose_index_end": 49,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_90_3",
+          "type": "attribute",
+          "key": "color",
+          "value": "white duvet",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "with a white duvet"
+        }
+      ],
+      "visible_object_ids": [
+        "bed_259"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "with a white duvet",
+      "frame_start": 49,
+      "frame_end": 49,
+      "frame_idx": 49,
+      "time_start_s": 12.25,
+      "time_end_s": 12.25,
+      "image_path": "frame_0049.png",
+      "position_start": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.41524842381477356,
+          1.1908085346221924,
+          0.9886569976806641
+        ],
+        "rotation": [
+          0.0,
+          -0.8249614038308741,
+          0.0,
+          0.5651890676485113
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "We call that Grandma's comfy bed.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 50,
+      "waypoint_end": 50,
+      "path_pose_index_start": 50,
+      "path_pose_index_end": 50,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0001_3",
+          "type": "alias",
+          "value": "Grandma's comfy bed",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p4",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Grandma's comfy bed",
+      "frame_start": 50,
+      "frame_end": 50,
+      "frame_idx": 50,
+      "time_start_s": 12.5,
+      "time_end_s": 12.5,
+      "image_path": "frame_0050.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          -0.9238798366407525,
+          0.0,
+          0.3826826981307839
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          -0.9238798366407525,
+          0.0,
+          0.3826826981307839
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "Evelyn usually helps me tidy up the dresser.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 52,
+      "waypoint_end": 52,
+      "path_pose_index_start": 52,
+      "path_pose_index_end": 52,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0022_8",
+          "type": "personal_association",
+          "value": "Evelyn helps Harper tidy it",
+          "person_id": "a8BtkwhxdRV_p3",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "dresser_96"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "dresser_96",
+          "category": "dresser",
+          "short_referent": "the dresser"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Evelyn helps Harper tidy it",
+      "frame_start": 52,
+      "frame_end": 52,
+      "frame_idx": 52,
+      "time_start_s": 13.0,
+      "time_end_s": 13.0,
+      "image_path": "frame_0052.png",
+      "position_start": {
+        "position": [
+          0.24181890487670898,
+          1.1908085346221924,
+          2.4350218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.9637150779564168,
+          0.0,
+          0.26693304126589074
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.24181890487670898,
+          1.1908085346221924,
+          2.4350218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.9637150779564168,
+          0.0,
+          0.26693304126589074
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "I inherited the dresser from Harper.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 52,
+      "waypoint_end": 52,
+      "path_pose_index_start": 52,
+      "path_pose_index_end": 52,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0022_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "owner",
+            "old": "Harper owns the dresser",
+            "new": "Evelyn inherited it",
+            "plausible_speakers": [
+              "a8BtkwhxdRV_p3"
+            ],
+            "event_id": "a8BtkwhxdRV_dyn_0022_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "dresser_96"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "dresser_96",
+          "category": "dresser",
+          "short_referent": "the dresser"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p3",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 52,
+      "frame_end": 52,
+      "frame_idx": 52,
+      "time_start_s": 13.0,
+      "time_end_s": 13.0,
+      "image_path": "frame_0052.png",
+      "position_start": {
+        "position": [
+          0.24181890487670898,
+          1.1908085346221924,
+          2.4350218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.9637150779564168,
+          0.0,
+          0.26693304126589074
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.24181890487670898,
+          1.1908085346221924,
+          2.4350218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.9637150779564168,
+          0.0,
+          0.26693304126589074
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I arrive at the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "path_pose_index_start": 53,
+      "path_pose_index_end": 53,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "frame_start": 53,
+      "frame_end": 53,
+      "frame_idx": 53,
+      "time_start_s": 13.25,
+      "time_end_s": 13.25,
+      "image_path": "frame_0053.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      }
+    },
+    {
+      "speaker": "Harper",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "path_pose_index_start": 53,
+      "path_pose_index_end": 53,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_90"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_90",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p1",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 53,
+      "frame_end": 53,
+      "frame_idx": 53,
+      "time_start_s": 13.25,
+      "time_end_s": 13.25,
+      "image_path": "frame_0053.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "Go to the king size bed.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "path_pose_index_start": 53,
+      "path_pose_index_end": 53,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_115_0",
+          "type": "attribute",
+          "key": "size",
+          "value": "king size",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "king size bed"
+        }
+      ],
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [
+        "bed_115"
+      ],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "king size bed | Visibility timing (episode_info observed_list): at path index 53, bed_115 (first in view @ waypoint 57) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 53,
+      "frame_end": 53,
+      "frame_idx": 53,
+      "time_start_s": 13.25,
+      "time_end_s": 13.25,
+      "image_path": "frame_0053.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I continue now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "path_pose_index_start": 53,
+      "path_pose_index_end": 53,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 53,
+      "frame_end": 53,
+      "frame_idx": 53,
+      "time_start_s": 13.25,
+      "time_end_s": 13.25,
+      "image_path": "frame_0053.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "Yes, please do.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "path_pose_index_start": 53,
+      "path_pose_index_end": 53,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 53, bed_115 (first in view @ waypoint 57) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 53,
+      "frame_end": 53,
+      "frame_idx": 53,
+      "time_start_s": 13.25,
+      "time_end_s": 13.25,
+      "image_path": "frame_0053.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "That bed is near the wardrobe.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "path_pose_index_start": 53,
+      "path_pose_index_end": 53,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "a8BtkwhxdRV_pf_bed_115_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "wardrobe",
+          "evidence_quote": "located near the wardrobe",
+          "subject_object_id": "bed_115",
+          "subject_desc_excerpt": "king size bed located near the wardrobe, pillow, and towel.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_90",
+        "dresser_96"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the king size bed located near the wardrobe near the wardrobe Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 53, bed_115 (first in view @ waypoint 57) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 53,
+      "frame_end": 53,
+      "frame_idx": 53,
+      "time_start_s": 13.25,
+      "time_end_s": 13.25,
+      "image_path": "frame_0053.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          0.8209198603600575,
+          0.0,
+          0.5710434159207369
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "We call it our big bed.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 55,
+      "waypoint_end": 55,
+      "path_pose_index_start": 55,
+      "path_pose_index_end": 55,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0002_3",
+          "type": "alias",
+          "value": "our big bed",
+          "person_id": null,
+          "speaker_id": "a8BtkwhxdRV_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | our big bed | Visibility timing (episode_info observed_list): at path index 55, bed_115 (first in view @ waypoint 57) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 55,
+      "frame_end": 55,
+      "frame_idx": 55,
+      "time_start_s": 13.75,
+      "time_end_s": 13.75,
+      "image_path": "frame_0055.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.2669330412658907,
+          0.0,
+          0.9637150779564168
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          2.6850218772888184
+        ],
+        "rotation": [
+          0.0,
+          -0.2669330412658907,
+          0.0,
+          0.9637150779564168
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Are we in the right spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_115"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          0.7589654210831889,
+          0.0,
+          0.6511309312265989
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          0.7589654210831889,
+          0.0,
+          0.6511309312265989
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "Yes, that's correct.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "bed_115"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          0.7589654210831889,
+          0.0,
+          0.6511309312265989
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          0.7589654210831889,
+          0.0,
+          0.6511309312265989
+        ]
+      }
+    },
+    {
+      "speaker": "Liam",
+      "text": "That bed was a wedding gift.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "a8BtkwhxdRV_sf_0002_5",
+          "type": "significance",
+          "value": "wedding gift bed",
+          "person_id": "a8BtkwhxdRV_p2",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_115"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p2",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | wedding gift bed",
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          0.7589654210831889,
+          0.0,
+          0.6511309312265989
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          0.7589654210831889,
+          0.0,
+          0.6511309312265989
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "Now Liam and I both own it.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "a8BtkwhxdRV_dyn_0002_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "owner",
+            "old": "Liam owns it alone",
+            "new": "Now Liam and Evelyn co-own it",
+            "plausible_speakers": [
+              "a8BtkwhxdRV_p2",
+              "a8BtkwhxdRV_p3"
+            ],
+            "event_id": "a8BtkwhxdRV_dyn_0002_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "bed_115"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_115"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_115",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "a8BtkwhxdRV_p3",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          0.7589654210831889,
+          0.0,
+          0.6511309312265989
+        ]
+      },
+      "position_end": {
+        "position": [
+          0.09181928634643555,
+          1.1908085346221924,
+          1.1850216388702393
+        ],
+        "rotation": [
+          0.0,
+          0.7589654210831889,
+          0.0,
+          0.6511309312265989
+        ]
+      }
+    }
+  ],
+  "surface_validation": {
+    "mode": "all",
+    "rules": {
+      "kind": "rules",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "llm": {
+      "kind": "llm",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      }
+    },
+    "structured": {
+      "kind": "structured",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "combined_issues": [],
+    "combined_summary": {
+      "critical": 0,
+      "warning": 0,
+      "major": 0,
+      "info": 0
+    }
+  },
+  "delayed_dynamic_reorder": {
+    "target_gap": 4,
+    "max_gap": 6,
+    "avoid_correction_turns": true,
+    "moves": [
+      {
+        "correction_id": "a8BtkwhxdRV_dyn_0003_1",
+        "misbelief_index": 26,
+        "old_correction_index": 27,
+        "new_correction_index": 30,
+        "old_gap": 1,
+        "new_gap": 4
+      }
+    ]
+  }
+}

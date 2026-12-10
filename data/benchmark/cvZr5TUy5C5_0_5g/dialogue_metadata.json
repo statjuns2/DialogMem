@@ -1,0 +1,6072 @@
+{
+  "schema_version": 1,
+  "generator": "generate_metadata_dialogue.py",
+  "episode": "cvZr5TUy5C5_0_5g",
+  "scene_id": "cvZr5TUy5C5",
+  "episode_id": 0,
+  "episode_dir": "/path/to/benchmark/cvZr5TUy5C5_0_5g",
+  "metadata_source": "/path/to/benchmark/cvZr5TUy5C5_0_5g/episode_object_social_metadata_with_perceptual.json",
+  "household_person_context": {
+    "person_id_to_display_name": {
+      "cvZr5TUy5C5_p1": "Evelyn",
+      "cvZr5TUy5C5_p2": "Daniel",
+      "cvZr5TUy5C5_p3": "Mina",
+      "cvZr5TUy5C5_p4": "Noah",
+      "cvZr5TUy5C5_p5": "Ava",
+      "cvZr5TUy5C5_p6": "Sora"
+    },
+    "household_members": [
+      {
+        "person_id": "cvZr5TUy5C5_p1",
+        "display_name": "Evelyn",
+        "role": "grandmother",
+        "speech_style": "gentle and warm, uses old sayings"
+      },
+      {
+        "person_id": "cvZr5TUy5C5_p2",
+        "display_name": "Daniel",
+        "role": "father",
+        "speech_style": "calm, measured, thoughtful"
+      },
+      {
+        "person_id": "cvZr5TUy5C5_p3",
+        "display_name": "Mina",
+        "role": "mother",
+        "speech_style": "friendly, clear, reassuring"
+      },
+      {
+        "person_id": "cvZr5TUy5C5_p4",
+        "display_name": "Noah",
+        "role": "son",
+        "speech_style": "casual, jokes often"
+      },
+      {
+        "person_id": "cvZr5TUy5C5_p5",
+        "display_name": "Ava",
+        "role": "daughter",
+        "speech_style": "lively, expressive, quick"
+      },
+      {
+        "person_id": "cvZr5TUy5C5_p6",
+        "display_name": "Sora",
+        "role": "aunt",
+        "speech_style": "enthusiastic, supportive, chatty"
+      }
+    ]
+  },
+  "options": {
+    "use_llm": true,
+    "llm_whole_dialogue": true,
+    "llm_model": "gpt-4.1",
+    "max_turns": null,
+    "max_info_turns": 6,
+    "min_info_turns": 2,
+    "include_dynamic": true,
+    "max_dynamic_turns": 8,
+    "min_asides_per_leg": 5,
+    "max_asides_per_leg": 8,
+    "fact_policy": "nav_visual_observed_social",
+    "recall_probability": 0.85,
+    "min_recalls_per_goal": 0,
+    "max_recalls_per_goal": 3,
+    "robot_confirm_probability": 0.0,
+    "goal_robot_clarify_probability": 0.18,
+    "robot_arrival_probability": 1.0,
+    "post_arrival_comment_probability": 0.75,
+    "user_perceptual_detail_probability": 0.6,
+    "episodic_turns_budget": 8,
+    "observed_list_max_turns": 20,
+    "observed_list_require_valid": true,
+    "observed_include_phase1": false,
+    "observed_robot_comment_probability": 0.04,
+    "seed": 42,
+    "max_speakers": 0,
+    "speaker_pool": [
+      "cvZr5TUy5C5_p1",
+      "cvZr5TUy5C5_p2",
+      "cvZr5TUy5C5_p3",
+      "cvZr5TUy5C5_p4",
+      "cvZr5TUy5C5_p5",
+      "cvZr5TUy5C5_p6"
+    ],
+    "save_dialogue_json": false,
+    "save_dialogue_txt": true,
+    "overwrite_dialogue": true,
+    "surface_validate": "all",
+    "surface_validate_repair": true,
+    "surface_validate_repair_max": 3,
+    "llm_usage": {
+      "requests": 15,
+      "prompt_tokens": 36071,
+      "completion_tokens": 1108,
+      "total_tokens": 37179
+    },
+    "llm_usage_estimated_usd": 0.081006
+  },
+  "structured_turns": [
+    {
+      "speaker": "Ava",
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [
+        "printer_200"
+      ],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "mentioned_object_ids": [
+        "printer_200"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "cvZr5TUy5C5_pf_printer_200_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "relative_to",
+          "object": "mirror",
+          "evidence_quote": "on the shelf relative to the mirror",
+          "subject_object_id": "printer_200",
+          "subject_desc_excerpt": "printer, which is located on the shelf relative to the mirror.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the printer (relative to the mirror) Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: on the shelf relative to the mirror | Visibility timing (episode_info observed_list): at path index 0, printer_200 (first in view @ waypoint 7) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "printer_200"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "printer_200"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Ava",
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "mentioned_object_ids": [
+        "printer_200"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, printer_200 (first in view @ waypoint 7) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "printer_200"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ]
+    },
+    {
+      "speaker": "Ava",
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_558"
+      ],
+      "mentioned_object_ids": [
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0019_3",
+          "type": "alias",
+          "value": "that small sink cabinet",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_while_visible",
+      "content_desc_hint": "Household nickname or label people use. | that small sink cabinet",
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_558",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Sora",
+      "speaker_person_id": "cvZr5TUy5C5_p6",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "visible_object_ids": [
+        "kitchen shelf_141"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "kitchen shelf_141"
+      ],
+      "mentioned_object_ids": [
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0005_u0",
+          "payload": {
+            "event_id": "cvZr5TUy5C5_dyn_0005_u0",
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "reaches for it after dinner",
+            "new": "uses it for quiet reading",
+            "plausible_speakers": [
+              "cvZr5TUy5C5_p4",
+              "cvZr5TUy5C5_p2",
+              "cvZr5TUy5C5_p6"
+            ]
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "kitchen shelf_141",
+          "category": "kitchen shelf",
+          "short_referent": "the kitchen shelf"
+        }
+      ]
+    },
+    {
+      "speaker": "Ava",
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 16,
+      "waypoint_end": 16,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "mentioned_object_ids": [
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0044_3",
+          "type": "alias",
+          "value": "the corner printer",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the corner printer",
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "cvZr5TUy5C5_p1",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 35,
+      "waypoint_end": 35,
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0013_u0",
+          "payload": {
+            "event_id": "cvZr5TUy5C5_dyn_0013_u0",
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "uses it for quiet reading",
+            "new": "uses it when working from home",
+            "plausible_speakers": [
+              "cvZr5TUy5C5_p2",
+              "cvZr5TUy5C5_p1",
+              "cvZr5TUy5C5_p3"
+            ]
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_1",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ]
+    },
+    {
+      "speaker": "Ava",
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ]
+    },
+    {
+      "speaker": "Ava",
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_1",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0044_5",
+          "type": "significance",
+          "value": "gift from Sora",
+          "person_id": "cvZr5TUy5C5_p5",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | gift from Sora",
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [
+        "cabinet_202"
+      ],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_0",
+      "waypoint_start": 47,
+      "waypoint_end": 47,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0013_3",
+          "type": "alias",
+          "value": "the cabinet by the window",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the cabinet by the window",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_0",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_0",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0013_5",
+          "type": "significance",
+          "value": "reminder of an important trip",
+          "person_id": "cvZr5TUy5C5_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | reminder of an important trip",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_3",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [
+        "cabinet_499"
+      ],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 54, cabinet_499 (first in view @ waypoint 84) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "cabinet_499"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_3",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 54, cabinet_499 (first in view @ waypoint 84) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "cabinet_499"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_487"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0022_2",
+          "type": "routine_use",
+          "value": "uses it for quiet reading",
+          "person_id": "cvZr5TUy5C5_p5",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses it for quiet reading",
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_487",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ]
+    },
+    {
+      "speaker": "Ava",
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "visible_object_ids": [
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_487"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0022_3",
+          "type": "alias",
+          "value": "the everyday sofa chair",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | the everyday sofa chair",
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_487",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 66,
+      "waypoint_end": 66,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0015_3",
+          "type": "alias",
+          "value": "the cabinet by the window",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the cabinet by the window | Visibility timing (episode_info observed_list): at path index 66, cabinet_499 (first in view @ waypoint 84) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "cabinet_499"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 66,
+      "waypoint_end": 66,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0025_c0",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "said the big the everyday sofa seat when meaning another one"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "said the big the everyday sofa seat when meaning another one",
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_488"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0023_3",
+          "type": "alias",
+          "value": "the big sofa chair",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | the big sofa chair",
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_488",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_558"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0019_2",
+          "type": "routine_use",
+          "value": "mainly uses it on weekday evenings",
+          "person_id": "cvZr5TUy5C5_p4",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | mainly uses it on weekday evenings",
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_558",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_3",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 66,
+      "waypoint_end": 66,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0025_c0",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "meant this one: the everyday sofa seat",
+          "prior_incorrect_summary": "said the big the everyday sofa seat when meaning another one"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "said the big the everyday sofa seat when meaning another one | meant this one: the everyday sofa seat | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Sora",
+      "speaker_person_id": "cvZr5TUy5C5_p6",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_2",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [
+        "sofa seat_489"
+      ],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_2",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Sora",
+      "speaker_person_id": "cvZr5TUy5C5_p6",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_580"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0020_3",
+          "type": "alias",
+          "value": "the wooden sink cabinet",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p5",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | the wooden sink cabinet",
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_580",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "cvZr5TUy5C5_p1",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0015_u0",
+          "payload": {
+            "event_id": "cvZr5TUy5C5_dyn_0015_u0",
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "uses it every morning",
+            "new": "often uses it on weekends",
+            "plausible_speakers": [
+              "cvZr5TUy5C5_p1",
+              "cvZr5TUy5C5_p6",
+              "cvZr5TUy5C5_p3"
+            ]
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Mina",
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 86,
+      "waypoint_end": 86,
+      "visible_object_ids": [
+        "sofa seat_489"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0024_3",
+          "type": "alias",
+          "value": "my sofa seat",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my sofa seat",
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_2",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "Sora",
+      "speaker_person_id": "cvZr5TUy5C5_p6",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_4",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [
+        "sofa seat_496"
+      ],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_4",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "Ava",
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_487"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0022_8",
+          "type": "personal_association",
+          "value": "saved up specifically for this piece",
+          "person_id": "cvZr5TUy5C5_p5",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | saved up specifically for this piece",
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_487",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ]
+    },
+    {
+      "speaker": "Daniel",
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 89,
+      "waypoint_end": 89,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa chair_488"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_488"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0023_2",
+          "type": "routine_use",
+          "value": "often uses it on weekends",
+          "person_id": "cvZr5TUy5C5_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | often uses it on weekends",
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_488",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_4",
+      "waypoint_start": 93,
+      "waypoint_end": 93,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0025_3",
+          "type": "alias",
+          "value": "the everyday sofa seat",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the everyday sofa seat",
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "Ava",
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 99,
+      "waypoint_end": 99,
+      "visible_object_ids": [
+        "sink cabinet_580"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_580"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0020_2",
+          "type": "routine_use",
+          "value": "mainly uses it on weekday evenings",
+          "person_id": "cvZr5TUy5C5_p3",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | mainly uses it on weekday evenings",
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_580",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_4",
+      "waypoint_start": 102,
+      "waypoint_end": 102,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    },
+    {
+      "speaker": "Noah",
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 102,
+      "waypoint_end": 102,
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_202",
+        "cabinet_499",
+        "kitchen shelf_141",
+        "printer_200",
+        "sink cabinet_558",
+        "sink cabinet_580",
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "fps": 4.0,
+    "total_frames": 104,
+    "path_poses": [
+      [
+        -10.675034523010254,
+        0.07216382026672363,
+        2.2705864906311035
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -6.051911354064941,
+        0.07216382026672363,
+        3.7576041221618652
+      ],
+      [
+        -4.701911449432373,
+        0.07216382026672363,
+        3.7576041221618652
+      ],
+      [
+        -3.251911163330078,
+        0.07216382026672363,
+        2.6076040267944336
+      ],
+      [
+        -2.201910972595215,
+        0.07216382026672363,
+        1.5576043128967285
+      ],
+      [
+        -2.201910972595215,
+        0.07216382026672363,
+        1.4076042175292969
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -1.1923959255218506
+      ],
+      [
+        -3.0519113540649414,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -3.8519110679626465,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -4.281042575836182,
+        0.07216382026672363,
+        -1.3202790021896362
+      ],
+      [
+        -3.8519110679626465,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -3.0519113540649414,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -1.1923959255218506
+      ],
+      [
+        -2.001911163330078,
+        0.07216382026672363,
+        0.5076041221618652
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -0.47010472416877747,
+        0.07216382026672363,
+        -0.41482555866241455
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -2.001911163330078,
+        0.07216382026672363,
+        0.5076041221618652
+      ],
+      [
+        -2.3519115447998047,
+        0.07216382026672363,
+        -0.4423956871032715
+      ],
+      [
+        -2.3519115447998047,
+        0.07216382026672363,
+        -1.006700038909912
+      ],
+      [
+        -2.3519115447998047,
+        0.07216382026672363,
+        -0.4423956871032715
+      ],
+      [
+        -2.001911163330078,
+        0.07216382026672363,
+        0.5076041221618652
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -0.5703925490379333,
+        0.07216382026672363,
+        -0.41482555866241455
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -3.951911449432373,
+        0.07216382026672363,
+        0.6076040267944336
+      ],
+      [
+        -4.581906318664551,
+        0.07216382026672363,
+        0.4906279146671295
+      ],
+      [
+        -3.951911449432373,
+        0.07216382026672363,
+        0.6076040267944336
+      ],
+      [
+        -3.1019115447998047,
+        0.07216382026672363,
+        0.6576042175292969
+      ],
+      [
+        -2.9019107818603516,
+        0.07216382026672363,
+        0.45760440826416016
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -0.4423956871032715
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -1.1923959255218506
+      ],
+      [
+        -3.0519113540649414,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -4.4093499183654785,
+        0.07216382026672363,
+        -1.4423959255218506
+      ],
+      [
+        -3.0519113540649414,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -1.1923959255218506
+      ],
+      [
+        -2.001911163330078,
+        0.07216382026672363,
+        0.5076041221618652
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -1.0718318223953247,
+        0.07216382026672363,
+        -0.41482555866241455
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -3.951911449432373,
+        0.07216382026672363,
+        0.6076040267944336
+      ],
+      [
+        -4.581906318664551,
+        0.07216382026672363,
+        0.4906279146671295
+      ],
+      [
+        -2.9019107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -2.501911163330078,
+        0.07216382026672363,
+        1.0076041221618652
+      ],
+      [
+        -2.201910972595215,
+        0.07216382026672363,
+        1.4076042175292969
+      ],
+      [
+        -2.201910972595215,
+        0.07216382026672363,
+        1.5576043128967285
+      ],
+      [
+        -5.751911163330078,
+        0.07216382026672363,
+        5.5576043128967285
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        7.507604122161865
+      ],
+      [
+        -6.751911163330078,
+        0.07216382026672363,
+        7.657604694366455
+      ],
+      [
+        -8.551911354064941,
+        0.07216382026672363,
+        8.60760498046875
+      ],
+      [
+        -8.901910781860352,
+        0.07216382026672363,
+        8.957603454589844
+      ],
+      [
+        -9.127182006835938,
+        0.07216382026672363,
+        9.293173789978027
+      ],
+      [
+        -8.901910781860352,
+        0.07216382026672363,
+        8.957603454589844
+      ],
+      [
+        -8.551911354064941,
+        0.07216382026672363,
+        8.60760498046875
+      ],
+      [
+        -6.751911163330078,
+        0.07216382026672363,
+        7.657604694366455
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        7.507604122161865
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.357604503631592
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.157604694366455
+      ],
+      [
+        -7.40191125869751,
+        0.07216382026672363,
+        2.657604217529297
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -9.295434951782227,
+        0.11216382682323456,
+        2.100322961807251
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -7.40191125869751,
+        0.07216382026672363,
+        2.657604217529297
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.157604694366455
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.357604503631592
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        7.507604122161865
+      ],
+      [
+        -6.751911163330078,
+        0.07216382026672363,
+        7.657604694366455
+      ],
+      [
+        -7.189390182495117,
+        0.11216382682323456,
+        7.834861755371094
+      ],
+      [
+        -7.90191125869751,
+        0.07216382026672363,
+        7.707603931427002
+      ],
+      [
+        -9.251911163330078,
+        0.07216382026672363,
+        7.207603931427002
+      ],
+      [
+        -9.501911163330078,
+        0.07216382026672363,
+        7.007604122161865
+      ],
+      [
+        -10.301911354064941,
+        0.07216382026672363,
+        5.207603931427002
+      ],
+      [
+        -10.301911354064941,
+        0.07216382026672363,
+        4.257604122161865
+      ],
+      [
+        -10.101911544799805,
+        0.27216386795043945,
+        3.957603931427002
+      ],
+      [
+        -10.301911354064941,
+        0.07216382026672363,
+        4.257604122161865
+      ],
+      [
+        -10.301911354064941,
+        0.07216382026672363,
+        5.207603931427002
+      ],
+      [
+        -9.501911163330078,
+        0.07216382026672363,
+        7.007604122161865
+      ],
+      [
+        -9.251911163330078,
+        0.07216382026672363,
+        7.207603931427002
+      ],
+      [
+        -7.90191125869751,
+        0.07216382026672363,
+        7.707603931427002
+      ],
+      [
+        -7.1019110679626465,
+        0.07216382026672363,
+        7.707603931427002
+      ],
+      [
+        -6.751911163330078,
+        0.07216382026672363,
+        7.657604694366455
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        7.507604122161865
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.357604503631592
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.157604694366455
+      ],
+      [
+        -7.40191125869751,
+        0.07216382026672363,
+        2.657604217529297
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -9.295434951782227,
+        0.0921638235449791,
+        2.100322961807251
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -7.40191125869751,
+        0.07216382026672363,
+        2.657604217529297
+      ],
+      [
+        -6.387087345123291,
+        0.0921638235449791,
+        4.313653469085693
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        6.325650215148926
+      ]
+    ],
+    "num_path_poses": 104,
+    "total_waypoints": 104,
+    "path_waypoints_3d": [
+      [
+        -10.675034523010254,
+        0.07216382026672363,
+        2.2705864906311035
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -6.051911354064941,
+        0.07216382026672363,
+        3.7576041221618652
+      ],
+      [
+        -4.701911449432373,
+        0.07216382026672363,
+        3.7576041221618652
+      ],
+      [
+        -3.251911163330078,
+        0.07216382026672363,
+        2.6076040267944336
+      ],
+      [
+        -2.201910972595215,
+        0.07216382026672363,
+        1.5576043128967285
+      ],
+      [
+        -2.201910972595215,
+        0.07216382026672363,
+        1.4076042175292969
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -1.1923959255218506
+      ],
+      [
+        -3.0519113540649414,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -3.8519110679626465,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -4.281042575836182,
+        0.07216382026672363,
+        -1.3202790021896362
+      ],
+      [
+        -3.8519110679626465,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -3.0519113540649414,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -1.1923959255218506
+      ],
+      [
+        -2.001911163330078,
+        0.07216382026672363,
+        0.5076041221618652
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -0.47010472416877747,
+        0.07216382026672363,
+        -0.41482555866241455
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -2.001911163330078,
+        0.07216382026672363,
+        0.5076041221618652
+      ],
+      [
+        -2.3519115447998047,
+        0.07216382026672363,
+        -0.4423956871032715
+      ],
+      [
+        -2.3519115447998047,
+        0.07216382026672363,
+        -1.006700038909912
+      ],
+      [
+        -2.3519115447998047,
+        0.07216382026672363,
+        -0.4423956871032715
+      ],
+      [
+        -2.001911163330078,
+        0.07216382026672363,
+        0.5076041221618652
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -0.5703925490379333,
+        0.07216382026672363,
+        -0.41482555866241455
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -3.951911449432373,
+        0.07216382026672363,
+        0.6076040267944336
+      ],
+      [
+        -4.581906318664551,
+        0.07216382026672363,
+        0.4906279146671295
+      ],
+      [
+        -3.951911449432373,
+        0.07216382026672363,
+        0.6076040267944336
+      ],
+      [
+        -3.1019115447998047,
+        0.07216382026672363,
+        0.6576042175292969
+      ],
+      [
+        -2.9019107818603516,
+        0.07216382026672363,
+        0.45760440826416016
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -0.4423956871032715
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -1.1923959255218506
+      ],
+      [
+        -3.0519113540649414,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -4.4093499183654785,
+        0.07216382026672363,
+        -1.4423959255218506
+      ],
+      [
+        -3.0519113540649414,
+        0.07216382026672363,
+        -1.3923957347869873
+      ],
+      [
+        -2.8519115447998047,
+        0.07216382026672363,
+        -1.1923959255218506
+      ],
+      [
+        -2.001911163330078,
+        0.07216382026672363,
+        0.5076041221618652
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -1.0718318223953247,
+        0.07216382026672363,
+        -0.41482555866241455
+      ],
+      [
+        -1.2019109725952148,
+        0.07216382026672363,
+        0.5576043128967285
+      ],
+      [
+        -1.4519109725952148,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -1.6519107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -3.951911449432373,
+        0.07216382026672363,
+        0.6076040267944336
+      ],
+      [
+        -4.581906318664551,
+        0.07216382026672363,
+        0.4906279146671295
+      ],
+      [
+        -2.9019107818603516,
+        0.07216382026672363,
+        0.8076043128967285
+      ],
+      [
+        -2.501911163330078,
+        0.07216382026672363,
+        1.0076041221618652
+      ],
+      [
+        -2.201910972595215,
+        0.07216382026672363,
+        1.4076042175292969
+      ],
+      [
+        -2.201910972595215,
+        0.07216382026672363,
+        1.5576043128967285
+      ],
+      [
+        -5.751911163330078,
+        0.07216382026672363,
+        5.5576043128967285
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        7.507604122161865
+      ],
+      [
+        -6.751911163330078,
+        0.07216382026672363,
+        7.657604694366455
+      ],
+      [
+        -8.551911354064941,
+        0.07216382026672363,
+        8.60760498046875
+      ],
+      [
+        -8.901910781860352,
+        0.07216382026672363,
+        8.957603454589844
+      ],
+      [
+        -9.127182006835938,
+        0.07216382026672363,
+        9.293173789978027
+      ],
+      [
+        -8.901910781860352,
+        0.07216382026672363,
+        8.957603454589844
+      ],
+      [
+        -8.551911354064941,
+        0.07216382026672363,
+        8.60760498046875
+      ],
+      [
+        -6.751911163330078,
+        0.07216382026672363,
+        7.657604694366455
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        7.507604122161865
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.357604503631592
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.157604694366455
+      ],
+      [
+        -7.40191125869751,
+        0.07216382026672363,
+        2.657604217529297
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -9.295434951782227,
+        0.11216382682323456,
+        2.100322961807251
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -7.40191125869751,
+        0.07216382026672363,
+        2.657604217529297
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.157604694366455
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.357604503631592
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        7.507604122161865
+      ],
+      [
+        -6.751911163330078,
+        0.07216382026672363,
+        7.657604694366455
+      ],
+      [
+        -7.189390182495117,
+        0.11216382682323456,
+        7.834861755371094
+      ],
+      [
+        -7.90191125869751,
+        0.07216382026672363,
+        7.707603931427002
+      ],
+      [
+        -9.251911163330078,
+        0.07216382026672363,
+        7.207603931427002
+      ],
+      [
+        -9.501911163330078,
+        0.07216382026672363,
+        7.007604122161865
+      ],
+      [
+        -10.301911354064941,
+        0.07216382026672363,
+        5.207603931427002
+      ],
+      [
+        -10.301911354064941,
+        0.07216382026672363,
+        4.257604122161865
+      ],
+      [
+        -10.101911544799805,
+        0.27216386795043945,
+        3.957603931427002
+      ],
+      [
+        -10.301911354064941,
+        0.07216382026672363,
+        4.257604122161865
+      ],
+      [
+        -10.301911354064941,
+        0.07216382026672363,
+        5.207603931427002
+      ],
+      [
+        -9.501911163330078,
+        0.07216382026672363,
+        7.007604122161865
+      ],
+      [
+        -9.251911163330078,
+        0.07216382026672363,
+        7.207603931427002
+      ],
+      [
+        -7.90191125869751,
+        0.07216382026672363,
+        7.707603931427002
+      ],
+      [
+        -7.1019110679626465,
+        0.07216382026672363,
+        7.707603931427002
+      ],
+      [
+        -6.751911163330078,
+        0.07216382026672363,
+        7.657604694366455
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        7.507604122161865
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.357604503631592
+      ],
+      [
+        -6.501911163330078,
+        0.07216382026672363,
+        4.157604694366455
+      ],
+      [
+        -7.40191125869751,
+        0.07216382026672363,
+        2.657604217529297
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -9.295434951782227,
+        0.0921638235449791,
+        2.100322961807251
+      ],
+      [
+        -7.551911354064941,
+        0.07216382026672363,
+        2.5076041221618652
+      ],
+      [
+        -7.40191125869751,
+        0.07216382026672363,
+        2.657604217529297
+      ],
+      [
+        -6.387087345123291,
+        0.0921638235449791,
+        4.313653469085693
+      ],
+      [
+        -6.6019110679626465,
+        0.07216382026672363,
+        6.325650215148926
+      ]
+    ]
+  },
+  "turns": [
+    {
+      "speaker": "Ava",
+      "text": "Go to the printer on the shelf by the mirror.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "cvZr5TUy5C5_pf_printer_200_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "relative_to",
+          "object": "mirror",
+          "evidence_quote": "on the shelf relative to the mirror",
+          "subject_object_id": "printer_200",
+          "subject_desc_excerpt": "printer, which is located on the shelf relative to the mirror.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [
+        "printer_200"
+      ],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the printer (relative to the mirror) Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: on the shelf relative to the mirror | Visibility timing (episode_info observed_list): at path index 0, printer_200 (first in view @ waypoint 7) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -10.675034523010254,
+          0.07216382026672363,
+          2.2705864906311035
+        ],
+        "rotation": [
+          0.0,
+          -0.7333735794018085,
+          0.0,
+          0.6798258549329964
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.675034523010254,
+          0.07216382026672363,
+          2.2705864906311035
+        ],
+        "rotation": [
+          0.0,
+          -0.7333735794018085,
+          0.0,
+          0.6798258549329964
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Shall I get started now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -10.675034523010254,
+          0.07216382026672363,
+          2.2705864906311035
+        ],
+        "rotation": [
+          0.0,
+          -0.7333735794018085,
+          0.0,
+          0.6798258549329964
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.675034523010254,
+          0.07216382026672363,
+          2.2705864906311035
+        ],
+        "rotation": [
+          0.0,
+          -0.7333735794018085,
+          0.0,
+          0.6798258549329964
+        ]
+      }
+    },
+    {
+      "speaker": "Ava",
+      "text": "Yes, go ahead!",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, printer_200 (first in view @ waypoint 7) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -10.675034523010254,
+          0.07216382026672363,
+          2.2705864906311035
+        ],
+        "rotation": [
+          0.0,
+          -0.7333735794018085,
+          0.0,
+          0.6798258549329964
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.675034523010254,
+          0.07216382026672363,
+          2.2705864906311035
+        ],
+        "rotation": [
+          0.0,
+          -0.7333735794018085,
+          0.0,
+          0.6798258549329964
+        ]
+      }
+    },
+    {
+      "speaker": "Ava",
+      "text": "We usually call that the small sink cabinet.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0019_3",
+          "type": "alias",
+          "value": "that small sink cabinet",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_558"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_558",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "temporal_note": "recall_while_visible",
+      "content_desc_hint": "Household nickname or label people use. | that small sink cabinet",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -10.675034523010254,
+          0.07216382026672363,
+          2.2705864906311035
+        ],
+        "rotation": [
+          0.0,
+          -0.7333735794018085,
+          0.0,
+          0.6798258549329964
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.675034523010254,
+          0.07216382026672363,
+          2.2705864906311035
+        ],
+        "rotation": [
+          0.0,
+          -0.7333735794018085,
+          0.0,
+          0.6798258549329964
+        ]
+      }
+    },
+    {
+      "speaker": "Sora",
+      "text": "Someone uses the kitchen shelf for quiet reading these days.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 2,
+      "waypoint_end": 2,
+      "path_pose_index_start": 2,
+      "path_pose_index_end": 2,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0005_u0",
+          "payload": {
+            "event_id": "cvZr5TUy5C5_dyn_0005_u0",
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "reaches for it after dinner",
+            "new": "uses it for quiet reading",
+            "plausible_speakers": [
+              "cvZr5TUy5C5_p4",
+              "cvZr5TUy5C5_p2",
+              "cvZr5TUy5C5_p6"
+            ]
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "kitchen shelf_141"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "kitchen shelf_141"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "kitchen shelf_141",
+          "category": "kitchen shelf",
+          "short_referent": "the kitchen shelf"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p6",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 2,
+      "frame_end": 2,
+      "frame_idx": 2,
+      "time_start_s": 0.5,
+      "time_end_s": 0.5,
+      "image_path": "frame_0002.png",
+      "position_start": {
+        "position": [
+          -6.051911354064941,
+          0.07216382026672363,
+          3.7576041221618652
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          -6.051911354064941,
+          0.07216382026672363,
+          3.7576041221618652
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Ava",
+      "text": "We also call the printer the corner printer.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 16,
+      "waypoint_end": 16,
+      "path_pose_index_start": 16,
+      "path_pose_index_end": 16,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0044_3",
+          "type": "alias",
+          "value": "the corner printer",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the corner printer",
+      "frame_start": 16,
+      "frame_end": 16,
+      "frame_idx": 16,
+      "time_start_s": 4.0,
+      "time_end_s": 4.0,
+      "image_path": "frame_0016.png",
+      "position_start": {
+        "position": [
+          -1.4519109725952148,
+          0.07216382026672363,
+          0.8076043128967285
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.4519109725952148,
+          0.07216382026672363,
+          0.8076043128967285
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "Lately, the cabinet gets used when someone is working from home.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 35,
+      "waypoint_end": 35,
+      "path_pose_index_start": 35,
+      "path_pose_index_end": 35,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0013_u0",
+          "payload": {
+            "event_id": "cvZr5TUy5C5_dyn_0013_u0",
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "uses it for quiet reading",
+            "new": "uses it when working from home",
+            "plausible_speakers": [
+              "cvZr5TUy5C5_p2",
+              "cvZr5TUy5C5_p1",
+              "cvZr5TUy5C5_p3"
+            ]
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p1",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 35,
+      "frame_end": 35,
+      "frame_idx": 35,
+      "time_start_s": 8.75,
+      "time_end_s": 8.75,
+      "image_path": "frame_0035.png",
+      "position_start": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.76894655008434,
+          0.0,
+          0.6393130712830699
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.76894655008434,
+          0.0,
+          0.6393130712830699
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I arrived at the right location?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ],
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      }
+    },
+    {
+      "speaker": "Ava",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      }
+    },
+    {
+      "speaker": "Ava",
+      "text": "The printer is special because it was a gift from Sora.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0044_5",
+          "type": "significance",
+          "value": "gift from Sora",
+          "person_id": "cvZr5TUy5C5_p5",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "printer_200"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "printer_200",
+          "category": "printer",
+          "short_referent": "the printer"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | gift from Sora",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "Head to the cabinet.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [
+        "cabinet_202"
+      ],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Ready for the next move?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "Yep, let's do it!",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 42,
+      "waypoint_end": 42,
+      "path_pose_index_start": 42,
+      "path_pose_index_end": 42,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202",
+        "printer_200"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 42,
+      "frame_end": 42,
+      "frame_idx": 42,
+      "time_start_s": 10.5,
+      "time_end_s": 10.5,
+      "image_path": "frame_0042.png",
+      "position_start": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.4093499183654785,
+          0.07216382026672363,
+          -1.4423959255218506
+        ],
+        "rotation": [
+          0.0,
+          -0.7200032145134834,
+          0.0,
+          0.6939707278338554
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "We call that one the cabinet by the window.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 47,
+      "waypoint_end": 47,
+      "path_pose_index_start": 47,
+      "path_pose_index_end": 47,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0013_3",
+          "type": "alias",
+          "value": "the cabinet by the window",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the cabinet by the window",
+      "frame_start": 47,
+      "frame_end": 47,
+      "frame_idx": 47,
+      "time_start_s": 11.75,
+      "time_end_s": 11.75,
+      "image_path": "frame_0047.png",
+      "position_start": {
+        "position": [
+          -1.4519109725952148,
+          0.07216382026672363,
+          0.8076043128967285
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      },
+      "position_end": {
+        "position": [
+          -1.4519109725952148,
+          0.07216382026672363,
+          0.8076043128967285
+        ],
+        "rotation": [
+          0.0,
+          -0.3826834323650898,
+          0.0,
+          0.9238795325112867
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I make it to the correct spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "path_pose_index_start": 54,
+      "path_pose_index_end": 54,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "frame_start": 54,
+      "frame_end": 54,
+      "frame_idx": 54,
+      "time_start_s": 13.5,
+      "time_end_s": 13.5,
+      "image_path": "frame_0054.png",
+      "position_start": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "Looks right to me.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "path_pose_index_start": 54,
+      "path_pose_index_end": 54,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 54,
+      "frame_end": 54,
+      "frame_idx": 54,
+      "time_start_s": 13.5,
+      "time_end_s": 13.5,
+      "image_path": "frame_0054.png",
+      "position_start": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "That cabinet always reminds us of an important trip.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "path_pose_index_start": 54,
+      "path_pose_index_end": 54,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0013_5",
+          "type": "significance",
+          "value": "reminder of an important trip",
+          "person_id": "cvZr5TUy5C5_p4",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_202"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_202",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | reminder of an important trip",
+      "frame_start": 54,
+      "frame_end": 54,
+      "frame_idx": 54,
+      "time_start_s": 13.5,
+      "time_end_s": 13.5,
+      "image_path": "frame_0054.png",
+      "position_start": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Go to the cabinet.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "path_pose_index_start": 54,
+      "path_pose_index_end": 54,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [
+        "cabinet_499"
+      ],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 54, cabinet_499 (first in view @ waypoint 84) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 54,
+      "frame_end": 54,
+      "frame_idx": 54,
+      "time_start_s": 13.5,
+      "time_end_s": 13.5,
+      "image_path": "frame_0054.png",
+      "position_start": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I continue now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "path_pose_index_start": 54,
+      "path_pose_index_end": 54,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 54,
+      "frame_end": 54,
+      "frame_idx": 54,
+      "time_start_s": 13.5,
+      "time_end_s": 13.5,
+      "image_path": "frame_0054.png",
+      "position_start": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Yes, please do.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 54,
+      "waypoint_end": 54,
+      "path_pose_index_start": 54,
+      "path_pose_index_end": 54,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_202"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 54, cabinet_499 (first in view @ waypoint 84) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 54,
+      "frame_end": 54,
+      "frame_idx": 54,
+      "time_start_s": 13.5,
+      "time_end_s": 13.5,
+      "image_path": "frame_0054.png",
+      "position_start": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      },
+      "position_end": {
+        "position": [
+          -4.581906318664551,
+          0.07216382026672363,
+          0.4906279146671295
+        ],
+        "rotation": [
+          0.0,
+          -0.7698719572431372,
+          0.0,
+          0.6381983778188576
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "The sofa chair is usually used for quiet reading.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 60,
+      "waypoint_end": 60,
+      "path_pose_index_start": 60,
+      "path_pose_index_end": 60,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0022_2",
+          "type": "routine_use",
+          "value": "uses it for quiet reading",
+          "person_id": "cvZr5TUy5C5_p5",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa chair_488",
+        "sofa seat_489"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_487"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_487",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses it for quiet reading",
+      "frame_start": 60,
+      "frame_end": 60,
+      "frame_idx": 60,
+      "time_start_s": 15.0,
+      "time_end_s": 15.0,
+      "image_path": "frame_0060.png",
+      "position_start": {
+        "position": [
+          -6.6019110679626465,
+          0.07216382026672363,
+          7.507604122161865
+        ],
+        "rotation": [
+          0.0,
+          0.9238798366397856,
+          0.0,
+          0.38268269813311806
+        ]
+      },
+      "position_end": {
+        "position": [
+          -6.6019110679626465,
+          0.07216382026672363,
+          7.507604122161865
+        ],
+        "rotation": [
+          0.0,
+          0.9238798366397856,
+          0.0,
+          0.38268269813311806
+        ]
+      }
+    },
+    {
+      "speaker": "Ava",
+      "text": "We call that the everyday sofa chair.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "path_pose_index_start": 64,
+      "path_pose_index_end": 64,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0022_3",
+          "type": "alias",
+          "value": "the everyday sofa chair",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_487"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_487",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | the everyday sofa chair",
+      "frame_start": 64,
+      "frame_end": 64,
+      "frame_idx": 64,
+      "time_start_s": 16.0,
+      "time_end_s": 16.0,
+      "image_path": "frame_0064.png",
+      "position_start": {
+        "position": [
+          -9.127182006835938,
+          0.07216382026672363,
+          9.293173789978027
+        ],
+        "rotation": [
+          0.0,
+          -0.2913183334760606,
+          0.0,
+          0.9566261697135046
+        ]
+      },
+      "position_end": {
+        "position": [
+          -9.127182006835938,
+          0.07216382026672363,
+          9.293173789978027
+        ],
+        "rotation": [
+          0.0,
+          -0.2913183334760606,
+          0.0,
+          0.9566261697135046
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "That cabinet is also known as the cabinet by the window.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 66,
+      "waypoint_end": 66,
+      "path_pose_index_start": 66,
+      "path_pose_index_end": 66,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0015_3",
+          "type": "alias",
+          "value": "the cabinet by the window",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the cabinet by the window | Visibility timing (episode_info observed_list): at path index 66, cabinet_499 (first in view @ waypoint 84) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 66,
+      "frame_end": 66,
+      "frame_idx": 66,
+      "time_start_s": 16.5,
+      "time_end_s": 16.5,
+      "image_path": "frame_0066.png",
+      "position_start": {
+        "position": [
+          -8.551911354064941,
+          0.07216382026672363,
+          8.60760498046875
+        ],
+        "rotation": [
+          0.0,
+          -0.5163532265715584,
+          0.0,
+          0.8563757034206079
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.551911354064941,
+          0.07216382026672363,
+          8.60760498046875
+        ],
+        "rotation": [
+          0.0,
+          -0.5163532265715584,
+          0.0,
+          0.8563757034206079
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Oh, that's the big everyday sofa seat, right?",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 66,
+      "waypoint_end": 66,
+      "path_pose_index_start": 66,
+      "path_pose_index_end": 66,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0025_c0",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "said the big the everyday sofa seat when meaning another one"
+        }
+      ],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "said the big the everyday sofa seat when meaning another one",
+      "frame_start": 66,
+      "frame_end": 66,
+      "frame_idx": 66,
+      "time_start_s": 16.5,
+      "time_end_s": 16.5,
+      "image_path": "frame_0066.png",
+      "position_start": {
+        "position": [
+          -8.551911354064941,
+          0.07216382026672363,
+          8.60760498046875
+        ],
+        "rotation": [
+          0.0,
+          -0.5163532265715584,
+          0.0,
+          0.8563757034206079
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.551911354064941,
+          0.07216382026672363,
+          8.60760498046875
+        ],
+        "rotation": [
+          0.0,
+          -0.5163532265715584,
+          0.0,
+          0.8563757034206079
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "We call that the big sofa chair.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 69,
+      "waypoint_end": 69,
+      "path_pose_index_start": 69,
+      "path_pose_index_end": 69,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0023_3",
+          "type": "alias",
+          "value": "the big sofa chair",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p2",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_488"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_488",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | the big sofa chair",
+      "frame_start": 69,
+      "frame_end": 69,
+      "frame_idx": 69,
+      "time_start_s": 17.25,
+      "time_end_s": 17.25,
+      "image_path": "frame_0069.png",
+      "position_start": {
+        "position": [
+          -6.501911163330078,
+          0.07216382026672363,
+          4.357604503631592
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "position_end": {
+        "position": [
+          -6.501911163330078,
+          0.07216382026672363,
+          4.357604503631592
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "The sink cabinet is mainly used on weekday evenings.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "path_pose_index_start": 72,
+      "path_pose_index_end": 72,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0019_2",
+          "type": "routine_use",
+          "value": "mainly uses it on weekday evenings",
+          "person_id": "cvZr5TUy5C5_p4",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_558"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_558"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_558",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | mainly uses it on weekday evenings",
+      "frame_start": 72,
+      "frame_end": 72,
+      "frame_idx": 72,
+      "time_start_s": 18.0,
+      "time_end_s": 18.0,
+      "image_path": "frame_0072.png",
+      "position_start": {
+        "position": [
+          -7.551911354064941,
+          0.07216382026672363,
+          2.5076041221618652
+        ],
+        "rotation": [
+          0.0,
+          0.6215011167400608,
+          0.0,
+          0.783413276560244
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.551911354064941,
+          0.07216382026672363,
+          2.5076041221618652
+        ],
+        "rotation": [
+          0.0,
+          0.6215011167400608,
+          0.0,
+          0.783413276560244
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is this the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "path_pose_index_start": 85,
+      "path_pose_index_end": 85,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "frame_start": 85,
+      "frame_end": 85,
+      "frame_idx": 85,
+      "time_start_s": 21.25,
+      "time_end_s": 21.25,
+      "image_path": "frame_0085.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Wait, I meant the everyday sofa seat, not the big one.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 66,
+      "waypoint_end": 66,
+      "path_pose_index_start": 66,
+      "path_pose_index_end": 66,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0025_c0",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "meant this one: the everyday sofa seat",
+          "prior_incorrect_summary": "said the big the everyday sofa seat when meaning another one"
+        }
+      ],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "said the big the everyday sofa seat when meaning another one | meant this one: the everyday sofa seat | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 66,
+      "frame_end": 66,
+      "frame_idx": 66,
+      "time_start_s": 16.5,
+      "time_end_s": 16.5,
+      "image_path": "frame_0066.png",
+      "position_start": {
+        "position": [
+          -8.551911354064941,
+          0.07216382026672363,
+          8.60760498046875
+        ],
+        "rotation": [
+          0.0,
+          -0.5163532265715584,
+          0.0,
+          0.8563757034206079
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.551911354064941,
+          0.07216382026672363,
+          8.60760498046875
+        ],
+        "rotation": [
+          0.0,
+          -0.5163532265715584,
+          0.0,
+          0.8563757034206079
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "Yes, that's correct.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "path_pose_index_start": 85,
+      "path_pose_index_end": 85,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 85,
+      "frame_end": 85,
+      "frame_idx": 85,
+      "time_start_s": 21.25,
+      "time_end_s": 21.25,
+      "image_path": "frame_0085.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      }
+    },
+    {
+      "speaker": "Sora",
+      "text": "Head to the sofa seat.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "path_pose_index_start": 85,
+      "path_pose_index_end": 85,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [
+        "sofa seat_489"
+      ],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p6",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "frame_start": 85,
+      "frame_end": 85,
+      "frame_idx": 85,
+      "time_start_s": 21.25,
+      "time_end_s": 21.25,
+      "image_path": "frame_0085.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I go ahead now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "path_pose_index_start": 85,
+      "path_pose_index_end": 85,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 85,
+      "frame_end": 85,
+      "frame_idx": 85,
+      "time_start_s": 21.25,
+      "time_end_s": 21.25,
+      "image_path": "frame_0085.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      }
+    },
+    {
+      "speaker": "Sora",
+      "text": "Yes, please do.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "path_pose_index_start": 85,
+      "path_pose_index_end": 85,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p6",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 85,
+      "frame_end": 85,
+      "frame_idx": 85,
+      "time_start_s": 21.25,
+      "time_end_s": 21.25,
+      "image_path": "frame_0085.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "We call the other one the wooden sink cabinet.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "path_pose_index_start": 85,
+      "path_pose_index_end": 85,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0020_3",
+          "type": "alias",
+          "value": "the wooden sink cabinet",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p5",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_580"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_580",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | the wooden sink cabinet",
+      "frame_start": 85,
+      "frame_end": 85,
+      "frame_idx": 85,
+      "time_start_s": 21.25,
+      "time_end_s": 21.25,
+      "image_path": "frame_0085.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "These days, the cabinet is often used on weekends.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 85,
+      "waypoint_end": 85,
+      "path_pose_index_start": 85,
+      "path_pose_index_end": 85,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "cvZr5TUy5C5_dyn_0015_u0",
+          "payload": {
+            "event_id": "cvZr5TUy5C5_dyn_0015_u0",
+            "type": "update_candidate",
+            "target_fact_type": "routine_use",
+            "old": "uses it every morning",
+            "new": "often uses it on weekends",
+            "plausible_speakers": [
+              "cvZr5TUy5C5_p1",
+              "cvZr5TUy5C5_p6",
+              "cvZr5TUy5C5_p3"
+            ]
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_499"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_499"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_499",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p1",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 85,
+      "frame_end": 85,
+      "frame_idx": 85,
+      "time_start_s": 21.25,
+      "time_end_s": 21.25,
+      "image_path": "frame_0085.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          4.257604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.289783797629199,
+          0.0,
+          0.9570921327811651
+        ]
+      }
+    },
+    {
+      "speaker": "Mina",
+      "text": "We usually call that one my sofa seat.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 86,
+      "waypoint_end": 86,
+      "path_pose_index_start": 86,
+      "path_pose_index_end": 86,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0024_3",
+          "type": "alias",
+          "value": "my sofa seat",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "sofa seat_489"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p3",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my sofa seat",
+      "frame_start": 86,
+      "frame_end": 86,
+      "frame_idx": 86,
+      "time_start_s": 21.5,
+      "time_end_s": 21.5,
+      "image_path": "frame_0086.png",
+      "position_start": {
+        "position": [
+          -10.101911544799805,
+          0.27216386795043945,
+          3.957603931427002
+        ],
+        "rotation": [
+          0.0,
+          0.9570921327811651,
+          0.0,
+          0.289783797629199
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.101911544799805,
+          0.27216386795043945,
+          3.957603931427002
+        ],
+        "rotation": [
+          0.0,
+          0.9570921327811651,
+          0.0,
+          0.289783797629199
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is this the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "path_pose_index_start": 88,
+      "path_pose_index_end": 88,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "frame_start": 88,
+      "frame_end": 88,
+      "frame_idx": 88,
+      "time_start_s": 22.0,
+      "time_end_s": 22.0,
+      "image_path": "frame_0088.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      }
+    },
+    {
+      "speaker": "Sora",
+      "text": "Yes, that's it!",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "path_pose_index_start": 88,
+      "path_pose_index_end": 88,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_489"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_489",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p6",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 88,
+      "frame_end": 88,
+      "frame_idx": 88,
+      "time_start_s": 22.0,
+      "time_end_s": 22.0,
+      "image_path": "frame_0088.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "Go to the sofa seat.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "path_pose_index_start": 88,
+      "path_pose_index_end": 88,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [
+        "sofa seat_496"
+      ],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "frame_start": 88,
+      "frame_end": 88,
+      "frame_idx": 88,
+      "time_start_s": 22.0,
+      "time_end_s": 22.0,
+      "image_path": "frame_0088.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I move now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "path_pose_index_start": 88,
+      "path_pose_index_end": 88,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 88,
+      "frame_end": 88,
+      "frame_idx": 88,
+      "time_start_s": 22.0,
+      "time_end_s": 22.0,
+      "image_path": "frame_0088.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "Yep, go for it.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "path_pose_index_start": 88,
+      "path_pose_index_end": 88,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 88,
+      "frame_end": 88,
+      "frame_idx": 88,
+      "time_start_s": 22.0,
+      "time_end_s": 22.0,
+      "image_path": "frame_0088.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      }
+    },
+    {
+      "speaker": "Ava",
+      "text": "That sofa chair was saved up for especially.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 88,
+      "waypoint_end": 88,
+      "path_pose_index_start": 88,
+      "path_pose_index_end": 88,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0022_8",
+          "type": "personal_association",
+          "value": "saved up specifically for this piece",
+          "person_id": "cvZr5TUy5C5_p5",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_489",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_487"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_487",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | saved up specifically for this piece",
+      "frame_start": 88,
+      "frame_end": 88,
+      "frame_idx": 88,
+      "time_start_s": 22.0,
+      "time_end_s": 22.0,
+      "image_path": "frame_0088.png",
+      "position_start": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      },
+      "position_end": {
+        "position": [
+          -10.301911354064941,
+          0.07216382026672363,
+          5.207603931427002
+        ],
+        "rotation": [
+          0.0,
+          -0.9782156021693565,
+          0.0,
+          0.2075915115616326
+        ]
+      }
+    },
+    {
+      "speaker": "Daniel",
+      "text": "That sofa chair is often used on weekends.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 89,
+      "waypoint_end": 89,
+      "path_pose_index_start": 89,
+      "path_pose_index_end": 89,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0023_2",
+          "type": "routine_use",
+          "value": "often uses it on weekends",
+          "person_id": "cvZr5TUy5C5_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa chair_488"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa chair_488"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa chair_488",
+          "category": "sofa chair",
+          "short_referent": "the sofa chair"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p2",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | often uses it on weekends",
+      "frame_start": 89,
+      "frame_end": 89,
+      "frame_idx": 89,
+      "time_start_s": 22.25,
+      "time_end_s": 22.25,
+      "image_path": "frame_0089.png",
+      "position_start": {
+        "position": [
+          -9.501911163330078,
+          0.07216382026672363,
+          7.007604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.9013031355455828,
+          0.0,
+          0.43318894013548054
+        ]
+      },
+      "position_end": {
+        "position": [
+          -9.501911163330078,
+          0.07216382026672363,
+          7.007604122161865
+        ],
+        "rotation": [
+          0.0,
+          -0.9013031355455828,
+          0.0,
+          0.43318894013548054
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "We call that the everyday sofa seat.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 93,
+      "waypoint_end": 93,
+      "path_pose_index_start": 93,
+      "path_pose_index_end": 93,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0025_3",
+          "type": "alias",
+          "value": "the everyday sofa seat",
+          "person_id": null,
+          "speaker_id": "cvZr5TUy5C5_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the everyday sofa seat",
+      "frame_start": 93,
+      "frame_end": 93,
+      "frame_idx": 93,
+      "time_start_s": 23.25,
+      "time_end_s": 23.25,
+      "image_path": "frame_0093.png",
+      "position_start": {
+        "position": [
+          -6.751911163330078,
+          0.07216382026672363,
+          7.657604694366455
+        ],
+        "rotation": [
+          0.0,
+          -0.38268269813311806,
+          0.0,
+          0.9238798366397856
+        ]
+      },
+      "position_end": {
+        "position": [
+          -6.751911163330078,
+          0.07216382026672363,
+          7.657604694366455
+        ],
+        "rotation": [
+          0.0,
+          -0.38268269813311806,
+          0.0,
+          0.9238798366397856
+        ]
+      }
+    },
+    {
+      "speaker": "Ava",
+      "text": "The sink cabinet is mainly used on weekday evenings.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 99,
+      "waypoint_end": 99,
+      "path_pose_index_start": 99,
+      "path_pose_index_end": 99,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "cvZr5TUy5C5_sf_0020_2",
+          "type": "routine_use",
+          "value": "mainly uses it on weekday evenings",
+          "person_id": "cvZr5TUy5C5_p3",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_580"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_580"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_580",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p5",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | mainly uses it on weekday evenings",
+      "frame_start": 99,
+      "frame_end": 99,
+      "frame_idx": 99,
+      "time_start_s": 24.75,
+      "time_end_s": 24.75,
+      "image_path": "frame_0099.png",
+      "position_start": {
+        "position": [
+          -9.295434951782227,
+          0.0921638235449791,
+          2.100322961807251
+        ],
+        "rotation": [
+          0.0,
+          -0.783413276560244,
+          0.0,
+          0.6215011167400608
+        ]
+      },
+      "position_end": {
+        "position": [
+          -9.295434951782227,
+          0.0921638235449791,
+          2.100322961807251
+        ],
+        "rotation": [
+          0.0,
+          -0.783413276560244,
+          0.0,
+          0.6215011167400608
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is this where you wanted me to go?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 102,
+      "waypoint_end": 102,
+      "path_pose_index_start": 102,
+      "path_pose_index_end": 102,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "frame_start": 102,
+      "frame_end": 102,
+      "frame_idx": 102,
+      "time_start_s": 25.5,
+      "time_end_s": 25.5,
+      "image_path": "frame_0102.png",
+      "position_start": {
+        "position": [
+          -6.387087345123291,
+          0.0921638235449791,
+          4.313653469085693
+        ],
+        "rotation": [
+          0.0,
+          0.9985860531443495,
+          0.0,
+          0.05315914282219514
+        ]
+      },
+      "position_end": {
+        "position": [
+          -6.387087345123291,
+          0.0921638235449791,
+          4.313653469085693
+        ],
+        "rotation": [
+          0.0,
+          0.9985860531443495,
+          0.0,
+          0.05315914282219514
+        ]
+      }
+    },
+    {
+      "speaker": "Noah",
+      "text": "Yes, you got it!",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 102,
+      "waypoint_end": 102,
+      "path_pose_index_start": 102,
+      "path_pose_index_end": 102,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sofa chair_487",
+        "sofa seat_496"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sofa seat_496"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sofa seat_496",
+          "category": "sofa seat",
+          "short_referent": "the sofa seat"
+        }
+      ],
+      "speaker_person_id": "cvZr5TUy5C5_p4",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 102,
+      "frame_end": 102,
+      "frame_idx": 102,
+      "time_start_s": 25.5,
+      "time_end_s": 25.5,
+      "image_path": "frame_0102.png",
+      "position_start": {
+        "position": [
+          -6.387087345123291,
+          0.0921638235449791,
+          4.313653469085693
+        ],
+        "rotation": [
+          0.0,
+          0.9985860531443495,
+          0.0,
+          0.05315914282219514
+        ]
+      },
+      "position_end": {
+        "position": [
+          -6.387087345123291,
+          0.0921638235449791,
+          4.313653469085693
+        ],
+        "rotation": [
+          0.0,
+          0.9985860531443495,
+          0.0,
+          0.05315914282219514
+        ]
+      }
+    }
+  ],
+  "surface_validation": {
+    "mode": "all",
+    "rules": {
+      "kind": "rules",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "llm": {
+      "kind": "llm",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      }
+    },
+    "structured": {
+      "kind": "structured",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "combined_issues": [],
+    "combined_summary": {
+      "critical": 0,
+      "warning": 0,
+      "major": 0,
+      "info": 0
+    }
+  },
+  "surface_validation_repair": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "before_summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 3,
+        "info": 0
+      },
+      "after_summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      },
+      "raw_indices": [
+        27,
+        35,
+        44
+      ],
+      "expanded_indices": [
+        27,
+        35,
+        44
+      ],
+      "regenerated_turns": 3
+    }
+  ],
+  "delayed_dynamic_reorder": {
+    "target_gap": 4,
+    "max_gap": 6,
+    "avoid_correction_turns": true,
+    "moves": [
+      {
+        "correction_id": "cvZr5TUy5C5_dyn_0025_c0",
+        "misbelief_index": 23,
+        "old_correction_index": 24,
+        "new_correction_index": 27,
+        "old_gap": 1,
+        "new_gap": 4
+      }
+    ]
+  }
+}

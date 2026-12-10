@@ -1,0 +1,6394 @@
+{
+  "schema_version": 1,
+  "generator": "generate_metadata_dialogue.py",
+  "episode": "HY1NcmCgn3n_0_6g",
+  "scene_id": "HY1NcmCgn3n",
+  "episode_id": 0,
+  "episode_dir": "/path/to/benchmark/HY1NcmCgn3n_0_6g",
+  "metadata_source": "/path/to/benchmark/HY1NcmCgn3n_0_6g/episode_object_social_metadata_with_perceptual.json",
+  "household_person_context": {
+    "person_id_to_display_name": {
+      "HY1NcmCgn3n_p1": "Evelyn",
+      "HY1NcmCgn3n_p2": "Lucas",
+      "HY1NcmCgn3n_p3": "Amelia",
+      "HY1NcmCgn3n_p4": "Henry",
+      "HY1NcmCgn3n_p5": "Ella"
+    },
+    "household_members": [
+      {
+        "person_id": "HY1NcmCgn3n_p1",
+        "display_name": "Evelyn",
+        "role": "grandmother",
+        "speech_style": "gentle, warm, uses old sayings"
+      },
+      {
+        "person_id": "HY1NcmCgn3n_p2",
+        "display_name": "Lucas",
+        "role": "father",
+        "speech_style": "calm, thoughtful, clear"
+      },
+      {
+        "person_id": "HY1NcmCgn3n_p3",
+        "display_name": "Amelia",
+        "role": "mother",
+        "speech_style": "cheerful, encouraging, lively"
+      },
+      {
+        "person_id": "HY1NcmCgn3n_p4",
+        "display_name": "Henry",
+        "role": "son",
+        "speech_style": "casual, energetic, sometimes sarcastic"
+      },
+      {
+        "person_id": "HY1NcmCgn3n_p5",
+        "display_name": "Ella",
+        "role": "daughter",
+        "speech_style": "soft-spoken, polite, thoughtful"
+      }
+    ]
+  },
+  "options": {
+    "use_llm": true,
+    "llm_whole_dialogue": true,
+    "llm_model": "gpt-4.1",
+    "max_turns": null,
+    "max_info_turns": 6,
+    "min_info_turns": 2,
+    "include_dynamic": true,
+    "max_dynamic_turns": 8,
+    "min_asides_per_leg": 5,
+    "max_asides_per_leg": 8,
+    "fact_policy": "nav_visual_observed_social",
+    "recall_probability": 0.85,
+    "min_recalls_per_goal": 0,
+    "max_recalls_per_goal": 3,
+    "robot_confirm_probability": 0.0,
+    "goal_robot_clarify_probability": 0.18,
+    "robot_arrival_probability": 1.0,
+    "post_arrival_comment_probability": 0.75,
+    "user_perceptual_detail_probability": 0.6,
+    "episodic_turns_budget": 8,
+    "observed_list_max_turns": 20,
+    "observed_list_require_valid": true,
+    "observed_include_phase1": false,
+    "observed_robot_comment_probability": 0.04,
+    "seed": 42,
+    "max_speakers": 0,
+    "speaker_pool": [
+      "HY1NcmCgn3n_p1",
+      "HY1NcmCgn3n_p2",
+      "HY1NcmCgn3n_p3",
+      "HY1NcmCgn3n_p4",
+      "HY1NcmCgn3n_p5"
+    ],
+    "save_dialogue_json": false,
+    "save_dialogue_txt": true,
+    "overwrite_dialogue": true,
+    "surface_validate": "all",
+    "surface_validate_repair": true,
+    "surface_validate_repair_max": 3,
+    "llm_usage": {
+      "requests": 12,
+      "prompt_tokens": 29017,
+      "completion_tokens": 1226,
+      "total_tokens": 30243
+    },
+    "llm_usage_estimated_usd": 0.067842
+  },
+  "structured_turns": [
+    {
+      "speaker": "Ella",
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_3",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_207_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "picture",
+          "evidence_quote": "located to the right of the picture",
+          "subject_object_id": "cloth_207",
+          "subject_desc_excerpt": "red and yellow cloth located to the right of the picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the red and yellow cloth located to the right of the pi… to the right of the picture Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located to the right of the picture | Visibility timing (episode_info observed_list): at path index 0, cloth_207 (first in view @ waypoint 34) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_3",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cloth_207"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Ella",
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, cloth_207 (first in view @ waypoint 34) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 6,
+      "waypoint_end": 6,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0002_3",
+          "type": "alias",
+          "value": "my painting mat",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my painting mat | Visibility timing (episode_info observed_list): at path index 6, cloth_207 (first in view @ waypoint 34) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Ella",
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Ella",
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0002_5",
+          "type": "significance",
+          "value": "it's Ella's favorite for painting",
+          "person_id": "HY1NcmCgn3n_p5",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | it's Ella's favorite for painting",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [
+        "cloth_307"
+      ],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_307"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_307_0",
+          "type": "attribute",
+          "key": "pattern",
+          "value": "embroidered with gold and silver threads",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "embroidered with gold and silver threads"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "embroidered with gold and silver threads",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_307"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_307"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_307"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_307_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "arch",
+          "evidence_quote": "located near the arch",
+          "subject_object_id": "cloth_307",
+          "subject_desc_excerpt": "the cloth that is embroidered with gold and silver threads, which is located near the arch.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cloth that is embroidered with gold and silver… near the arch Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the arch",
+      "phase1_nav_bundle_order": 3,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_307"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0002_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Henry owns the red craft cloth"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Henry owns the red craft cloth",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "HY1NcmCgn3n_p2",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 38,
+      "waypoint_end": 38,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_307"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0005_3",
+          "type": "alias",
+          "value": "the fancy embroidered cloth",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the fancy embroidered cloth",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Henry",
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 39,
+      "waypoint_end": 39,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_251"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_307"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0003_3",
+          "type": "alias",
+          "value": "Henry's lucky towel",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | Henry's lucky towel",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_251",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "visible_object_ids": [
+        "cloth_252",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0004_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "significance",
+            "old": "used in family ceremonies",
+            "new": "now mainly used as a keepsake",
+            "plausible_speakers": [
+              "HY1NcmCgn3n_p1",
+              "HY1NcmCgn3n_p3"
+            ],
+            "event_id": "HY1NcmCgn3n_dyn_0004_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_307"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0002_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Actually, Amelia owns it, but Ella mainly uses it",
+          "prior_incorrect_summary": "Henry owns the red craft cloth"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Henry owns the red craft cloth | Actually, Amelia owns it, but Ella mainly uses it | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_2",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_2",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0005_5",
+          "type": "significance",
+          "value": "Amelia displays it for special meals",
+          "person_id": "HY1NcmCgn3n_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Amelia displays it for special meals",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_1",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [
+        "statue_308"
+      ],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_statue_308_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "arch",
+          "evidence_quote": "located near the arch",
+          "subject_object_id": "statue_308",
+          "subject_desc_excerpt": "statue of a man located near the arch and picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the statue of a man located near the arch and picture. near the arch Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_1",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0024_3",
+          "type": "alias",
+          "value": "the old saint",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the old saint",
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_1",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [
+        "cloth_252"
+      ],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_252_0",
+          "type": "attribute",
+          "key": "style",
+          "value": "christian robe",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "a christian robe"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "a christian robe",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_4",
+      "waypoint_start": 59,
+      "waypoint_end": 59,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0004_3",
+          "type": "alias",
+          "value": "the church robe",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the church robe",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_4",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_4",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "mentioned_object_ids": [
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0004_5",
+          "type": "significance",
+          "value": "used in family ceremonies",
+          "person_id": "HY1NcmCgn3n_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | used in family ceremonies",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_161_0",
+          "type": "attribute",
+          "key": "color",
+          "value": "blue and gold",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "blue and gold robe"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "blue and gold robe",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_161_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "next_to",
+          "object": "column",
+          "evidence_quote": "next to a column",
+          "subject_object_id": "cloth_161",
+          "subject_desc_excerpt": "blue and gold robe located on a chair next to a column and a decorative plant.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the blue and gold robe located on a chair next to a col… near the column Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: next to a column",
+      "phase1_nav_bundle_order": 3,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0001_3",
+          "type": "alias",
+          "value": "Lucas's blue robe",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Lucas's blue robe",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "HY1NcmCgn3n_p2",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_251"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0003_2",
+          "type": "routine_use",
+          "value": "uses it after sports practice",
+          "person_id": "HY1NcmCgn3n_p4",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses it after sports practice",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_251",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "HY1NcmCgn3n_p2",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_251"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0003_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Lucas calls it 'the gym towel'"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Lucas calls it 'the gym towel'",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_251",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Ella",
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0001_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "It's the chair robe for kids' use"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "It's the chair robe for kids' use",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_0",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Lucas",
+      "speaker_person_id": "HY1NcmCgn3n_p2",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_251"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0003_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Lucas actually says 'Henry's lucky towel'",
+          "prior_incorrect_summary": "Lucas calls it 'the gym towel'"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Lucas calls it 'the gym towel' | Lucas actually says 'Henry's lucky towel' | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_251",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Amelia",
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Ella",
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0001_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Actually, it's mainly for work use by Lucas",
+          "prior_incorrect_summary": "It's the chair robe for kids' use"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "It's the chair robe for kids' use | Actually, it's mainly for work use by Lucas | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Henry",
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_5",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "cloth_51",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_51_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "lighting fixture",
+          "evidence_quote": "located near the lighting fixture",
+          "subject_object_id": "cloth_51",
+          "subject_desc_excerpt": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the black and gold cloth located near the lighting fixt… near the lighting fixture Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the lighting fixture | Visibility timing (episode_info observed_list): at path index 65, cloth_51 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_goal_disambiguation_question",
+      "goal_id": "phase1_5",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "cloth_51",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "cloth_51",
+          "clarify_about": "relation"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure. | Visibility timing (episode_info observed_list): at path index 65, cloth_51 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 1,
+      "objects_not_yet_visible_at_waypoint": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Henry",
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "turn_kind": "user_goal_disambiguation_answer",
+      "goal_id": "phase1_5",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "cloth_51",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_51_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "arch",
+          "evidence_quote": "below the arch",
+          "subject_object_id": "cloth_51",
+          "subject_desc_excerpt": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the black and gold cloth located near the lighting fixt… below the arch Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 65, cloth_51 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Evelyn",
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_5",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "cloth_51",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0000_3",
+          "type": "alias",
+          "value": "Gran's fancy cloth",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Gran's fancy cloth | Visibility timing (episode_info observed_list): at path index 65, cloth_51 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_5",
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "visible_object_ids": [
+        "cloth_51"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "cloth_51",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Henry",
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_5",
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "visible_object_ids": [
+        "cloth_51"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "cloth_51",
+        "statue_308"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Henry",
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_5",
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "visible_object_ids": [
+        "cloth_51"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "cloth_51",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0000_5",
+          "type": "significance",
+          "value": "passed down from Evelyn's mother",
+          "person_id": "HY1NcmCgn3n_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | passed down from Evelyn's mother",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    },
+    {
+      "speaker": "Ella",
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "visible_object_ids": [
+        "cloth_51"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "mentioned_object_ids": [
+        "cloth_161",
+        "cloth_207",
+        "cloth_251",
+        "cloth_252",
+        "cloth_307",
+        "cloth_51",
+        "statue_308"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0000_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "primary_user",
+            "old": "Evelyn uses it most days",
+            "new": "Ella now uses it to decorate for holidays",
+            "plausible_speakers": [
+              "HY1NcmCgn3n_p1",
+              "HY1NcmCgn3n_p5"
+            ],
+            "event_id": "HY1NcmCgn3n_dyn_0000_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "fps": 4.0,
+    "total_frames": 74,
+    "path_poses": [
+      [
+        24.966712951660156,
+        0.0621795654296875,
+        2.682107448577881
+      ],
+      [
+        23.443397521972656,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        20.34339714050293,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        20.143396377563477,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        20.143396377563477,
+        0.0621795654296875,
+        -0.00247955322265625
+      ],
+      [
+        20.143396377563477,
+        0.0621795654296875,
+        -0.44757673144340515
+      ],
+      [
+        20.143396377563477,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        20.34339714050293,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        20.693397521972656,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        21.393396377563477,
+        0.0621795654296875,
+        0.797520637512207
+      ],
+      [
+        21.993396759033203,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        22.393396377563477,
+        0.0621795654296875,
+        0.24752044677734375
+      ],
+      [
+        22.546329498291016,
+        0.0621795654296875,
+        -0.3475213348865509
+      ],
+      [
+        22.393396377563477,
+        0.0621795654296875,
+        0.24752044677734375
+      ],
+      [
+        21.993396759033203,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        20.34339714050293,
+        0.0621795654296875,
+        1.6475200653076172
+      ],
+      [
+        19.443397521972656,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        16.315109252929688,
+        0.0621795654296875,
+        3.397520065307617
+      ],
+      [
+        13.34339714050293,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        12.393396377563477,
+        0.0621795654296875,
+        1.7475204467773438
+      ],
+      [
+        10.743396759033203,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        10.34339714050293,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        8.09339714050293,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        7.943397045135498,
+        0.0621795654296875,
+        -4.352479457855225
+      ],
+      [
+        7.018424034118652,
+        0.0621795654296875,
+        -5.207437992095947
+      ],
+      [
+        8.00180435180664,
+        0.46217966079711914,
+        -6.72880744934082
+      ],
+      [
+        6.243397235870361,
+        0.0621795654296875,
+        -5.502479553222656
+      ],
+      [
+        6.393397808074951,
+        0.0621795654296875,
+        -5.352479934692383
+      ],
+      [
+        7.943397045135498,
+        0.0621795654296875,
+        -4.352479457855225
+      ],
+      [
+        8.09339714050293,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        10.34339714050293,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        10.743396759033203,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        11.043397903442383,
+        0.0621795654296875,
+        0.797520637512207
+      ],
+      [
+        11.993396759033203,
+        0.0621795654296875,
+        0.8475208282470703
+      ],
+      [
+        12.543397903442383,
+        0.0621795654296875,
+        0.49752044677734375
+      ],
+      [
+        13.29029369354248,
+        0.0621795654296875,
+        -4.905582904815674
+      ],
+      [
+        13.143396377563477,
+        0.0621795654296875,
+        -5.0524797439575195
+      ],
+      [
+        13.043397903442383,
+        0.0621795654296875,
+        -5.752479553222656
+      ],
+      [
+        13.043397903442383,
+        0.0621795654296875,
+        -5.902479648590088
+      ],
+      [
+        13.22859001159668,
+        0.08217954635620117,
+        -6.951177597045898
+      ],
+      [
+        14.631260871887207,
+        0.08217954635620117,
+        -6.3508453369140625
+      ],
+      [
+        13.193397521972656,
+        0.0621795654296875,
+        -6.0524797439575195
+      ],
+      [
+        13.043397903442383,
+        0.0621795654296875,
+        -5.902479648590088
+      ],
+      [
+        12.543397903442383,
+        0.0621795654296875,
+        0.49752044677734375
+      ],
+      [
+        11.993396759033203,
+        0.0621795654296875,
+        0.8475208282470703
+      ],
+      [
+        11.043397903442383,
+        0.0621795654296875,
+        0.797520637512207
+      ],
+      [
+        10.743396759033203,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        10.34339714050293,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        9.09339714050293,
+        0.0621795654296875,
+        -1.2524795532226562
+      ],
+      [
+        8.793397903442383,
+        0.0621795654296875,
+        -1.6024794578552246
+      ],
+      [
+        8.59339714050293,
+        0.0621795654296875,
+        -1.8024797439575195
+      ],
+      [
+        8.39339828491211,
+        0.2621793746948242,
+        -1.8524794578552246
+      ],
+      [
+        8.319243431091309,
+        0.08163439482450485,
+        -3.9495158195495605
+      ],
+      [
+        8.09339714050293,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        7.943397045135498,
+        0.0621795654296875,
+        -4.352479457855225
+      ],
+      [
+        7.493397235870361,
+        0.0621795654296875,
+        -4.402479648590088
+      ],
+      [
+        7.193397045135498,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        6.9165730476379395,
+        0.08163439482450485,
+        -3.3491833209991455
+      ],
+      [
+        7.193397045135498,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        7.493397235870361,
+        0.0621795654296875,
+        -4.402479648590088
+      ],
+      [
+        7.943397045135498,
+        0.0621795654296875,
+        -4.352479457855225
+      ],
+      [
+        8.09339714050293,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        10.34339714050293,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        10.743396759033203,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        12.393396377563477,
+        0.0621795654296875,
+        1.7475204467773438
+      ],
+      [
+        13.34339714050293,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        19.443397521972656,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        20.34339714050293,
+        0.0621795654296875,
+        1.6475200653076172
+      ],
+      [
+        21.993396759033203,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        22.393396377563477,
+        0.0621795654296875,
+        0.24752044677734375
+      ],
+      [
+        23.293397903442383,
+        0.0621795654296875,
+        -0.8524799346923828
+      ],
+      [
+        23.493396759033203,
+        0.0621795654296875,
+        -1.0024795532226562
+      ],
+      [
+        23.993396759033203,
+        0.0621795654296875,
+        -1.0024795532226562
+      ],
+      [
+        25.05280113220215,
+        0.17345702648162842,
+        -0.32466045022010803
+      ]
+    ],
+    "num_path_poses": 74,
+    "total_waypoints": 74,
+    "path_waypoints_3d": [
+      [
+        24.966712951660156,
+        0.0621795654296875,
+        2.682107448577881
+      ],
+      [
+        23.443397521972656,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        20.34339714050293,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        20.143396377563477,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        20.143396377563477,
+        0.0621795654296875,
+        -0.00247955322265625
+      ],
+      [
+        20.143396377563477,
+        0.0621795654296875,
+        -0.44757673144340515
+      ],
+      [
+        20.143396377563477,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        20.34339714050293,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        20.693397521972656,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        21.393396377563477,
+        0.0621795654296875,
+        0.797520637512207
+      ],
+      [
+        21.993396759033203,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        22.393396377563477,
+        0.0621795654296875,
+        0.24752044677734375
+      ],
+      [
+        22.546329498291016,
+        0.0621795654296875,
+        -0.3475213348865509
+      ],
+      [
+        22.393396377563477,
+        0.0621795654296875,
+        0.24752044677734375
+      ],
+      [
+        21.993396759033203,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        20.34339714050293,
+        0.0621795654296875,
+        1.6475200653076172
+      ],
+      [
+        19.443397521972656,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        16.315109252929688,
+        0.0621795654296875,
+        3.397520065307617
+      ],
+      [
+        13.34339714050293,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        12.393396377563477,
+        0.0621795654296875,
+        1.7475204467773438
+      ],
+      [
+        10.743396759033203,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        10.34339714050293,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        8.09339714050293,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        7.943397045135498,
+        0.0621795654296875,
+        -4.352479457855225
+      ],
+      [
+        7.018424034118652,
+        0.0621795654296875,
+        -5.207437992095947
+      ],
+      [
+        8.00180435180664,
+        0.46217966079711914,
+        -6.72880744934082
+      ],
+      [
+        6.243397235870361,
+        0.0621795654296875,
+        -5.502479553222656
+      ],
+      [
+        6.393397808074951,
+        0.0621795654296875,
+        -5.352479934692383
+      ],
+      [
+        7.943397045135498,
+        0.0621795654296875,
+        -4.352479457855225
+      ],
+      [
+        8.09339714050293,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        10.34339714050293,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        10.743396759033203,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        11.043397903442383,
+        0.0621795654296875,
+        0.797520637512207
+      ],
+      [
+        11.993396759033203,
+        0.0621795654296875,
+        0.8475208282470703
+      ],
+      [
+        12.543397903442383,
+        0.0621795654296875,
+        0.49752044677734375
+      ],
+      [
+        13.29029369354248,
+        0.0621795654296875,
+        -4.905582904815674
+      ],
+      [
+        13.143396377563477,
+        0.0621795654296875,
+        -5.0524797439575195
+      ],
+      [
+        13.043397903442383,
+        0.0621795654296875,
+        -5.752479553222656
+      ],
+      [
+        13.043397903442383,
+        0.0621795654296875,
+        -5.902479648590088
+      ],
+      [
+        13.22859001159668,
+        0.08217954635620117,
+        -6.951177597045898
+      ],
+      [
+        14.631260871887207,
+        0.08217954635620117,
+        -6.3508453369140625
+      ],
+      [
+        13.193397521972656,
+        0.0621795654296875,
+        -6.0524797439575195
+      ],
+      [
+        13.043397903442383,
+        0.0621795654296875,
+        -5.902479648590088
+      ],
+      [
+        12.543397903442383,
+        0.0621795654296875,
+        0.49752044677734375
+      ],
+      [
+        11.993396759033203,
+        0.0621795654296875,
+        0.8475208282470703
+      ],
+      [
+        11.043397903442383,
+        0.0621795654296875,
+        0.797520637512207
+      ],
+      [
+        10.743396759033203,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        10.34339714050293,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        9.09339714050293,
+        0.0621795654296875,
+        -1.2524795532226562
+      ],
+      [
+        8.793397903442383,
+        0.0621795654296875,
+        -1.6024794578552246
+      ],
+      [
+        8.59339714050293,
+        0.0621795654296875,
+        -1.8024797439575195
+      ],
+      [
+        8.39339828491211,
+        0.2621793746948242,
+        -1.8524794578552246
+      ],
+      [
+        8.319243431091309,
+        0.08163439482450485,
+        -3.9495158195495605
+      ],
+      [
+        8.09339714050293,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        7.943397045135498,
+        0.0621795654296875,
+        -4.352479457855225
+      ],
+      [
+        7.493397235870361,
+        0.0621795654296875,
+        -4.402479648590088
+      ],
+      [
+        7.193397045135498,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        6.9165730476379395,
+        0.08163439482450485,
+        -3.3491833209991455
+      ],
+      [
+        7.193397045135498,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        7.493397235870361,
+        0.0621795654296875,
+        -4.402479648590088
+      ],
+      [
+        7.943397045135498,
+        0.0621795654296875,
+        -4.352479457855225
+      ],
+      [
+        8.09339714050293,
+        0.0621795654296875,
+        -4.202479839324951
+      ],
+      [
+        10.34339714050293,
+        0.0621795654296875,
+        0.3975200653076172
+      ],
+      [
+        10.743396759033203,
+        0.0621795654296875,
+        0.7475204467773438
+      ],
+      [
+        12.393396377563477,
+        0.0621795654296875,
+        1.7475204467773438
+      ],
+      [
+        13.34339714050293,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        19.443397521972656,
+        0.0621795654296875,
+        2.4975204467773438
+      ],
+      [
+        20.34339714050293,
+        0.0621795654296875,
+        1.6475200653076172
+      ],
+      [
+        21.993396759033203,
+        0.0621795654296875,
+        0.5975208282470703
+      ],
+      [
+        22.393396377563477,
+        0.0621795654296875,
+        0.24752044677734375
+      ],
+      [
+        23.293397903442383,
+        0.0621795654296875,
+        -0.8524799346923828
+      ],
+      [
+        23.493396759033203,
+        0.0621795654296875,
+        -1.0024795532226562
+      ],
+      [
+        23.993396759033203,
+        0.0621795654296875,
+        -1.0024795532226562
+      ],
+      [
+        25.05280113220215,
+        0.17345702648162842,
+        -0.32466045022010803
+      ]
+    ]
+  },
+  "turns": [
+    {
+      "speaker": "Ella",
+      "text": "Go to the red and yellow cloth located to the right of the picture.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_207_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "picture",
+          "evidence_quote": "located to the right of the picture",
+          "subject_object_id": "cloth_207",
+          "subject_desc_excerpt": "red and yellow cloth located to the right of the picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the red and yellow cloth located to the right of the pi… to the right of the picture Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located to the right of the picture | Visibility timing (episode_info observed_list): at path index 0, cloth_207 (first in view @ waypoint 34) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          24.966712951660156,
+          0.0621795654296875,
+          2.682107448577881
+        ],
+        "rotation": [
+          0.0,
+          0.6632139282866167,
+          0.0,
+          0.748429880033283
+        ]
+      },
+      "position_end": {
+        "position": [
+          24.966712951660156,
+          0.0621795654296875,
+          2.682107448577881
+        ],
+        "rotation": [
+          0.0,
+          0.6632139282866167,
+          0.0,
+          0.748429880033283
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Would you like me to get started now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          24.966712951660156,
+          0.0621795654296875,
+          2.682107448577881
+        ],
+        "rotation": [
+          0.0,
+          0.6632139282866167,
+          0.0,
+          0.748429880033283
+        ]
+      },
+      "position_end": {
+        "position": [
+          24.966712951660156,
+          0.0621795654296875,
+          2.682107448577881
+        ],
+        "rotation": [
+          0.0,
+          0.6632139282866167,
+          0.0,
+          0.748429880033283
+        ]
+      }
+    },
+    {
+      "speaker": "Ella",
+      "text": "Yes, please go ahead.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, cloth_207 (first in view @ waypoint 34) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          24.966712951660156,
+          0.0621795654296875,
+          2.682107448577881
+        ],
+        "rotation": [
+          0.0,
+          0.6632139282866167,
+          0.0,
+          0.748429880033283
+        ]
+      },
+      "position_end": {
+        "position": [
+          24.966712951660156,
+          0.0621795654296875,
+          2.682107448577881
+        ],
+        "rotation": [
+          0.0,
+          0.6632139282866167,
+          0.0,
+          0.748429880033283
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "We usually call that my painting mat around here.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 6,
+      "waypoint_end": 6,
+      "path_pose_index_start": 6,
+      "path_pose_index_end": 6,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0002_3",
+          "type": "alias",
+          "value": "my painting mat",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my painting mat | Visibility timing (episode_info observed_list): at path index 6, cloth_207 (first in view @ waypoint 34) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 6,
+      "frame_end": 6,
+      "frame_idx": 6,
+      "time_start_s": 1.5,
+      "time_end_s": 1.5,
+      "image_path": "frame_0006.png",
+      "position_start": {
+        "position": [
+          20.143396377563477,
+          0.0621795654296875,
+          0.3975200653076172
+        ],
+        "rotation": [
+          0.0,
+          -0.9238795325112868,
+          0.0,
+          0.38268343236508967
+        ]
+      },
+      "position_end": {
+        "position": [
+          20.143396377563477,
+          0.0621795654296875,
+          0.3975200653076172
+        ],
+        "rotation": [
+          0.0,
+          -0.9238795325112868,
+          0.0,
+          0.38268343236508967
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I reached the correct location?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      }
+    },
+    {
+      "speaker": "Ella",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      }
+    },
+    {
+      "speaker": "Ella",
+      "text": "That one's my favorite for painting.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0002_5",
+          "type": "significance",
+          "value": "it's Ella's favorite for painting",
+          "person_id": "HY1NcmCgn3n_p5",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | it's Ella's favorite for painting",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Head to the cloth embroidered with gold and silver threads.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_307_0",
+          "type": "attribute",
+          "key": "pattern",
+          "value": "embroidered with gold and silver threads",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "embroidered with gold and silver threads"
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [
+        "cloth_307"
+      ],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "embroidered with gold and silver threads",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Shall I continue with your request?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Yes, please do.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "It's near the arch, if that helps.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_307_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "arch",
+          "evidence_quote": "located near the arch",
+          "subject_object_id": "cloth_307",
+          "subject_desc_excerpt": "the cloth that is embroidered with gold and silver threads, which is located near the arch.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cloth that is embroidered with gold and silver… near the arch Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the arch",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Henry owns the red craft cloth.",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0002_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Henry owns the red craft cloth"
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Henry owns the red craft cloth",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "We sometimes call that the fancy embroidered cloth.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 38,
+      "waypoint_end": 38,
+      "path_pose_index_start": 38,
+      "path_pose_index_end": 38,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0005_3",
+          "type": "alias",
+          "value": "the fancy embroidered cloth",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p2",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the fancy embroidered cloth",
+      "frame_start": 38,
+      "frame_end": 38,
+      "frame_idx": 38,
+      "time_start_s": 9.5,
+      "time_end_s": 9.5,
+      "image_path": "frame_0038.png",
+      "position_start": {
+        "position": [
+          13.043397903442383,
+          0.0621795654296875,
+          -5.902479648590088
+        ],
+        "rotation": [
+          0.0,
+          -0.08728396386136497,
+          0.0,
+          0.9961834718828897
+        ]
+      },
+      "position_end": {
+        "position": [
+          13.043397903442383,
+          0.0621795654296875,
+          -5.902479648590088
+        ],
+        "rotation": [
+          0.0,
+          -0.08728396386136497,
+          0.0,
+          0.9961834718828897
+        ]
+      }
+    },
+    {
+      "speaker": "Henry",
+      "text": "Oh, that's my lucky towel, by the way—we just passed it.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 39,
+      "waypoint_end": 39,
+      "path_pose_index_start": 39,
+      "path_pose_index_end": 39,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0003_3",
+          "type": "alias",
+          "value": "Henry's lucky towel",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_251"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_251",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | Henry's lucky towel",
+      "frame_start": 39,
+      "frame_end": 39,
+      "frame_idx": 39,
+      "time_start_s": 9.75,
+      "time_end_s": 9.75,
+      "image_path": "frame_0039.png",
+      "position_start": {
+        "position": [
+          13.22859001159668,
+          0.08217954635620117,
+          -6.951177597045898
+        ],
+        "rotation": [
+          0.0,
+          -0.8347063601561607,
+          0.0,
+          0.5506952808176712
+        ]
+      },
+      "position_end": {
+        "position": [
+          13.22859001159668,
+          0.08217954635620117,
+          -6.951177597045898
+        ],
+        "rotation": [
+          0.0,
+          -0.8347063601561607,
+          0.0,
+          0.5506952808176712
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "That cloth is now mainly used as a keepsake instead of for family ceremonies.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 48,
+      "waypoint_end": 48,
+      "path_pose_index_start": 48,
+      "path_pose_index_end": 48,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0004_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "significance",
+            "old": "used in family ceremonies",
+            "new": "now mainly used as a keepsake",
+            "plausible_speakers": [
+              "HY1NcmCgn3n_p1",
+              "HY1NcmCgn3n_p3"
+            ],
+            "event_id": "HY1NcmCgn3n_dyn_0004_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_252",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 48,
+      "frame_end": 48,
+      "frame_idx": 48,
+      "time_start_s": 12.0,
+      "time_end_s": 12.0,
+      "image_path": "frame_0048.png",
+      "position_start": {
+        "position": [
+          9.09339714050293,
+          0.0621795654296875,
+          -1.2524795532226562
+        ],
+        "rotation": [
+          0.0,
+          0.3469457215949084,
+          0.0,
+          0.9378852095363208
+        ]
+      },
+      "position_end": {
+        "position": [
+          9.09339714050293,
+          0.0621795654296875,
+          -1.2524795532226562
+        ],
+        "rotation": [
+          0.0,
+          0.3469457215949084,
+          0.0,
+          0.9378852095363208
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Wait, that's not right—actually, I own it, but Ella is the one who mainly uses it.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0002_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Actually, Amelia owns it, but Ella mainly uses it",
+          "prior_incorrect_summary": "Henry owns the red craft cloth"
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_207"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_207"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_207",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Henry owns the red craft cloth | Actually, Amelia owns it, but Ella mainly uses it | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.543397903442383,
+          0.0621795654296875,
+          0.49752044677734375
+        ],
+        "rotation": [
+          0.0,
+          -0.06862804105240151,
+          0.0,
+          0.997642316655278
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I arrive at the right location?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "path_pose_index_start": 57,
+      "path_pose_index_end": 57,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "frame_start": 57,
+      "frame_end": 57,
+      "frame_idx": 57,
+      "time_start_s": 14.25,
+      "time_end_s": 14.25,
+      "image_path": "frame_0057.png",
+      "position_start": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      },
+      "position_end": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Yes, that's correct.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "path_pose_index_start": 57,
+      "path_pose_index_end": 57,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 57,
+      "frame_end": 57,
+      "frame_idx": 57,
+      "time_start_s": 14.25,
+      "time_end_s": 14.25,
+      "image_path": "frame_0057.png",
+      "position_start": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      },
+      "position_end": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "I display this one for special meals.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "path_pose_index_start": 57,
+      "path_pose_index_end": 57,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0005_5",
+          "type": "significance",
+          "value": "Amelia displays it for special meals",
+          "person_id": "HY1NcmCgn3n_p3",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_307"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_307",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | Amelia displays it for special meals",
+      "frame_start": 57,
+      "frame_end": 57,
+      "frame_idx": 57,
+      "time_start_s": 14.25,
+      "time_end_s": 14.25,
+      "image_path": "frame_0057.png",
+      "position_start": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      },
+      "position_end": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "Go to the statue of a man located near the arch.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "path_pose_index_start": 57,
+      "path_pose_index_end": 57,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_statue_308_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "arch",
+          "evidence_quote": "located near the arch",
+          "subject_object_id": "statue_308",
+          "subject_desc_excerpt": "statue of a man located near the arch and picture.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [
+        "statue_308"
+      ],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the statue of a man located near the arch and picture. near the arch Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "frame_start": 57,
+      "frame_end": 57,
+      "frame_idx": 57,
+      "time_start_s": 14.25,
+      "time_end_s": 14.25,
+      "image_path": "frame_0057.png",
+      "position_start": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      },
+      "position_end": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I proceed with that now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "path_pose_index_start": 57,
+      "path_pose_index_end": 57,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 57,
+      "frame_end": 57,
+      "frame_idx": 57,
+      "time_start_s": 14.25,
+      "time_end_s": 14.25,
+      "image_path": "frame_0057.png",
+      "position_start": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      },
+      "position_end": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "Yes, go ahead.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 57,
+      "waypoint_end": 57,
+      "path_pose_index_start": 57,
+      "path_pose_index_end": 57,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_307",
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 57,
+      "frame_end": 57,
+      "frame_idx": 57,
+      "time_start_s": 14.25,
+      "time_end_s": 14.25,
+      "image_path": "frame_0057.png",
+      "position_start": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      },
+      "position_end": {
+        "position": [
+          6.9165730476379395,
+          0.08163439482450485,
+          -3.3491833209991455
+        ],
+        "rotation": [
+          0.0,
+          -0.15620993318324644,
+          0.0,
+          0.9877238767868709
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "We usually call that the old saint.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0024_3",
+          "type": "alias",
+          "value": "the old saint",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the old saint",
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      },
+      "position_end": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I made it to the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ],
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      },
+      "position_end": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "Yes, that's right.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "statue_308"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "statue_308",
+          "category": "statue",
+          "short_referent": "the statue"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      },
+      "position_end": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "Go to the cloth that's a christian robe.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_252_0",
+          "type": "attribute",
+          "key": "style",
+          "value": "christian robe",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "a christian robe"
+        }
+      ],
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [
+        "cloth_252"
+      ],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "a christian robe",
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      },
+      "position_end": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Would you like me to move there now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      },
+      "position_end": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "Yes, please do.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 58,
+      "waypoint_end": 58,
+      "path_pose_index_start": 58,
+      "path_pose_index_end": 58,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "statue_308"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 58,
+      "frame_end": 58,
+      "frame_idx": 58,
+      "time_start_s": 14.5,
+      "time_end_s": 14.5,
+      "image_path": "frame_0058.png",
+      "position_start": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      },
+      "position_end": {
+        "position": [
+          7.193397045135498,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.4718582489282607,
+          0.0,
+          0.8816744256914543
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "We call that the church robe.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 59,
+      "waypoint_end": 59,
+      "path_pose_index_start": 59,
+      "path_pose_index_end": 59,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0004_3",
+          "type": "alias",
+          "value": "the church robe",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the church robe",
+      "frame_start": 59,
+      "frame_end": 59,
+      "frame_idx": 59,
+      "time_start_s": 14.75,
+      "time_end_s": 14.75,
+      "image_path": "frame_0059.png",
+      "position_start": {
+        "position": [
+          7.493397235870361,
+          0.0621795654296875,
+          -4.402479648590088
+        ],
+        "rotation": [
+          0.0,
+          -0.7451281730134289,
+          0.0,
+          0.6669212890451688
+        ]
+      },
+      "position_end": {
+        "position": [
+          7.493397235870361,
+          0.0621795654296875,
+          -4.402479648590088
+        ],
+        "rotation": [
+          0.0,
+          -0.7451281730134289,
+          0.0,
+          0.6669212890451688
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I reached the correct spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "Yes, that's it.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "That one is used in family ceremonies.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0004_5",
+          "type": "significance",
+          "value": "used in family ceremonies",
+          "person_id": "HY1NcmCgn3n_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_252"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_252",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | used in family ceremonies",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Head to the blue and gold cloth.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_161_0",
+          "type": "attribute",
+          "key": "color",
+          "value": "blue and gold",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "blue and gold robe"
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "blue and gold robe",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I start heading that way now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Yes, please go.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "It's next to a column.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_161_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "next_to",
+          "object": "column",
+          "evidence_quote": "next to a column",
+          "subject_object_id": "cloth_161",
+          "subject_desc_excerpt": "blue and gold robe located on a chair next to a column and a decorative plant.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the blue and gold robe located on a chair next to a col… near the column Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: next to a column",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "We call that Lucas's blue robe.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0001_3",
+          "type": "alias",
+          "value": "Lucas's blue robe",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Lucas's blue robe",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "I usually use that towel after sports practice.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0003_2",
+          "type": "routine_use",
+          "value": "uses it after sports practice",
+          "person_id": "HY1NcmCgn3n_p4",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_251"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_251",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p2",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | uses it after sports practice",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "I call it 'the gym towel.'",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0003_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Lucas calls it 'the gym towel'"
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_251"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_251",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p2",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Lucas calls it 'the gym towel'",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Ella",
+      "text": "It's the chair robe for kids' use.",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "path_pose_index_start": 64,
+      "path_pose_index_end": 64,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0001_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "It's the chair robe for kids' use"
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "It's the chair robe for kids' use",
+      "frame_start": 64,
+      "frame_end": 64,
+      "frame_idx": 64,
+      "time_start_s": 16.0,
+      "time_end_s": 16.0,
+      "image_path": "frame_0064.png",
+      "position_start": {
+        "position": [
+          12.393396377563477,
+          0.0621795654296875,
+          1.7475204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.8999011006819014,
+          0.0,
+          0.43609403686762627
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.393396377563477,
+          0.0621795654296875,
+          1.7475204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.8999011006819014,
+          0.0,
+          0.43609403686762627
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I make it to the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "path_pose_index_start": 65,
+      "path_pose_index_end": 65,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "frame_start": 65,
+      "frame_end": 65,
+      "frame_idx": 65,
+      "time_start_s": 16.25,
+      "time_end_s": 16.25,
+      "image_path": "frame_0065.png",
+      "position_start": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Lucas",
+      "text": "Actually, I say 'Henry's lucky towel.'",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 61,
+      "waypoint_end": 61,
+      "path_pose_index_start": 61,
+      "path_pose_index_end": 61,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0003_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Lucas actually says 'Henry's lucky towel'",
+          "prior_incorrect_summary": "Lucas calls it 'the gym towel'"
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_251",
+        "cloth_252"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_251"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_251",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p2",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Lucas calls it 'the gym towel' | Lucas actually says 'Henry's lucky towel' | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 61,
+      "frame_end": 61,
+      "frame_idx": 61,
+      "time_start_s": 15.25,
+      "time_end_s": 15.25,
+      "image_path": "frame_0061.png",
+      "position_start": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      },
+      "position_end": {
+        "position": [
+          8.09339714050293,
+          0.0621795654296875,
+          -4.202479839324951
+        ],
+        "rotation": [
+          0.0,
+          -0.9742429687317873,
+          0.0,
+          0.22550086003533118
+        ]
+      }
+    },
+    {
+      "speaker": "Amelia",
+      "text": "Looks right to me.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "path_pose_index_start": 65,
+      "path_pose_index_end": 65,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p3",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 65,
+      "frame_end": 65,
+      "frame_idx": 65,
+      "time_start_s": 16.25,
+      "time_end_s": 16.25,
+      "image_path": "frame_0065.png",
+      "position_start": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Ella",
+      "text": "No, it's mainly for work use by Lucas.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 64,
+      "waypoint_end": 64,
+      "path_pose_index_start": 64,
+      "path_pose_index_end": 64,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0001_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "Actually, it's mainly for work use by Lucas",
+          "prior_incorrect_summary": "It's the chair robe for kids' use"
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_161"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_161",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "It's the chair robe for kids' use | Actually, it's mainly for work use by Lucas | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 64,
+      "frame_end": 64,
+      "frame_idx": 64,
+      "time_start_s": 16.0,
+      "time_end_s": 16.0,
+      "image_path": "frame_0064.png",
+      "position_start": {
+        "position": [
+          12.393396377563477,
+          0.0621795654296875,
+          1.7475204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.8999011006819014,
+          0.0,
+          0.43609403686762627
+        ]
+      },
+      "position_end": {
+        "position": [
+          12.393396377563477,
+          0.0621795654296875,
+          1.7475204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.8999011006819014,
+          0.0,
+          0.43609403686762627
+        ]
+      }
+    },
+    {
+      "speaker": "Henry",
+      "text": "Go to the black and gold cloth near the lighting fixture.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_5",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "path_pose_index_start": 65,
+      "path_pose_index_end": 65,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_51_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "lighting fixture",
+          "evidence_quote": "located near the lighting fixture",
+          "subject_object_id": "cloth_51",
+          "subject_desc_excerpt": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the black and gold cloth located near the lighting fixt… near the lighting fixture Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the lighting fixture | Visibility timing (episode_info observed_list): at path index 65, cloth_51 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 65,
+      "frame_end": 65,
+      "frame_idx": 65,
+      "time_start_s": 16.25,
+      "time_end_s": 16.25,
+      "image_path": "frame_0065.png",
+      "position_start": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is there something else you can tell me about it?",
+      "turn_type": "robot_goal_disambiguation_question",
+      "phase": 1,
+      "goal_id": "phase1_5",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "path_pose_index_start": 65,
+      "path_pose_index_end": 65,
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "cloth_51",
+          "clarify_about": "relation"
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure. | Visibility timing (episode_info observed_list): at path index 65, cloth_51 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 65,
+      "frame_end": 65,
+      "frame_idx": 65,
+      "time_start_s": 16.25,
+      "time_end_s": 16.25,
+      "image_path": "frame_0065.png",
+      "position_start": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Henry",
+      "text": "It's also below the arch.",
+      "turn_type": "user_goal_disambiguation_answer",
+      "phase": 1,
+      "goal_id": "phase1_5",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "path_pose_index_start": 65,
+      "path_pose_index_end": 65,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "HY1NcmCgn3n_pf_cloth_51_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "arch",
+          "evidence_quote": "below the arch",
+          "subject_object_id": "cloth_51",
+          "subject_desc_excerpt": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the black and gold cloth located near the lighting fixt… below the arch Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 65, cloth_51 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 65,
+      "frame_end": 65,
+      "frame_idx": 65,
+      "time_start_s": 16.25,
+      "time_end_s": 16.25,
+      "image_path": "frame_0065.png",
+      "position_start": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Evelyn",
+      "text": "We sometimes call that Gran's fancy cloth.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_5",
+      "waypoint_start": 65,
+      "waypoint_end": 65,
+      "path_pose_index_start": 65,
+      "path_pose_index_end": 65,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0000_3",
+          "type": "alias",
+          "value": "Gran's fancy cloth",
+          "person_id": null,
+          "speaker_id": "HY1NcmCgn3n_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_161"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p1",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | Gran's fancy cloth | Visibility timing (episode_info observed_list): at path index 65, cloth_51 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 65,
+      "frame_end": 65,
+      "frame_idx": 65,
+      "time_start_s": 16.25,
+      "time_end_s": 16.25,
+      "image_path": "frame_0065.png",
+      "position_start": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          13.34339714050293,
+          0.0621795654296875,
+          2.4975204467773438
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I arrived at the correct location?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_5",
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "path_pose_index_start": 72,
+      "path_pose_index_end": 72,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_51"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "frame_start": 72,
+      "frame_end": 72,
+      "frame_idx": 72,
+      "time_start_s": 18.0,
+      "time_end_s": 18.0,
+      "image_path": "frame_0072.png",
+      "position_start": {
+        "position": [
+          23.993396759033203,
+          0.0621795654296875,
+          -1.0024795532226562
+        ],
+        "rotation": [
+          0.0,
+          -0.8771946903482787,
+          0.0,
+          0.480134851083305
+        ]
+      },
+      "position_end": {
+        "position": [
+          23.993396759033203,
+          0.0621795654296875,
+          -1.0024795532226562
+        ],
+        "rotation": [
+          0.0,
+          -0.8771946903482787,
+          0.0,
+          0.480134851083305
+        ]
+      }
+    },
+    {
+      "speaker": "Henry",
+      "text": "Yes, that's the spot.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_5",
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "path_pose_index_start": 72,
+      "path_pose_index_end": 72,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cloth_51"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 72,
+      "frame_end": 72,
+      "frame_idx": 72,
+      "time_start_s": 18.0,
+      "time_end_s": 18.0,
+      "image_path": "frame_0072.png",
+      "position_start": {
+        "position": [
+          23.993396759033203,
+          0.0621795654296875,
+          -1.0024795532226562
+        ],
+        "rotation": [
+          0.0,
+          -0.8771946903482787,
+          0.0,
+          0.480134851083305
+        ]
+      },
+      "position_end": {
+        "position": [
+          23.993396759033203,
+          0.0621795654296875,
+          -1.0024795532226562
+        ],
+        "rotation": [
+          0.0,
+          -0.8771946903482787,
+          0.0,
+          0.480134851083305
+        ]
+      }
+    },
+    {
+      "speaker": "Henry",
+      "text": "That was passed down from Evelyn's mother.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_5",
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "path_pose_index_start": 72,
+      "path_pose_index_end": 72,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "HY1NcmCgn3n_sf_0000_5",
+          "type": "significance",
+          "value": "passed down from Evelyn's mother",
+          "person_id": "HY1NcmCgn3n_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_51"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p4",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | passed down from Evelyn's mother",
+      "frame_start": 72,
+      "frame_end": 72,
+      "frame_idx": 72,
+      "time_start_s": 18.0,
+      "time_end_s": 18.0,
+      "image_path": "frame_0072.png",
+      "position_start": {
+        "position": [
+          23.993396759033203,
+          0.0621795654296875,
+          -1.0024795532226562
+        ],
+        "rotation": [
+          0.0,
+          -0.8771946903482787,
+          0.0,
+          0.480134851083305
+        ]
+      },
+      "position_end": {
+        "position": [
+          23.993396759033203,
+          0.0621795654296875,
+          -1.0024795532226562
+        ],
+        "rotation": [
+          0.0,
+          -0.8771946903482787,
+          0.0,
+          0.480134851083305
+        ]
+      }
+    },
+    {
+      "speaker": "Ella",
+      "text": "I use that one now to decorate for holidays.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 72,
+      "waypoint_end": 72,
+      "path_pose_index_start": 72,
+      "path_pose_index_end": 72,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "HY1NcmCgn3n_dyn_0000_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "primary_user",
+            "old": "Evelyn uses it most days",
+            "new": "Ella now uses it to decorate for holidays",
+            "plausible_speakers": [
+              "HY1NcmCgn3n_p1",
+              "HY1NcmCgn3n_p5"
+            ],
+            "event_id": "HY1NcmCgn3n_dyn_0000_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "cloth_51"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cloth_51"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cloth_51",
+          "category": "cloth",
+          "short_referent": "the cloth"
+        }
+      ],
+      "speaker_person_id": "HY1NcmCgn3n_p5",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 72,
+      "frame_end": 72,
+      "frame_idx": 72,
+      "time_start_s": 18.0,
+      "time_end_s": 18.0,
+      "image_path": "frame_0072.png",
+      "position_start": {
+        "position": [
+          23.993396759033203,
+          0.0621795654296875,
+          -1.0024795532226562
+        ],
+        "rotation": [
+          0.0,
+          -0.8771946903482787,
+          0.0,
+          0.480134851083305
+        ]
+      },
+      "position_end": {
+        "position": [
+          23.993396759033203,
+          0.0621795654296875,
+          -1.0024795532226562
+        ],
+        "rotation": [
+          0.0,
+          -0.8771946903482787,
+          0.0,
+          0.480134851083305
+        ]
+      }
+    }
+  ],
+  "surface_validation": {
+    "mode": "all",
+    "rules": {
+      "kind": "rules",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "llm": {
+      "kind": "llm",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      }
+    },
+    "structured": {
+      "kind": "structured",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "combined_issues": [],
+    "combined_summary": {
+      "critical": 0,
+      "warning": 0,
+      "major": 0,
+      "info": 0
+    }
+  },
+  "delayed_dynamic_reorder": {
+    "target_gap": 4,
+    "max_gap": 6,
+    "avoid_correction_turns": true,
+    "moves": [
+      {
+        "correction_id": "HY1NcmCgn3n_dyn_0002_1",
+        "misbelief_index": 11,
+        "old_correction_index": 12,
+        "new_correction_index": 15,
+        "old_gap": 1,
+        "new_gap": 4
+      },
+      {
+        "correction_id": "HY1NcmCgn3n_dyn_0003_1",
+        "misbelief_index": 38,
+        "old_correction_index": 39,
+        "new_correction_index": 42,
+        "old_gap": 1,
+        "new_gap": 4
+      },
+      {
+        "correction_id": "HY1NcmCgn3n_dyn_0001_1",
+        "misbelief_index": 39,
+        "old_correction_index": 40,
+        "new_correction_index": 43,
+        "old_gap": 1,
+        "new_gap": 4
+      }
+    ]
+  }
+}

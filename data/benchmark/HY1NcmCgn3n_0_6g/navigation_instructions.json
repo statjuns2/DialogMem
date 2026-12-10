@@ -1,0 +1,5578 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "HY1NcmCgn3n_0_6g",
+ "scene_id": "HY1NcmCgn3n",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: blue and gold robe",
+   "instruction_en": "Go to the blue and gold robe.",
+   "object_id": "cloth_161",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cloth_161",
+    "position_3d": [
+     16.31511,
+     0.9158,
+     3.96454
+    ],
+    "semantic_id": 161,
+    "first_observed_pose": {
+     "position": [
+      19.443397521972656,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      0.7989000000316518,
+      0.0,
+      0.6014638725222212
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.03466796875,
+    "label": "blue and gold robe located on a chair next to a column and a decorative plant.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "attribute",
+     "evidence_text": "blue and gold robe"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"Lucas's blue robe\"",
+   "instruction_en": "Go to the cloth that Amelia calls Lucas's blue robe.",
+   "object_id": "cloth_161",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cloth_161",
+    "position_3d": [
+     16.31511,
+     0.9158,
+     3.96454
+    ],
+    "semantic_id": 161,
+    "first_observed_pose": {
+     "position": [
+      19.443397521972656,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      0.7989000000316518,
+      0.0,
+      0.6014638725222212
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.03466796875,
+    "label": "blue and gold robe located on a chair next to a column and a decorative plant.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Lucas's blue robe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: blue and gold robe; social: Amelia calls it \"Lucas's blue robe\"",
+   "instruction_en": "Go to the blue and gold robe that Amelia calls Lucas's blue robe.",
+   "object_id": "cloth_161",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cloth_161",
+    "position_3d": [
+     16.31511,
+     0.9158,
+     3.96454
+    ],
+    "semantic_id": 161,
+    "first_observed_pose": {
+     "position": [
+      19.443397521972656,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      0.7989000000316518,
+      0.0,
+      0.6014638725222212
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.03466796875,
+    "label": "blue and gold robe located on a chair next to a column and a decorative plant.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "attribute",
+     "evidence_text": "blue and gold robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Lucas's blue robe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: blue and gold robe; episodic: seen on the way to the statue",
+   "instruction_en": "Go to the blue and gold robe that was seen on the way to the statue.",
+   "object_id": "cloth_161",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cloth_161",
+    "position_3d": [
+     16.31511,
+     0.9158,
+     3.96454
+    ],
+    "semantic_id": 161,
+    "first_observed_pose": {
+     "position": [
+      19.443397521972656,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      0.7989000000316518,
+      0.0,
+      0.6014638725222212
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.03466796875,
+    "label": "blue and gold robe located on a chair next to a column and a decorative plant.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "attribute",
+     "evidence_text": "blue and gold robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: blue and gold robe; episodic: seen on the way to the statue; social: Amelia calls it \"Lucas's blue robe\"",
+   "instruction_en": "Go to the blue and gold robe that was seen on the way to the statue and is called Lucas's blue robe by Amelia.",
+   "object_id": "cloth_161",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cloth_161",
+    "position_3d": [
+     16.31511,
+     0.9158,
+     3.96454
+    ],
+    "semantic_id": 161,
+    "first_observed_pose": {
+     "position": [
+      19.443397521972656,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      0.7989000000316518,
+      0.0,
+      0.6014638725222212
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.03466796875,
+    "label": "blue and gold robe located on a chair next to a column and a decorative plant.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "attribute",
+     "evidence_text": "blue and gold robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Lucas's blue robe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_6",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located on a chair",
+   "instruction_en": "Go to the cloth located on a chair.",
+   "object_id": "cloth_161",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cloth_161",
+    "position_3d": [
+     16.31511,
+     0.9158,
+     3.96454
+    ],
+    "semantic_id": 161,
+    "first_observed_pose": {
+     "position": [
+      19.443397521972656,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      0.7989000000316518,
+      0.0,
+      0.6014638725222212
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.03466796875,
+    "label": "blue and gold robe located on a chair next to a column and a decorative plant.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "relation",
+     "evidence_text": "located on a chair"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_7",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the cloth we came across twice.",
+   "object_id": "cloth_161",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cloth_161",
+    "position_3d": [
+     16.31511,
+     0.9158,
+     3.96454
+    ],
+    "semantic_id": 161,
+    "first_observed_pose": {
+     "position": [
+      19.443397521972656,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      0.7989000000316518,
+      0.0,
+      0.6014638725222212
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.03466796875,
+    "label": "blue and gold robe located on a chair next to a column and a decorative plant.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_8",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: Actually, Amelia owns it, but Ella mainly uses it",
+   "instruction_en": "Go to the cloth that is owned by Amelia but mainly used by Ella.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "dynamics",
+     "evidence_text": "Actually, Amelia owns it, but Ella mainly uses it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located on a chair; social: Amelia calls it \"Lucas's blue robe\"",
+   "instruction_en": "Go to the cloth located on a chair that Amelia calls Lucas's blue robe.",
+   "object_id": "cloth_161",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cloth_161",
+    "position_3d": [
+     16.31511,
+     0.9158,
+     3.96454
+    ],
+    "semantic_id": 161,
+    "first_observed_pose": {
+     "position": [
+      19.443397521972656,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      0.7989000000316518,
+      0.0,
+      0.6014638725222212
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.03466796875,
+    "label": "blue and gold robe located on a chair next to a column and a decorative plant.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "relation",
+     "evidence_text": "located on a chair"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Lucas's blue robe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: blue and gold robe; episodic: we came across it twice",
+   "instruction_en": "Go to the blue and gold robe we came across twice.",
+   "object_id": "cloth_161",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "cloth_161",
+    "position_3d": [
+     16.31511,
+     0.9158,
+     3.96454
+    ],
+    "semantic_id": 161,
+    "first_observed_pose": {
+     "position": [
+      19.443397521972656,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      0.7989000000316518,
+      0.0,
+      0.6014638725222212
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      13.34339714050293,
+      0.0621795654296875,
+      2.4975204467773438
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.03466796875,
+    "label": "blue and gold robe located on a chair next to a column and a decorative plant.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 16,
+    "observed_path_pose_indices": [
+     16
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "attribute",
+     "evidence_text": "blue and gold robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_161",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_11",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social dynamics cues.",
+   "cue_summary": "perceptual: red and yellow cloth; episodic: we only came across it once; social: Actually, Amelia owns it, but Ella mainly uses it",
+   "instruction_en": "Go to the red and yellow cloth we only came across once that is owned by Amelia but mainly used by Ella.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "attribute",
+     "evidence_text": "red and yellow cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "dynamics",
+     "evidence_text": "Actually, Amelia owns it, but Ella mainly uses it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_12",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: red and yellow cloth",
+   "instruction_en": "Go to the red and yellow cloth.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "attribute",
+     "evidence_text": "red and yellow cloth"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_13",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the cloth that we only encountered once.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_14",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"Amelia's painting mat\"",
+   "instruction_en": "Go to the cloth that Amelia calls Amelia's painting mat.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Amelia's painting mat\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_15",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: red and yellow cloth; social: Actually, Amelia owns it, but Ella mainly uses it",
+   "instruction_en": "Go to the red and yellow cloth that actually belongs to Amelia but is mainly used by Ella.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "attribute",
+     "evidence_text": "red and yellow cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "dynamics",
+     "evidence_text": "Actually, Amelia owns it, but Ella mainly uses it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: red and yellow cloth; episodic: we only came across it once",
+   "instruction_en": "Go to the red and yellow cloth that we only came across once.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "attribute",
+     "evidence_text": "red and yellow cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: red and yellow cloth; episodic: we only came across it once; social: Amelia calls it \"Amelia's painting mat\"",
+   "instruction_en": "Go to the red and yellow cloth that we only saw once and that Amelia calls Amelia's painting mat.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "attribute",
+     "evidence_text": "red and yellow cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Amelia's painting mat\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_18",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located to the right of the picture",
+   "instruction_en": "Go to the cloth located to the right of the picture.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "relation",
+     "evidence_text": "located to the right of the picture"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_19",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 6th one we noticed",
+   "instruction_en": "Go to the cloth that was the 6th one we noticed.",
+   "object_id": "cloth_207",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "cloth_207",
+    "position_3d": [
+     13.4971,
+     0.71431,
+     -5.11239
+    ],
+    "semantic_id": 207,
+    "first_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804105240151,
+      0.0,
+      0.997642316655278
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      12.543397903442383,
+      0.0621795654296875,
+      0.49752044677734375
+     ],
+     "rotation": [
+      0.0,
+      -0.06862804200219731,
+      0.0,
+      0.9976423165899413
+     ]
+    },
+    "max_coverage": 0.009127604166666666,
+    "label": "red and yellow cloth located to the right of the picture.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 34,
+    "last_waypoint_idx": 34,
+    "observed_path_pose_indices": [
+     34
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_207",
+     "fact_type": "order",
+     "evidence_text": "it was the 6th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_20",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: Henry actually says 'Henry's lucky towel'",
+   "instruction_en": "Go to the cloth that Henry calls Henry's lucky towel.",
+   "object_id": "cloth_251",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cloth_251",
+    "position_3d": [
+     7.97002,
+     0.70574,
+     -1.19878
+    ],
+    "semantic_id": 251,
+    "label": "the red and gold cloth located below the arch and to the right of the lighting fixture.",
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429777719979,
+      0.0,
+      0.22550082097844026
+     ]
+    },
+    "max_coverage": 0.01404296875,
+    "room_id": "room_2",
+    "first_waypoint_idx": 29,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     29
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "dynamics",
+     "evidence_text": "Henry actually says 'Henry's lucky towel'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_21",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: red and gold cloth; social: Henry actually says 'Henry's lucky towel'",
+   "instruction_en": "Go to the red and gold cloth that Henry calls Henry's lucky towel.",
+   "object_id": "cloth_251",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cloth_251",
+    "position_3d": [
+     7.97002,
+     0.70574,
+     -1.19878
+    ],
+    "semantic_id": 251,
+    "label": "the red and gold cloth located below the arch and to the right of the lighting fixture.",
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429777719979,
+      0.0,
+      0.22550082097844026
+     ]
+    },
+    "max_coverage": 0.01404296875,
+    "room_id": "room_2",
+    "first_waypoint_idx": 29,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     29
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "attribute",
+     "evidence_text": "red and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "dynamics",
+     "evidence_text": "Henry actually says 'Henry's lucky towel'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_22",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: red and gold cloth; episodic: seen on the way to the statue",
+   "instruction_en": "Go to the red and gold cloth that was seen on the way to the statue.",
+   "object_id": "cloth_251",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cloth_251",
+    "position_3d": [
+     7.97002,
+     0.70574,
+     -1.19878
+    ],
+    "semantic_id": 251,
+    "label": "the red and gold cloth located below the arch and to the right of the lighting fixture.",
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429777719979,
+      0.0,
+      0.22550082097844026
+     ]
+    },
+    "max_coverage": 0.01404296875,
+    "room_id": "room_2",
+    "first_waypoint_idx": 29,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     29
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "attribute",
+     "evidence_text": "red and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_23",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: red and gold cloth; episodic: seen on the way to the statue; social: Henry actually says 'Henry's lucky towel'",
+   "instruction_en": "Go to the red and gold cloth that was seen on the way to the statue and that Henry calls Henry's lucky towel.",
+   "object_id": "cloth_251",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cloth_251",
+    "position_3d": [
+     7.97002,
+     0.70574,
+     -1.19878
+    ],
+    "semantic_id": 251,
+    "label": "the red and gold cloth located below the arch and to the right of the lighting fixture.",
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429777719979,
+      0.0,
+      0.22550082097844026
+     ]
+    },
+    "max_coverage": 0.01404296875,
+    "room_id": "room_2",
+    "first_waypoint_idx": 29,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     29
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "attribute",
+     "evidence_text": "red and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "dynamics",
+     "evidence_text": "Henry actually says 'Henry's lucky towel'"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_24",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: red and gold cloth",
+   "instruction_en": "Go to the red and gold cloth.",
+   "object_id": "cloth_251",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cloth_251",
+    "position_3d": [
+     7.97002,
+     0.70574,
+     -1.19878
+    ],
+    "semantic_id": 251,
+    "label": "the red and gold cloth located below the arch and to the right of the lighting fixture.",
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429777719979,
+      0.0,
+      0.22550082097844026
+     ]
+    },
+    "max_coverage": 0.01404296875,
+    "room_id": "room_2",
+    "first_waypoint_idx": 29,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     29
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "attribute",
+     "evidence_text": "red and gold cloth"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Henry calls it \"Henry's lucky towel\"",
+   "instruction_en": "Go to the cloth that Henry calls Henry's lucky towel.",
+   "object_id": "cloth_251",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cloth_251",
+    "position_3d": [
+     7.97002,
+     0.70574,
+     -1.19878
+    ],
+    "semantic_id": 251,
+    "label": "the red and gold cloth located below the arch and to the right of the lighting fixture.",
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429777719979,
+      0.0,
+      0.22550082097844026
+     ]
+    },
+    "max_coverage": 0.01404296875,
+    "room_id": "room_2",
+    "first_waypoint_idx": 29,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     29
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "shared-reference",
+     "evidence_text": "Henry calls it \"Henry's lucky towel\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: red and gold cloth; social: Henry calls it \"Henry's lucky towel\"",
+   "instruction_en": "Go to the red and gold cloth that Henry calls Henry's lucky towel.",
+   "object_id": "cloth_251",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cloth_251",
+    "position_3d": [
+     7.97002,
+     0.70574,
+     -1.19878
+    ],
+    "semantic_id": 251,
+    "label": "the red and gold cloth located below the arch and to the right of the lighting fixture.",
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429777719979,
+      0.0,
+      0.22550082097844026
+     ]
+    },
+    "max_coverage": 0.01404296875,
+    "room_id": "room_2",
+    "first_waypoint_idx": 29,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     29
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "attribute",
+     "evidence_text": "red and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "shared-reference",
+     "evidence_text": "Henry calls it \"Henry's lucky towel\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_28",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: red and gold cloth; episodic: we came across it twice",
+   "instruction_en": "Go to the red and gold cloth that we came across twice.",
+   "object_id": "cloth_251",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cloth_251",
+    "position_3d": [
+     7.97002,
+     0.70574,
+     -1.19878
+    ],
+    "semantic_id": 251,
+    "label": "the red and gold cloth located below the arch and to the right of the lighting fixture.",
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429777719979,
+      0.0,
+      0.22550082097844026
+     ]
+    },
+    "max_coverage": 0.01404296875,
+    "room_id": "room_2",
+    "first_waypoint_idx": 29,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     29
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "attribute",
+     "evidence_text": "red and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_29",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: red and gold cloth; episodic: seen on the way to the statue; social: Henry calls it \"Henry's lucky towel\"",
+   "instruction_en": "Go to the red and gold cloth you saw on the way to the statue that Henry calls Henry's lucky towel.",
+   "object_id": "cloth_251",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cloth_251",
+    "position_3d": [
+     7.97002,
+     0.70574,
+     -1.19878
+    ],
+    "semantic_id": 251,
+    "label": "the red and gold cloth located below the arch and to the right of the lighting fixture.",
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429777719979,
+      0.0,
+      0.22550082097844026
+     ]
+    },
+    "max_coverage": 0.01404296875,
+    "room_id": "room_2",
+    "first_waypoint_idx": 29,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     29
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "attribute",
+     "evidence_text": "red and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_251",
+     "fact_type": "shared-reference",
+     "evidence_text": "Henry calls it \"Henry's lucky towel\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_30",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: a christian robe",
+   "instruction_en": "Go to the christian robe.",
+   "object_id": "cloth_252",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cloth_252",
+    "position_3d": [
+     8.31356,
+     0.71106,
+     -1.58276
+    ],
+    "semantic_id": 252,
+    "first_observed_pose": {
+     "position": [
+      7.943397045135498,
+      0.0621795654296875,
+      -4.352479457855225
+     ],
+     "rotation": [
+      0.0,
+      -0.9238792283812378,
+      0.0,
+      0.38268416659915366
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      9.09339714050293,
+      0.0621795654296875,
+      -1.2524795532226562
+     ],
+     "rotation": [
+      0.0,
+      0.3469457201264362,
+      0.0,
+      0.9378852100795432
+     ]
+    },
+    "max_coverage": 0.27235026041666666,
+    "label": "cloth, a christian robe, located to the right of the lighting fixture and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     28,
+     29
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "attribute",
+     "evidence_text": "a christian robe"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_32",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously used in family ceremonies; now mainly used as a keepsake",
+   "instruction_en": "Go to the cloth that was once used in family ceremonies and is now mainly kept as a keepsake.",
+   "object_id": "cloth_252",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cloth_252",
+    "position_3d": [
+     8.31356,
+     0.71106,
+     -1.58276
+    ],
+    "semantic_id": 252,
+    "first_observed_pose": {
+     "position": [
+      7.943397045135498,
+      0.0621795654296875,
+      -4.352479457855225
+     ],
+     "rotation": [
+      0.0,
+      -0.9238792283812378,
+      0.0,
+      0.38268416659915366
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      9.09339714050293,
+      0.0621795654296875,
+      -1.2524795532226562
+     ],
+     "rotation": [
+      0.0,
+      0.3469457201264362,
+      0.0,
+      0.9378852100795432
+     ]
+    },
+    "max_coverage": 0.27235026041666666,
+    "label": "cloth, a christian robe, located to the right of the lighting fixture and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     28,
+     29
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "dynamics",
+     "evidence_text": "previously used in family ceremonies; now mainly used as a keepsake"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_33",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: a christian robe; social: previously used in family ceremonies; now mainly used as a keepsake",
+   "instruction_en": "Go to the christian robe that was previously used in family ceremonies and is now mainly kept as a keepsake.",
+   "object_id": "cloth_252",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cloth_252",
+    "position_3d": [
+     8.31356,
+     0.71106,
+     -1.58276
+    ],
+    "semantic_id": 252,
+    "first_observed_pose": {
+     "position": [
+      7.943397045135498,
+      0.0621795654296875,
+      -4.352479457855225
+     ],
+     "rotation": [
+      0.0,
+      -0.9238792283812378,
+      0.0,
+      0.38268416659915366
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      9.09339714050293,
+      0.0621795654296875,
+      -1.2524795532226562
+     ],
+     "rotation": [
+      0.0,
+      0.3469457201264362,
+      0.0,
+      0.9378852100795432
+     ]
+    },
+    "max_coverage": 0.27235026041666666,
+    "label": "cloth, a christian robe, located to the right of the lighting fixture and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     28,
+     29
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "attribute",
+     "evidence_text": "a christian robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "dynamics",
+     "evidence_text": "previously used in family ceremonies; now mainly used as a keepsake"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_34",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: a christian robe; episodic: seen on the way to the statue",
+   "instruction_en": "Go to the christian robe you saw on the way to the statue.",
+   "object_id": "cloth_252",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cloth_252",
+    "position_3d": [
+     8.31356,
+     0.71106,
+     -1.58276
+    ],
+    "semantic_id": 252,
+    "first_observed_pose": {
+     "position": [
+      7.943397045135498,
+      0.0621795654296875,
+      -4.352479457855225
+     ],
+     "rotation": [
+      0.0,
+      -0.9238792283812378,
+      0.0,
+      0.38268416659915366
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      9.09339714050293,
+      0.0621795654296875,
+      -1.2524795532226562
+     ],
+     "rotation": [
+      0.0,
+      0.3469457201264362,
+      0.0,
+      0.9378852100795432
+     ]
+    },
+    "max_coverage": 0.27235026041666666,
+    "label": "cloth, a christian robe, located to the right of the lighting fixture and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     28,
+     29
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "attribute",
+     "evidence_text": "a christian robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: a christian robe; episodic: seen on the way to the statue; social: previously used in family ceremonies; now mainly used as a keepsake",
+   "instruction_en": "Go to the christian robe you saw on the way to the statue that was previously used in family ceremonies and is now mainly kept as a keepsake.",
+   "object_id": "cloth_252",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cloth_252",
+    "position_3d": [
+     8.31356,
+     0.71106,
+     -1.58276
+    ],
+    "semantic_id": 252,
+    "first_observed_pose": {
+     "position": [
+      7.943397045135498,
+      0.0621795654296875,
+      -4.352479457855225
+     ],
+     "rotation": [
+      0.0,
+      -0.9238792283812378,
+      0.0,
+      0.38268416659915366
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      9.09339714050293,
+      0.0621795654296875,
+      -1.2524795532226562
+     ],
+     "rotation": [
+      0.0,
+      0.3469457201264362,
+      0.0,
+      0.9378852100795432
+     ]
+    },
+    "max_coverage": 0.27235026041666666,
+    "label": "cloth, a christian robe, located to the right of the lighting fixture and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     28,
+     29
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "attribute",
+     "evidence_text": "a christian robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "dynamics",
+     "evidence_text": "previously used in family ceremonies; now mainly used as a keepsake"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_36",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: to the right of the lighting fixture",
+   "instruction_en": "Go to the cloth that is to the right of the lighting fixture.",
+   "object_id": "cloth_252",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cloth_252",
+    "position_3d": [
+     8.31356,
+     0.71106,
+     -1.58276
+    ],
+    "semantic_id": 252,
+    "first_observed_pose": {
+     "position": [
+      7.943397045135498,
+      0.0621795654296875,
+      -4.352479457855225
+     ],
+     "rotation": [
+      0.0,
+      -0.9238792283812378,
+      0.0,
+      0.38268416659915366
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      9.09339714050293,
+      0.0621795654296875,
+      -1.2524795532226562
+     ],
+     "rotation": [
+      0.0,
+      0.3469457201264362,
+      0.0,
+      0.9378852100795432
+     ]
+    },
+    "max_coverage": 0.27235026041666666,
+    "label": "cloth, a christian robe, located to the right of the lighting fixture and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     28,
+     29
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "relation",
+     "evidence_text": "to the right of the lighting fixture"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_38",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Evelyn calls it \"the church robe\"",
+   "instruction_en": "Go to the cloth that Evelyn calls the church robe.",
+   "object_id": "cloth_252",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cloth_252",
+    "position_3d": [
+     8.31356,
+     0.71106,
+     -1.58276
+    ],
+    "semantic_id": 252,
+    "first_observed_pose": {
+     "position": [
+      7.943397045135498,
+      0.0621795654296875,
+      -4.352479457855225
+     ],
+     "rotation": [
+      0.0,
+      -0.9238792283812378,
+      0.0,
+      0.38268416659915366
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      9.09339714050293,
+      0.0621795654296875,
+      -1.2524795532226562
+     ],
+     "rotation": [
+      0.0,
+      0.3469457201264362,
+      0.0,
+      0.9378852100795432
+     ]
+    },
+    "max_coverage": 0.27235026041666666,
+    "label": "cloth, a christian robe, located to the right of the lighting fixture and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     28,
+     29
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"the church robe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_39",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: a christian robe; social: Evelyn calls it \"the church robe\"",
+   "instruction_en": "Go to the christian robe that Evelyn calls the church robe.",
+   "object_id": "cloth_252",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "cloth_252",
+    "position_3d": [
+     8.31356,
+     0.71106,
+     -1.58276
+    ],
+    "semantic_id": 252,
+    "first_observed_pose": {
+     "position": [
+      7.943397045135498,
+      0.0621795654296875,
+      -4.352479457855225
+     ],
+     "rotation": [
+      0.0,
+      -0.9238792283812378,
+      0.0,
+      0.38268416659915366
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.9742429687317873,
+      0.0,
+      0.22550086003533118
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      9.09339714050293,
+      0.0621795654296875,
+      -1.2524795532226562
+     ],
+     "rotation": [
+      0.0,
+      0.3469457201264362,
+      0.0,
+      0.9378852100795432
+     ]
+    },
+    "max_coverage": 0.27235026041666666,
+    "label": "cloth, a christian robe, located to the right of the lighting fixture and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 28,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     28,
+     29
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "attribute",
+     "evidence_text": "a christian robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_252",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"the church robe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_40",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: embroidered with gold and silver threads; episodic: seen on the way to the statue",
+   "instruction_en": "Go to the cloth embroidered with gold and silver threads that was seen on the way to the statue.",
+   "object_id": "cloth_307",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cloth_307",
+    "position_3d": [
+     5.3196,
+     0.88984,
+     -6.79536
+    ],
+    "semantic_id": 307,
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.9165730476379395,
+      0.08163439482450485,
+      -3.3491833209991455
+     ],
+     "rotation": [
+      0.0,
+      -0.15620993318324644,
+      0.0,
+      0.9877238767868709
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.10945987701416,
+      0.46217966079711914,
+      -6.639094829559326
+     ],
+     "rotation": [
+      0.0,
+      0.4241561772650618,
+      0.0,
+      0.9055890554152527
+     ]
+    },
+    "max_coverage": 0.075302734375,
+    "label": "the cloth that is embroidered with gold and silver threads, which is located near the arch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "attribute",
+     "evidence_text": "embroidered with gold and silver threads"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: embroidered with gold and silver threads; episodic: seen on the way to the statue; social: Amelia calls it \"the fancy embroidered cloth\"",
+   "instruction_en": "Go to the cloth embroidered with gold and silver threads that was seen on the way to the statue and that Amelia calls the fancy embroidered cloth.",
+   "object_id": "cloth_307",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cloth_307",
+    "position_3d": [
+     5.3196,
+     0.88984,
+     -6.79536
+    ],
+    "semantic_id": 307,
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.9165730476379395,
+      0.08163439482450485,
+      -3.3491833209991455
+     ],
+     "rotation": [
+      0.0,
+      -0.15620993318324644,
+      0.0,
+      0.9877238767868709
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.10945987701416,
+      0.46217966079711914,
+      -6.639094829559326
+     ],
+     "rotation": [
+      0.0,
+      0.4241561772650618,
+      0.0,
+      0.9055890554152527
+     ]
+    },
+    "max_coverage": 0.075302734375,
+    "label": "the cloth that is embroidered with gold and silver threads, which is located near the arch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "attribute",
+     "evidence_text": "embroidered with gold and silver threads"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"the fancy embroidered cloth\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_42",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: embroidered with gold and silver threads",
+   "instruction_en": "Go to the cloth embroidered with gold and silver threads.",
+   "object_id": "cloth_307",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cloth_307",
+    "position_3d": [
+     5.3196,
+     0.88984,
+     -6.79536
+    ],
+    "semantic_id": 307,
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.9165730476379395,
+      0.08163439482450485,
+      -3.3491833209991455
+     ],
+     "rotation": [
+      0.0,
+      -0.15620993318324644,
+      0.0,
+      0.9877238767868709
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.10945987701416,
+      0.46217966079711914,
+      -6.639094829559326
+     ],
+     "rotation": [
+      0.0,
+      0.4241561772650618,
+      0.0,
+      0.9055890554152527
+     ]
+    },
+    "max_coverage": 0.075302734375,
+    "label": "the cloth that is embroidered with gold and silver threads, which is located near the arch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "attribute",
+     "evidence_text": "embroidered with gold and silver threads"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_44",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"the fancy embroidered cloth\"",
+   "instruction_en": "Go to the cloth that Amelia calls the fancy embroidered cloth.",
+   "object_id": "cloth_307",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cloth_307",
+    "position_3d": [
+     5.3196,
+     0.88984,
+     -6.79536
+    ],
+    "semantic_id": 307,
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.9165730476379395,
+      0.08163439482450485,
+      -3.3491833209991455
+     ],
+     "rotation": [
+      0.0,
+      -0.15620993318324644,
+      0.0,
+      0.9877238767868709
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.10945987701416,
+      0.46217966079711914,
+      -6.639094829559326
+     ],
+     "rotation": [
+      0.0,
+      0.4241561772650618,
+      0.0,
+      0.9055890554152527
+     ]
+    },
+    "max_coverage": 0.075302734375,
+    "label": "the cloth that is embroidered with gold and silver threads, which is located near the arch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"the fancy embroidered cloth\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_45",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: embroidered with gold and silver threads; social: Amelia calls it \"the fancy embroidered cloth\"",
+   "instruction_en": "Go to the cloth embroidered with gold and silver threads that Amelia calls the fancy embroidered cloth.",
+   "object_id": "cloth_307",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cloth_307",
+    "position_3d": [
+     5.3196,
+     0.88984,
+     -6.79536
+    ],
+    "semantic_id": 307,
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.9165730476379395,
+      0.08163439482450485,
+      -3.3491833209991455
+     ],
+     "rotation": [
+      0.0,
+      -0.15620993318324644,
+      0.0,
+      0.9877238767868709
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.10945987701416,
+      0.46217966079711914,
+      -6.639094829559326
+     ],
+     "rotation": [
+      0.0,
+      0.4241561772650618,
+      0.0,
+      0.9055890554152527
+     ]
+    },
+    "max_coverage": 0.075302734375,
+    "label": "the cloth that is embroidered with gold and silver threads, which is located near the arch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "attribute",
+     "evidence_text": "embroidered with gold and silver threads"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"the fancy embroidered cloth\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_47",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: embroidered with gold and silver threads; episodic: seen on the way to the statue; social: important to Amelia because Amelia displays it for special meals",
+   "instruction_en": "Go to the cloth embroidered with gold and silver threads that was seen on the way to the statue and is important to Amelia because she displays it for special meals.",
+   "object_id": "cloth_307",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cloth_307",
+    "position_3d": [
+     5.3196,
+     0.88984,
+     -6.79536
+    ],
+    "semantic_id": 307,
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.9165730476379395,
+      0.08163439482450485,
+      -3.3491833209991455
+     ],
+     "rotation": [
+      0.0,
+      -0.15620993318324644,
+      0.0,
+      0.9877238767868709
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.10945987701416,
+      0.46217966079711914,
+      -6.639094829559326
+     ],
+     "rotation": [
+      0.0,
+      0.4241561772650618,
+      0.0,
+      0.9055890554152527
+     ]
+    },
+    "max_coverage": 0.075302734375,
+    "label": "the cloth that is embroidered with gold and silver threads, which is located near the arch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "attribute",
+     "evidence_text": "embroidered with gold and silver threads"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "significance",
+     "evidence_text": "important to Amelia because Amelia displays it for special meals"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_48",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the arch",
+   "instruction_en": "Go to the cloth located near the arch.",
+   "object_id": "cloth_307",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cloth_307",
+    "position_3d": [
+     5.3196,
+     0.88984,
+     -6.79536
+    ],
+    "semantic_id": 307,
+    "first_observed_pose": {
+     "position": [
+      8.09339714050293,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      0.38268416659915383,
+      0.0,
+      0.9238792283812377
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      6.9165730476379395,
+      0.08163439482450485,
+      -3.3491833209991455
+     ],
+     "rotation": [
+      0.0,
+      -0.15620993318324644,
+      0.0,
+      0.9877238767868709
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      8.10945987701416,
+      0.46217966079711914,
+      -6.639094829559326
+     ],
+     "rotation": [
+      0.0,
+      0.4241561772650618,
+      0.0,
+      0.9055890554152527
+     ]
+    },
+    "max_coverage": 0.075302734375,
+    "label": "the cloth that is embroidered with gold and silver threads, which is located near the arch.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 22,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     22,
+     23
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_307",
+     "fact_type": "relation",
+     "evidence_text": "located near the arch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_50",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Evelyn uses it most days; now Ella now uses it to decorate for holidays",
+   "instruction_en": "Go to the cloth that Evelyn used most days before, but now Ella uses it to decorate for holidays.",
+   "object_id": "cloth_51",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cloth_51",
+    "position_3d": [
+     25.0666,
+     0.86167,
+     0.24109
+    ],
+    "semantic_id": 51,
+    "first_observed_pose": {
+     "position": [
+      23.493396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771946903482787,
+      0.0,
+      0.480134851083305
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771947120836159,
+      0.0,
+      0.48013481137337083
+     ]
+    },
+    "max_coverage": 0.27491861979166665,
+    "label": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 71,
+    "last_waypoint_idx": 72,
+    "observed_path_pose_indices": [
+     71,
+     72
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Evelyn uses it most days; now Ella now uses it to decorate for holidays"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: black and gold cloth; social: previously Evelyn uses it most days; now Ella now uses it to decorate for holidays",
+   "instruction_en": "Go to the black and gold cloth that Evelyn used most days before, but now Ella uses it to decorate for holidays.",
+   "object_id": "cloth_51",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cloth_51",
+    "position_3d": [
+     25.0666,
+     0.86167,
+     0.24109
+    ],
+    "semantic_id": 51,
+    "first_observed_pose": {
+     "position": [
+      23.493396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771946903482787,
+      0.0,
+      0.480134851083305
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771947120836159,
+      0.0,
+      0.48013481137337083
+     ]
+    },
+    "max_coverage": 0.27491861979166665,
+    "label": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 71,
+    "last_waypoint_idx": 72,
+    "observed_path_pose_indices": [
+     71,
+     72
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "attribute",
+     "evidence_text": "black and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Evelyn uses it most days; now Ella now uses it to decorate for holidays"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_52",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: black and gold cloth; episodic: seen on the way to the statue",
+   "instruction_en": "Go to the black and gold cloth that was seen on the way to the statue.",
+   "object_id": "cloth_51",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cloth_51",
+    "position_3d": [
+     25.0666,
+     0.86167,
+     0.24109
+    ],
+    "semantic_id": 51,
+    "first_observed_pose": {
+     "position": [
+      23.493396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771946903482787,
+      0.0,
+      0.480134851083305
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771947120836159,
+      0.0,
+      0.48013481137337083
+     ]
+    },
+    "max_coverage": 0.27491861979166665,
+    "label": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 71,
+    "last_waypoint_idx": 72,
+    "observed_path_pose_indices": [
+     71,
+     72
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "attribute",
+     "evidence_text": "black and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_53",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: black and gold cloth; episodic: seen on the way to the statue; social: previously Evelyn uses it most days; now Ella now uses it to decorate for holidays",
+   "instruction_en": "Go to the black and gold cloth that was seen on the way to the statue and was used most days by Evelyn before Ella started using it to decorate for holidays.",
+   "object_id": "cloth_51",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cloth_51",
+    "position_3d": [
+     25.0666,
+     0.86167,
+     0.24109
+    ],
+    "semantic_id": 51,
+    "first_observed_pose": {
+     "position": [
+      23.493396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771946903482787,
+      0.0,
+      0.480134851083305
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771947120836159,
+      0.0,
+      0.48013481137337083
+     ]
+    },
+    "max_coverage": 0.27491861979166665,
+    "label": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 71,
+    "last_waypoint_idx": 72,
+    "observed_path_pose_indices": [
+     71,
+     72
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "attribute",
+     "evidence_text": "black and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Evelyn uses it most days; now Ella now uses it to decorate for holidays"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_54",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: black and gold cloth",
+   "instruction_en": "Go to the black and gold cloth.",
+   "object_id": "cloth_51",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cloth_51",
+    "position_3d": [
+     25.0666,
+     0.86167,
+     0.24109
+    ],
+    "semantic_id": 51,
+    "first_observed_pose": {
+     "position": [
+      23.493396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771946903482787,
+      0.0,
+      0.480134851083305
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771947120836159,
+      0.0,
+      0.48013481137337083
+     ]
+    },
+    "max_coverage": 0.27491861979166665,
+    "label": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 71,
+    "last_waypoint_idx": 72,
+    "observed_path_pose_indices": [
+     71,
+     72
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "attribute",
+     "evidence_text": "black and gold cloth"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_56",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Henry calls it \"Gran's fancy cloth\"",
+   "instruction_en": "Go to the cloth that Henry calls Gran's fancy cloth.",
+   "object_id": "cloth_51",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cloth_51",
+    "position_3d": [
+     25.0666,
+     0.86167,
+     0.24109
+    ],
+    "semantic_id": 51,
+    "first_observed_pose": {
+     "position": [
+      23.493396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771946903482787,
+      0.0,
+      0.480134851083305
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771947120836159,
+      0.0,
+      0.48013481137337083
+     ]
+    },
+    "max_coverage": 0.27491861979166665,
+    "label": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 71,
+    "last_waypoint_idx": 72,
+    "observed_path_pose_indices": [
+     71,
+     72
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "shared-reference",
+     "evidence_text": "Henry calls it \"Gran's fancy cloth\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_57",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: black and gold cloth; social: Henry calls it \"Gran's fancy cloth\"",
+   "instruction_en": "Go to the black and gold cloth that Henry calls Gran's fancy cloth.",
+   "object_id": "cloth_51",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cloth_51",
+    "position_3d": [
+     25.0666,
+     0.86167,
+     0.24109
+    ],
+    "semantic_id": 51,
+    "first_observed_pose": {
+     "position": [
+      23.493396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771946903482787,
+      0.0,
+      0.480134851083305
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771947120836159,
+      0.0,
+      0.48013481137337083
+     ]
+    },
+    "max_coverage": 0.27491861979166665,
+    "label": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 71,
+    "last_waypoint_idx": 72,
+    "observed_path_pose_indices": [
+     71,
+     72
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "attribute",
+     "evidence_text": "black and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "shared-reference",
+     "evidence_text": "Henry calls it \"Gran's fancy cloth\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_58",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: black and gold cloth; episodic: we only came across it once",
+   "instruction_en": "Go to the black and gold cloth that we only came across once.",
+   "object_id": "cloth_51",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cloth_51",
+    "position_3d": [
+     25.0666,
+     0.86167,
+     0.24109
+    ],
+    "semantic_id": 51,
+    "first_observed_pose": {
+     "position": [
+      23.493396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771946903482787,
+      0.0,
+      0.480134851083305
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771947120836159,
+      0.0,
+      0.48013481137337083
+     ]
+    },
+    "max_coverage": 0.27491861979166665,
+    "label": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 71,
+    "last_waypoint_idx": 72,
+    "observed_path_pose_indices": [
+     71,
+     72
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "attribute",
+     "evidence_text": "black and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_59",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: black and gold cloth; episodic: seen on the way to the statue; social: Henry calls it \"Gran's fancy cloth\"",
+   "instruction_en": "Go to the black and gold cloth that was seen on the way to the statue and that Henry calls Gran's fancy cloth.",
+   "object_id": "cloth_51",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "cloth_51",
+    "position_3d": [
+     25.0666,
+     0.86167,
+     0.24109
+    ],
+    "semantic_id": 51,
+    "first_observed_pose": {
+     "position": [
+      23.493396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771946903482787,
+      0.0,
+      0.480134851083305
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      23.993396759033203,
+      0.0621795654296875,
+      -1.0024795532226562
+     ],
+     "rotation": [
+      0.0,
+      -0.8771947120836159,
+      0.0,
+      0.48013481137337083
+     ]
+    },
+    "max_coverage": 0.27491861979166665,
+    "label": "black and gold cloth located near the lighting fixture, below the arch, and close to the figure.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 71,
+    "last_waypoint_idx": 72,
+    "observed_path_pose_indices": [
+     71,
+     72
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "attribute",
+     "evidence_text": "black and gold cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the statue"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cloth_51",
+     "fact_type": "shared-reference",
+     "evidence_text": "Henry calls it \"Gran's fancy cloth\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_60",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: statue of a man",
+   "instruction_en": "Go to the statue of a man.",
+   "object_id": "statue_308",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "statue_308",
+    "position_3d": [
+     8.36408,
+     1.02856,
+     -6.94464
+    ],
+    "semantic_id": 308,
+    "first_observed_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      -0.2829923119864615,
+      0.0,
+      0.9591221774917715
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.193397045135498,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.4718582489282607,
+      0.0,
+      0.8816744256914543
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.116416015625,
+    "label": "statue of a man located near the arch and picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 24,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     24
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "attribute",
+     "evidence_text": "statue of a man"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_61",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the cloth",
+   "instruction_en": "Go to the statue that was seen on the way to the cloth.",
+   "object_id": "statue_308",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "statue_308",
+    "position_3d": [
+     8.36408,
+     1.02856,
+     -6.94464
+    ],
+    "semantic_id": 308,
+    "first_observed_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      -0.2829923119864615,
+      0.0,
+      0.9591221774917715
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.193397045135498,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.4718582489282607,
+      0.0,
+      0.8816744256914543
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.116416015625,
+    "label": "statue of a man located near the arch and picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 24,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     24
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cloth"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_62",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Evelyn calls it \"the old saint\"",
+   "instruction_en": "Go to the statue that Evelyn calls 'the old saint.'",
+   "object_id": "statue_308",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "statue_308",
+    "position_3d": [
+     8.36408,
+     1.02856,
+     -6.94464
+    ],
+    "semantic_id": 308,
+    "first_observed_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      -0.2829923119864615,
+      0.0,
+      0.9591221774917715
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.193397045135498,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.4718582489282607,
+      0.0,
+      0.8816744256914543
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.116416015625,
+    "label": "statue of a man located near the arch and picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 24,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     24
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"the old saint\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_63",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: statue of a man; social: Evelyn calls it \"the old saint\"",
+   "instruction_en": "Go to the statue of a man that Evelyn calls 'the old saint.'",
+   "object_id": "statue_308",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "statue_308",
+    "position_3d": [
+     8.36408,
+     1.02856,
+     -6.94464
+    ],
+    "semantic_id": 308,
+    "first_observed_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      -0.2829923119864615,
+      0.0,
+      0.9591221774917715
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.193397045135498,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.4718582489282607,
+      0.0,
+      0.8816744256914543
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.116416015625,
+    "label": "statue of a man located near the arch and picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 24,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     24
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "attribute",
+     "evidence_text": "statue of a man"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"the old saint\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_64",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: statue of a man; episodic: seen on the way to the cloth",
+   "instruction_en": "Go to the statue of a man that was seen on the way to the cloth.",
+   "object_id": "statue_308",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "statue_308",
+    "position_3d": [
+     8.36408,
+     1.02856,
+     -6.94464
+    ],
+    "semantic_id": 308,
+    "first_observed_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      -0.2829923119864615,
+      0.0,
+      0.9591221774917715
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.193397045135498,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.4718582489282607,
+      0.0,
+      0.8816744256914543
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.116416015625,
+    "label": "statue of a man located near the arch and picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 24,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     24
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "attribute",
+     "evidence_text": "statue of a man"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cloth"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_65",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: statue of a man; episodic: seen on the way to the cloth; social: Evelyn calls it \"the old saint\"",
+   "instruction_en": "Go to the statue of a man that was seen on the way to the cloth and that Evelyn calls 'the old saint.'",
+   "object_id": "statue_308",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "statue_308",
+    "position_3d": [
+     8.36408,
+     1.02856,
+     -6.94464
+    ],
+    "semantic_id": 308,
+    "first_observed_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      -0.2829923119864615,
+      0.0,
+      0.9591221774917715
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.193397045135498,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.4718582489282607,
+      0.0,
+      0.8816744256914543
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.116416015625,
+    "label": "statue of a man located near the arch and picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 24,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     24
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "attribute",
+     "evidence_text": "statue of a man"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cloth"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"the old saint\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_66",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the arch",
+   "instruction_en": "Go to the statue located near the arch.",
+   "object_id": "statue_308",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "statue_308",
+    "position_3d": [
+     8.36408,
+     1.02856,
+     -6.94464
+    ],
+    "semantic_id": 308,
+    "first_observed_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      -0.2829923119864615,
+      0.0,
+      0.9591221774917715
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.193397045135498,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.4718582489282607,
+      0.0,
+      0.8816744256914543
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.116416015625,
+    "label": "statue of a man located near the arch and picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 24,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     24
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "relation",
+     "evidence_text": "located near the arch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_68",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the arch; social: Evelyn calls it \"the old saint\"",
+   "instruction_en": "Go to the statue located near the arch that Evelyn calls 'the old saint.'",
+   "object_id": "statue_308",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "statue_308",
+    "position_3d": [
+     8.36408,
+     1.02856,
+     -6.94464
+    ],
+    "semantic_id": 308,
+    "first_observed_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      -0.2829923119864615,
+      0.0,
+      0.9591221774917715
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      7.193397045135498,
+      0.0621795654296875,
+      -4.202479839324951
+     ],
+     "rotation": [
+      0.0,
+      -0.4718582489282607,
+      0.0,
+      0.8816744256914543
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      7.018424034118652,
+      0.0621795654296875,
+      -5.207437992095947
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.116416015625,
+    "label": "statue of a man located near the arch and picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 24,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     24
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "relation",
+     "evidence_text": "located near the arch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "statue_308",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"the old saint\""
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

@@ -1,0 +1,6379 @@
+{
+  "schema_version": 1,
+  "generator": "generate_metadata_dialogue.py",
+  "episode": "Nfvxx8J5NCo_0_5g",
+  "scene_id": "Nfvxx8J5NCo",
+  "episode_id": 0,
+  "episode_dir": "/path/to/benchmark/Nfvxx8J5NCo_0_5g",
+  "metadata_source": "/path/to/benchmark/Nfvxx8J5NCo_0_5g/episode_object_social_metadata_with_perceptual.json",
+  "household_person_context": {
+    "person_id_to_display_name": {
+      "Nfvxx8J5NCo_p1": "Hana",
+      "Nfvxx8J5NCo_p2": "Minho",
+      "Nfvxx8J5NCo_p3": "Yuna",
+      "Nfvxx8J5NCo_p4": "Jiho"
+    },
+    "household_members": [
+      {
+        "person_id": "Nfvxx8J5NCo_p1",
+        "display_name": "Hana",
+        "role": "mother",
+        "speech_style": "gentle and encouraging"
+      },
+      {
+        "person_id": "Nfvxx8J5NCo_p2",
+        "display_name": "Minho",
+        "role": "son",
+        "speech_style": "casual and enthusiastic"
+      },
+      {
+        "person_id": "Nfvxx8J5NCo_p3",
+        "display_name": "Yuna",
+        "role": "daughter",
+        "speech_style": "soft-spoken and thoughtful"
+      },
+      {
+        "person_id": "Nfvxx8J5NCo_p4",
+        "display_name": "Jiho",
+        "role": "uncle",
+        "speech_style": "friendly and humorous"
+      }
+    ]
+  },
+  "options": {
+    "use_llm": true,
+    "llm_whole_dialogue": true,
+    "llm_model": "gpt-4.1",
+    "max_turns": null,
+    "max_info_turns": 6,
+    "min_info_turns": 2,
+    "include_dynamic": true,
+    "max_dynamic_turns": 8,
+    "min_asides_per_leg": 5,
+    "max_asides_per_leg": 8,
+    "fact_policy": "nav_visual_observed_social",
+    "recall_probability": 0.85,
+    "min_recalls_per_goal": 0,
+    "max_recalls_per_goal": 3,
+    "robot_confirm_probability": 0.0,
+    "goal_robot_clarify_probability": 0.18,
+    "robot_arrival_probability": 1.0,
+    "post_arrival_comment_probability": 0.75,
+    "user_perceptual_detail_probability": 0.6,
+    "episodic_turns_budget": 8,
+    "observed_list_max_turns": 20,
+    "observed_list_require_valid": true,
+    "observed_include_phase1": false,
+    "observed_robot_comment_probability": 0.04,
+    "seed": 42,
+    "max_speakers": 0,
+    "speaker_pool": [
+      "Nfvxx8J5NCo_p1",
+      "Nfvxx8J5NCo_p2",
+      "Nfvxx8J5NCo_p3",
+      "Nfvxx8J5NCo_p4"
+    ],
+    "save_dialogue_json": false,
+    "save_dialogue_txt": true,
+    "overwrite_dialogue": true,
+    "surface_validate": "all",
+    "surface_validate_repair": true,
+    "surface_validate_repair_max": 3,
+    "llm_usage": {
+      "requests": 13,
+      "prompt_tokens": 31258,
+      "completion_tokens": 1174,
+      "total_tokens": 32432
+    },
+    "llm_usage_estimated_usd": 0.071908
+  },
+  "structured_turns": [
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [
+        "cabinet_124"
+      ],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_cabinet_124_0",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "under",
+          "object": "flat screen tv",
+          "evidence_quote": "cabinet with a flat screen tv on top",
+          "subject_object_id": "cabinet_124",
+          "subject_desc_excerpt": "cabinet with a flat screen tv on top. the cabinet is located to the right of the tv.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cabinet with a flat screen tv on top Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 0, cabinet_124 (first in view @ waypoint 18) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cabinet_124"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, cabinet_124 (first in view @ waypoint 18) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_cabinet_124_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "tv",
+          "evidence_quote": "cabinet is located to the right of the tv",
+          "subject_object_id": "cabinet_124",
+          "subject_desc_excerpt": "cabinet with a flat screen tv on top. the cabinet is located to the right of the tv.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cabinet with a flat screen tv on top. the cabinet i… to the right of the tv Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: cabinet is located to the right of the tv | Visibility timing (episode_info observed_list): at path index 0, cabinet_124 (first in view @ waypoint 18) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 3,
+      "objects_not_yet_visible_at_waypoint": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0014_3",
+          "type": "alias",
+          "value": "bathroom sink",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_while_visible",
+      "content_desc_hint": "Household nickname or label people use. | bathroom sink",
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_1",
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0009_3",
+          "type": "alias",
+          "value": "charger cabinet",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | charger cabinet | Visibility timing (episode_info observed_list): at path index 1, cabinet_124 (first in view @ waypoint 18) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0014_2",
+          "type": "routine_use",
+          "value": "morning and bedtime face washing",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | morning and bedtime face washing",
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0014_8",
+          "type": "personal_association",
+          "value": "Hana helps Yuna get ready here",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Hana helps Yuna get ready here",
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0014_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Hana says 'the double sink'."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Hana says 'the double sink'.",
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_1",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_1",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_1",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0009_5",
+          "type": "significance",
+          "value": "keeps electronics organized",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | keeps electronics organized",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0014_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "She actually says 'bathroom sink'.",
+          "prior_incorrect_summary": "Hana says 'the double sink'."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Hana says 'the double sink'. | She actually says 'bathroom sink'. | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [
+        "table_36"
+      ],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299",
+        "table_36"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_table_36_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "couch",
+          "evidence_quote": "located near the couch",
+          "subject_object_id": "table_36",
+          "subject_desc_excerpt": "coffee table located near the couch in the frame.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the coffee table located near the couch in the frame. near the couch Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299",
+        "table_36"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299",
+        "table_36"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_98"
+      ],
+      "mentioned_object_ids": [
+        "cabinet_124",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0006_3",
+          "type": "alias",
+          "value": "my art table",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my art table",
+      "content_object_refs": [
+        {
+          "object_id": "table_98",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 21,
+      "waypoint_end": 21,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_110"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0010_3",
+          "type": "alias",
+          "value": "my bed",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | my bed",
+      "content_object_refs": [
+        {
+          "object_id": "bed_110",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_2",
+      "waypoint_start": 21,
+      "waypoint_end": 21,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0003_3",
+          "type": "alias",
+          "value": "coffee table",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | coffee table",
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 22,
+      "waypoint_end": 22,
+      "visible_object_ids": [
+        "couch_34"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_34"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "couch_34",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0002_8",
+          "type": "personal_association",
+          "value": "Yuna spends hours drawing here",
+          "person_id": "Nfvxx8J5NCo_p3",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Yuna spends hours drawing here",
+      "content_object_refs": [
+        {
+          "object_id": "couch_34",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 27,
+      "waypoint_end": 27,
+      "visible_object_ids": [
+        "cabinet_52",
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_52"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0008_2",
+          "type": "routine_use",
+          "value": "stores board games and photo albums",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | stores board games and photo albums",
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_52",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "post_arrival_comment",
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0003_5",
+          "type": "significance",
+          "value": "gathers everyone in the evenings",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | gathers everyone in the evenings",
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_4",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [
+        "refrigerator_55"
+      ],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_refrigerator_55_2",
+          "type": "attribute",
+          "key": "material",
+          "value": "stainless steel",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "stainless steel refrigerator"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "stainless steel refrigerator",
+      "phase1_nav_bundle_order": 0,
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_4",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_4",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_refrigerator_55_3",
+          "type": "attribute",
+          "key": "other",
+          "value": "shattered door",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "with a shattered door"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "with a shattered door",
+      "phase1_nav_bundle_order": 3,
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_4",
+      "waypoint_start": 30,
+      "waypoint_end": 30,
+      "visible_object_ids": [
+        "cabinet_52"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0020_3",
+          "type": "alias",
+          "value": "the fridge",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the fridge",
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ]
+    },
+    {
+      "speaker": "Minho",
+      "speaker_person_id": "Nfvxx8J5NCo_p2",
+      "turn_kind": "dynamic_update",
+      "goal_id": null,
+      "waypoint_start": 32,
+      "waypoint_end": 32,
+      "visible_object_ids": [
+        "cabinet_52",
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0020_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "significance",
+            "old": "keeps the family's food fresh",
+            "new": "reminds the family of the time the door cracked",
+            "plausible_speakers": [
+              "Nfvxx8J5NCo_p2"
+            ],
+            "event_id": "Nfvxx8J5NCo_dyn_0020_0"
+          }
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_4",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_4",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_271"
+      ],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_wardrobe_271_0",
+          "type": "attribute",
+          "key": "other",
+          "value": "double wardrobe",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "double wardrobe"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "double wardrobe | Visibility timing (episode_info observed_list): at path index 34, wardrobe_271 (first in view @ waypoint 46) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_ack",
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "reply_to_nav_instruct",
+      "phase1_nav_bundle_order": 1
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "turn_kind": "user_robot_ack_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 34, wardrobe_271 (first in view @ waypoint 46) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "answers_robot_question": "Should I head that way now?",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_3",
+      "waypoint_start": 38,
+      "waypoint_end": 38,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0015_3",
+          "type": "alias",
+          "value": "my closet",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my closet | Visibility timing (episode_info observed_list): at path index 38, wardrobe_271 (first in view @ waypoint 46) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Jiho",
+      "speaker_person_id": "Nfvxx8J5NCo_p4",
+      "turn_kind": "observed_along_path",
+      "goal_id": null,
+      "waypoint_start": 45,
+      "waypoint_end": 45,
+      "visible_object_ids": [
+        "bed_267"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_267"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0011_2",
+          "type": "routine_use",
+          "value": "Jiho naps and sleeps here",
+          "person_id": "Nfvxx8J5NCo_p4",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | Jiho naps and sleeps here",
+      "content_object_refs": [
+        {
+          "object_id": "bed_267",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_3",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Yuna",
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_3",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "nav_instruct",
+      "goal_id": "phase1_0",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [
+        "table_47"
+      ],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_table_47_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "oven and stove",
+          "evidence_quote": "located near the oven and stove",
+          "subject_object_id": "table_47",
+          "subject_desc_excerpt": "kitchen table. the table is located near the oven and stove, and is adjacent to the shelf. the microwave is positioned above the table. look for a rectangular surface in the kitchen area.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the kitchen table. the table is located near the oven a… near the oven and stove Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the oven and stove | Visibility timing (episode_info observed_list): at path index 46, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 0,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_goal_disambiguation_question",
+      "goal_id": "phase1_0",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [
+        "table_47"
+      ],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "table_47",
+          "clarify_about": "relation"
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "kitchen table. the table is located near the oven and stove, and is adjacent to the shelf. the microwave is positioned above the table. look for a rectangular surface in the kitchen area. | Visibility timing (episode_info observed_list): at path index 46, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 1,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_goal_disambiguation_answer",
+      "goal_id": "phase1_0",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [
+        "table_47"
+      ],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_table_47_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "adjacent_to",
+          "object": "shelf",
+          "evidence_quote": "is adjacent to the shelf",
+          "subject_object_id": "table_47",
+          "subject_desc_excerpt": "kitchen table. the table is located near the oven and stove, and is adjacent to the shelf. the microwave is positioned above the table. look for a rectangular surface in the kitchen area.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the kitchen table. the table is located near the oven a… (adjacent to the shelf) Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: is adjacent to the shelf | Visibility timing (episode_info observed_list): at path index 46, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 2,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_perceptual_detail",
+      "goal_id": "phase1_0",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_table_47_3",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "microwave",
+          "evidence_quote": "the microwave is positioned above the table",
+          "subject_object_id": "table_47",
+          "subject_desc_excerpt": "kitchen table. the table is located near the oven and stove, and is adjacent to the shelf. the microwave is positioned above the table. look for a rectangular surface in the kitchen area.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the kitchen table. the table is located near the oven a… below the microwave Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: the microwave is positioned above the table | Visibility timing (episode_info observed_list): at path index 46, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "phase1_nav_bundle_order": 3,
+      "objects_not_yet_visible_at_waypoint": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Jiho",
+      "speaker_person_id": "Nfvxx8J5NCo_p4",
+      "turn_kind": "dynamic_misstatement",
+      "goal_id": null,
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0015_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Everyone says 'the double closet'."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Everyone says 'the double closet'.",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_0",
+      "waypoint_start": 52,
+      "waypoint_end": 52,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0005_3",
+          "type": "alias",
+          "value": "my work table",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my work table | Visibility timing (episode_info observed_list): at path index 52, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "objects_not_yet_visible_at_waypoint": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Jiho",
+      "speaker_person_id": "Nfvxx8J5NCo_p4",
+      "turn_kind": "user_recall_info",
+      "goal_id": "phase1_0",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_267"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0011_3",
+          "type": "alias",
+          "value": "my bed",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my bed",
+      "content_object_refs": [
+        {
+          "object_id": "bed_267",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "robot_info",
+      "goal_id": null,
+      "waypoint_start": 70,
+      "waypoint_end": 70,
+      "visible_object_ids": [
+        "oven and stove_48"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "oven and stove_48"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "oven and stove_48",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0007_2",
+          "type": "routine_use",
+          "value": "used daily to cook dinners",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | used daily to cook dinners",
+      "content_object_refs": [
+        {
+          "object_id": "oven and stove_48",
+          "category": "oven and stove",
+          "short_referent": "the oven and stove"
+        }
+      ]
+    },
+    {
+      "speaker": "Jiho",
+      "speaker_person_id": "Nfvxx8J5NCo_p4",
+      "turn_kind": "dynamic_correction",
+      "goal_id": null,
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0015_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "It's 'the double wardrobe' for all.",
+          "prior_incorrect_summary": "Everyone says 'the double closet'."
+        }
+      ],
+      "template_text": "",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Everyone says 'the double closet'. | It's 'the double wardrobe' for all. | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ]
+    },
+    {
+      "speaker": "robot",
+      "speaker_person_id": null,
+      "turn_kind": "robot_arrival",
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "oven and stove_48",
+        "table_47"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "oven and stove_48",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": null,
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    },
+    {
+      "speaker": "Hana",
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "turn_kind": "user_robot_arrival_reply",
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "visible_object_ids": [
+        "oven and stove_48",
+        "table_47"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "mentioned_object_ids": [
+        "bed_110",
+        "bed_267",
+        "cabinet_124",
+        "cabinet_52",
+        "couch_34",
+        "oven and stove_48",
+        "refrigerator_55",
+        "sink cabinet_299",
+        "table_36",
+        "table_47",
+        "table_98",
+        "wardrobe_271"
+      ],
+      "fact_refs": [],
+      "template_text": "",
+      "temporal_note": "answer_robot_arrival",
+      "answers_robot_question": "Does this look like the right spot to you?",
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ]
+    }
+  ],
+  "timeline": {
+    "fps": 4.0,
+    "total_frames": 73,
+    "path_poses": [
+      [
+        -7.670494079589844,
+        0.1808570772409439,
+        4.386973857879639
+      ],
+      [
+        -7.86662483215332,
+        0.1808570772409439,
+        4.397662162780762
+      ],
+      [
+        -8.805624008178711,
+        0.1808570772409439,
+        4.397662162780762
+      ],
+      [
+        -7.816624641418457,
+        0.1808570772409439,
+        1.8476624488830566
+      ],
+      [
+        -7.816624641418457,
+        0.1808570772409439,
+        1.0476622581481934
+      ],
+      [
+        -7.86662483215332,
+        0.1808570772409439,
+        0.5476622581481934
+      ],
+      [
+        -8.066624641418457,
+        0.1808570772409439,
+        0.3976626396179199
+      ],
+      [
+        -8.966625213623047,
+        0.1808570772409439,
+        0.29766225814819336
+      ],
+      [
+        -9.316624641418457,
+        0.1808570772409439,
+        0.29766225814819336
+      ],
+      [
+        -9.372452735900879,
+        0.1808570772409439,
+        0.3534908890724182
+      ],
+      [
+        -9.466625213623047,
+        0.1808570772409439,
+        0.29766225814819336
+      ],
+      [
+        -10.216625213623047,
+        0.1808570772409439,
+        0.24766254425048828
+      ],
+      [
+        -10.466625213623047,
+        0.1808570772409439,
+        0.24766254425048828
+      ],
+      [
+        -10.862691879272461,
+        0.1808570772409439,
+        0.42842087149620056
+      ],
+      [
+        -11.016624450683594,
+        0.1808570772409439,
+        0.447662353515625
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        0.8976626396179199
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        1.4976625442504883
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        3.2976622581481934
+      ],
+      [
+        -11.516624450683594,
+        0.1808570772409439,
+        3.5476622581481934
+      ],
+      [
+        -11.86662483215332,
+        0.1808570772409439,
+        3.5476622581481934
+      ],
+      [
+        -13.560890197753906,
+        0.1808570772409439,
+        3.090449094772339
+      ],
+      [
+        -11.86662483215332,
+        0.1808570772409439,
+        3.5476622581481934
+      ],
+      [
+        -11.516624450683594,
+        0.1808570772409439,
+        3.5476622581481934
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        3.2976622581481934
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        3.0976624488830566
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        0.8976626396179199
+      ],
+      [
+        -8.86662483215332,
+        0.1808570772409439,
+        -2.352337598800659
+      ],
+      [
+        -8.753058433532715,
+        0.1808570772409439,
+        -3.5484611988067627
+      ],
+      [
+        -8.151870727539062,
+        0.1808570772409439,
+        -2.1412250995635986
+      ],
+      [
+        -10.11662483215332,
+        0.1808570772409439,
+        -2.1523375511169434
+      ],
+      [
+        -9.066624641418457,
+        0.1808570772409439,
+        -2.1523375511169434
+      ],
+      [
+        -8.86662483215332,
+        0.1808570772409439,
+        -2.352337598800659
+      ],
+      [
+        -8.753058433532715,
+        0.1808570772409439,
+        -3.5484611988067627
+      ],
+      [
+        -8.066624641418457,
+        0.1808570772409439,
+        -1.802337646484375
+      ],
+      [
+        -7.916624546051025,
+        0.1808570772409439,
+        -1.6523375511169434
+      ],
+      [
+        -6.166625022888184,
+        0.1808570772409439,
+        -0.3523375988006592
+      ],
+      [
+        -2.4166250228881836,
+        0.1808570772409439,
+        -0.3523375988006592
+      ],
+      [
+        -0.566624641418457,
+        0.1808570772409439,
+        -1.1023375988006592
+      ],
+      [
+        -0.26662445068359375,
+        0.1808570772409439,
+        -1.3523375988006592
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.4023375511169434
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.6523375511169434
+      ],
+      [
+        -0.6370168328285217,
+        0.1808570772409439,
+        -3.1463937759399414
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.6523375511169434
+      ],
+      [
+        0.03337574005126953,
+        0.1808570772409439,
+        -1.6523375511169434
+      ],
+      [
+        0.23337554931640625,
+        0.1808570772409439,
+        -1.4523375034332275
+      ],
+      [
+        1.1833763122558594,
+        0.1808570772409439,
+        -1.3523375988006592
+      ],
+      [
+        1.4333763122558594,
+        0.1808570772409439,
+        -1.5023376941680908
+      ],
+      [
+        1.385877013206482,
+        0.1808570772409439,
+        -3.3547658920288086
+      ],
+      [
+        1.4333763122558594,
+        0.1808570772409439,
+        -1.5023376941680908
+      ],
+      [
+        1.1833763122558594,
+        0.1808570772409439,
+        -1.3523375988006592
+      ],
+      [
+        0.23337554931640625,
+        0.1808570772409439,
+        -1.4523375034332275
+      ],
+      [
+        0.03337574005126953,
+        0.1808570772409439,
+        -1.6523375511169434
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.6523375511169434
+      ],
+      [
+        -0.6370168328285217,
+        0.1808570772409439,
+        -3.1463937759399414
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.6523375511169434
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.4023375511169434
+      ],
+      [
+        -0.26662445068359375,
+        0.1808570772409439,
+        -1.3523375988006592
+      ],
+      [
+        -0.566624641418457,
+        0.1808570772409439,
+        -1.1023375988006592
+      ],
+      [
+        -0.7666244506835938,
+        0.1808570772409439,
+        -1.1023375988006592
+      ],
+      [
+        -1.6666250228881836,
+        0.1808570772409439,
+        -1.2023375034332275
+      ],
+      [
+        -2.2166242599487305,
+        0.1808570772409439,
+        -1.7523376941680908
+      ],
+      [
+        -2.3666248321533203,
+        0.1808570772409439,
+        -1.9023375511169434
+      ],
+      [
+        -2.7666244506835938,
+        0.1808570772409439,
+        -2.1523375511169434
+      ],
+      [
+        -3.0417699813842773,
+        0.1808570772409439,
+        -2.342258930206299
+      ],
+      [
+        -2.7666244506835938,
+        0.1808570772409439,
+        -2.1523375511169434
+      ],
+      [
+        -2.3666248321533203,
+        0.1808570772409439,
+        -1.9023375511169434
+      ],
+      [
+        -2.2166242599487305,
+        0.1808570772409439,
+        -1.7523376941680908
+      ],
+      [
+        -2.2666244506835938,
+        0.1808570772409439,
+        -0.5023376941680908
+      ],
+      [
+        -2.4166250228881836,
+        0.1808570772409439,
+        -0.3523375988006592
+      ],
+      [
+        -7.11662483215332,
+        0.1808570772409439,
+        0.24766254425048828
+      ],
+      [
+        -7.316624641418457,
+        0.1808570772409439,
+        0.447662353515625
+      ],
+      [
+        -7.416625022888184,
+        0.1808570772409439,
+        1.0476622581481934
+      ],
+      [
+        -7.405304431915283,
+        0.1808570772409439,
+        1.1835073232650757
+      ]
+    ],
+    "num_path_poses": 73,
+    "total_waypoints": 73,
+    "path_waypoints_3d": [
+      [
+        -7.670494079589844,
+        0.1808570772409439,
+        4.386973857879639
+      ],
+      [
+        -7.86662483215332,
+        0.1808570772409439,
+        4.397662162780762
+      ],
+      [
+        -8.805624008178711,
+        0.1808570772409439,
+        4.397662162780762
+      ],
+      [
+        -7.816624641418457,
+        0.1808570772409439,
+        1.8476624488830566
+      ],
+      [
+        -7.816624641418457,
+        0.1808570772409439,
+        1.0476622581481934
+      ],
+      [
+        -7.86662483215332,
+        0.1808570772409439,
+        0.5476622581481934
+      ],
+      [
+        -8.066624641418457,
+        0.1808570772409439,
+        0.3976626396179199
+      ],
+      [
+        -8.966625213623047,
+        0.1808570772409439,
+        0.29766225814819336
+      ],
+      [
+        -9.316624641418457,
+        0.1808570772409439,
+        0.29766225814819336
+      ],
+      [
+        -9.372452735900879,
+        0.1808570772409439,
+        0.3534908890724182
+      ],
+      [
+        -9.466625213623047,
+        0.1808570772409439,
+        0.29766225814819336
+      ],
+      [
+        -10.216625213623047,
+        0.1808570772409439,
+        0.24766254425048828
+      ],
+      [
+        -10.466625213623047,
+        0.1808570772409439,
+        0.24766254425048828
+      ],
+      [
+        -10.862691879272461,
+        0.1808570772409439,
+        0.42842087149620056
+      ],
+      [
+        -11.016624450683594,
+        0.1808570772409439,
+        0.447662353515625
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        0.8976626396179199
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        1.4976625442504883
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        3.2976622581481934
+      ],
+      [
+        -11.516624450683594,
+        0.1808570772409439,
+        3.5476622581481934
+      ],
+      [
+        -11.86662483215332,
+        0.1808570772409439,
+        3.5476622581481934
+      ],
+      [
+        -13.560890197753906,
+        0.1808570772409439,
+        3.090449094772339
+      ],
+      [
+        -11.86662483215332,
+        0.1808570772409439,
+        3.5476622581481934
+      ],
+      [
+        -11.516624450683594,
+        0.1808570772409439,
+        3.5476622581481934
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        3.2976622581481934
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        3.0976624488830566
+      ],
+      [
+        -11.36662483215332,
+        0.1808570772409439,
+        0.8976626396179199
+      ],
+      [
+        -8.86662483215332,
+        0.1808570772409439,
+        -2.352337598800659
+      ],
+      [
+        -8.753058433532715,
+        0.1808570772409439,
+        -3.5484611988067627
+      ],
+      [
+        -8.151870727539062,
+        0.1808570772409439,
+        -2.1412250995635986
+      ],
+      [
+        -10.11662483215332,
+        0.1808570772409439,
+        -2.1523375511169434
+      ],
+      [
+        -9.066624641418457,
+        0.1808570772409439,
+        -2.1523375511169434
+      ],
+      [
+        -8.86662483215332,
+        0.1808570772409439,
+        -2.352337598800659
+      ],
+      [
+        -8.753058433532715,
+        0.1808570772409439,
+        -3.5484611988067627
+      ],
+      [
+        -8.066624641418457,
+        0.1808570772409439,
+        -1.802337646484375
+      ],
+      [
+        -7.916624546051025,
+        0.1808570772409439,
+        -1.6523375511169434
+      ],
+      [
+        -6.166625022888184,
+        0.1808570772409439,
+        -0.3523375988006592
+      ],
+      [
+        -2.4166250228881836,
+        0.1808570772409439,
+        -0.3523375988006592
+      ],
+      [
+        -0.566624641418457,
+        0.1808570772409439,
+        -1.1023375988006592
+      ],
+      [
+        -0.26662445068359375,
+        0.1808570772409439,
+        -1.3523375988006592
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.4023375511169434
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.6523375511169434
+      ],
+      [
+        -0.6370168328285217,
+        0.1808570772409439,
+        -3.1463937759399414
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.6523375511169434
+      ],
+      [
+        0.03337574005126953,
+        0.1808570772409439,
+        -1.6523375511169434
+      ],
+      [
+        0.23337554931640625,
+        0.1808570772409439,
+        -1.4523375034332275
+      ],
+      [
+        1.1833763122558594,
+        0.1808570772409439,
+        -1.3523375988006592
+      ],
+      [
+        1.4333763122558594,
+        0.1808570772409439,
+        -1.5023376941680908
+      ],
+      [
+        1.385877013206482,
+        0.1808570772409439,
+        -3.3547658920288086
+      ],
+      [
+        1.4333763122558594,
+        0.1808570772409439,
+        -1.5023376941680908
+      ],
+      [
+        1.1833763122558594,
+        0.1808570772409439,
+        -1.3523375988006592
+      ],
+      [
+        0.23337554931640625,
+        0.1808570772409439,
+        -1.4523375034332275
+      ],
+      [
+        0.03337574005126953,
+        0.1808570772409439,
+        -1.6523375511169434
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.6523375511169434
+      ],
+      [
+        -0.6370168328285217,
+        0.1808570772409439,
+        -3.1463937759399414
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.6523375511169434
+      ],
+      [
+        -0.21662425994873047,
+        0.1808570772409439,
+        -2.4023375511169434
+      ],
+      [
+        -0.26662445068359375,
+        0.1808570772409439,
+        -1.3523375988006592
+      ],
+      [
+        -0.566624641418457,
+        0.1808570772409439,
+        -1.1023375988006592
+      ],
+      [
+        -0.7666244506835938,
+        0.1808570772409439,
+        -1.1023375988006592
+      ],
+      [
+        -1.6666250228881836,
+        0.1808570772409439,
+        -1.2023375034332275
+      ],
+      [
+        -2.2166242599487305,
+        0.1808570772409439,
+        -1.7523376941680908
+      ],
+      [
+        -2.3666248321533203,
+        0.1808570772409439,
+        -1.9023375511169434
+      ],
+      [
+        -2.7666244506835938,
+        0.1808570772409439,
+        -2.1523375511169434
+      ],
+      [
+        -3.0417699813842773,
+        0.1808570772409439,
+        -2.342258930206299
+      ],
+      [
+        -2.7666244506835938,
+        0.1808570772409439,
+        -2.1523375511169434
+      ],
+      [
+        -2.3666248321533203,
+        0.1808570772409439,
+        -1.9023375511169434
+      ],
+      [
+        -2.2166242599487305,
+        0.1808570772409439,
+        -1.7523376941680908
+      ],
+      [
+        -2.2666244506835938,
+        0.1808570772409439,
+        -0.5023376941680908
+      ],
+      [
+        -2.4166250228881836,
+        0.1808570772409439,
+        -0.3523375988006592
+      ],
+      [
+        -7.11662483215332,
+        0.1808570772409439,
+        0.24766254425048828
+      ],
+      [
+        -7.316624641418457,
+        0.1808570772409439,
+        0.447662353515625
+      ],
+      [
+        -7.416625022888184,
+        0.1808570772409439,
+        1.0476622581481934
+      ],
+      [
+        -7.405304431915283,
+        0.1808570772409439,
+        1.1835073232650757
+      ]
+    ]
+  },
+  "turns": [
+    {
+      "speaker": "Hana",
+      "text": "Head to the cabinet with a flat screen tv on top.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_cabinet_124_0",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "under",
+          "object": "flat screen tv",
+          "evidence_quote": "cabinet with a flat screen tv on top",
+          "subject_object_id": "cabinet_124",
+          "subject_desc_excerpt": "cabinet with a flat screen tv on top. the cabinet is located to the right of the tv.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [
+        "cabinet_124"
+      ],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "nav_at_route_start",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cabinet with a flat screen tv on top Focal object = this metadata row; JSON 'object' = landmark (do not swap). | Visibility timing (episode_info observed_list): at path index 0, cabinet_124 (first in view @ waypoint 18) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Would you like me to go now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Yes, go ahead.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 0, cabinet_124 (first in view @ waypoint 18) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "The cabinet is located to the right of the tv.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_cabinet_124_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "right_of",
+          "object": "tv",
+          "evidence_quote": "cabinet is located to the right of the tv",
+          "subject_object_id": "cabinet_124",
+          "subject_desc_excerpt": "cabinet with a flat screen tv on top. the cabinet is located to the right of the tv.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the cabinet with a flat screen tv on top. the cabinet i… to the right of the tv Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: cabinet is located to the right of the tv | Visibility timing (episode_info observed_list): at path index 0, cabinet_124 (first in view @ waypoint 18) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "People here call the sink cabinet the bathroom sink.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 0,
+      "waypoint_end": 0,
+      "path_pose_index_start": 0,
+      "path_pose_index_end": 0,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0014_3",
+          "type": "alias",
+          "value": "bathroom sink",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "recall_while_visible",
+      "content_desc_hint": "Household nickname or label people use. | bathroom sink",
+      "frame_start": 0,
+      "frame_end": 0,
+      "frame_idx": 0,
+      "time_start_s": 0.0,
+      "time_end_s": 0.0,
+      "image_path": "frame_0000.png",
+      "position_start": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.670494079589844,
+          0.1808570772409439,
+          4.386973857879639
+        ],
+        "rotation": [
+          0.0,
+          0.7260905840767954,
+          0.0,
+          0.6875990573837475
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "We sometimes call this one the charger cabinet.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "path_pose_index_start": 1,
+      "path_pose_index_end": 1,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0009_3",
+          "type": "alias",
+          "value": "charger cabinet",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | charger cabinet | Visibility timing (episode_info observed_list): at path index 1, cabinet_124 (first in view @ waypoint 18) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_idx": 1,
+      "time_start_s": 0.25,
+      "time_end_s": 0.25,
+      "image_path": "frame_0001.png",
+      "position_start": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "The sink cabinet is usually used for morning and bedtime face washing.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "path_pose_index_start": 1,
+      "path_pose_index_end": 1,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0014_2",
+          "type": "routine_use",
+          "value": "morning and bedtime face washing",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | morning and bedtime face washing",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_idx": 1,
+      "time_start_s": 0.25,
+      "time_end_s": 0.25,
+      "image_path": "frame_0001.png",
+      "position_start": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "I help Yuna get ready at the sink cabinet.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "path_pose_index_start": 1,
+      "path_pose_index_end": 1,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0014_8",
+          "type": "personal_association",
+          "value": "Hana helps Yuna get ready here",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Hana helps Yuna get ready here",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_idx": 1,
+      "time_start_s": 0.25,
+      "time_end_s": 0.25,
+      "image_path": "frame_0001.png",
+      "position_start": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Let's go to the double sink next.",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "path_pose_index_start": 1,
+      "path_pose_index_end": 1,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0014_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Hana says 'the double sink'."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Hana says 'the double sink'.",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_idx": 1,
+      "time_start_s": 0.25,
+      "time_end_s": 0.25,
+      "image_path": "frame_0001.png",
+      "position_start": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Have I reached the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "path_pose_index_start": 19,
+      "path_pose_index_end": 19,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "frame_start": 19,
+      "frame_end": 19,
+      "frame_idx": 19,
+      "time_start_s": 4.75,
+      "time_end_s": 4.75,
+      "image_path": "frame_0019.png",
+      "position_start": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "You're in the right place.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "path_pose_index_start": 19,
+      "path_pose_index_end": 19,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 19,
+      "frame_end": 19,
+      "frame_idx": 19,
+      "time_start_s": 4.75,
+      "time_end_s": 4.75,
+      "image_path": "frame_0019.png",
+      "position_start": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "This cabinet keeps electronics organized for us.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_1",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "path_pose_index_start": 19,
+      "path_pose_index_end": 19,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0009_5",
+          "type": "significance",
+          "value": "keeps electronics organized",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_124"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_124",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | keeps electronics organized",
+      "frame_start": 19,
+      "frame_end": 19,
+      "frame_idx": 19,
+      "time_start_s": 4.75,
+      "time_end_s": 4.75,
+      "image_path": "frame_0019.png",
+      "position_start": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Actually, I meant the bathroom sink.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 1,
+      "waypoint_end": 1,
+      "path_pose_index_start": 1,
+      "path_pose_index_end": 1,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0014_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "She actually says 'bathroom sink'.",
+          "prior_incorrect_summary": "Hana says 'the double sink'."
+        }
+      ],
+      "visible_object_ids": [
+        "sink cabinet_299"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "sink cabinet_299"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "sink cabinet_299",
+          "category": "sink cabinet",
+          "short_referent": "the sink cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Hana says 'the double sink'. | She actually says 'bathroom sink'. | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 1,
+      "frame_end": 1,
+      "frame_idx": 1,
+      "time_start_s": 0.25,
+      "time_end_s": 0.25,
+      "image_path": "frame_0001.png",
+      "position_start": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.86662483215332,
+          0.1808570772409439,
+          4.397662162780762
+        ],
+        "rotation": [
+          0.0,
+          0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Now go to the table near the couch.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "path_pose_index_start": 19,
+      "path_pose_index_end": 19,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_table_36_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "couch",
+          "evidence_quote": "located near the couch",
+          "subject_object_id": "table_36",
+          "subject_desc_excerpt": "coffee table located near the couch in the frame.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [
+        "table_36"
+      ],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the coffee table located near the couch in the frame. near the couch Focal object = this metadata row; JSON 'object' = landmark (do not swap).",
+      "frame_start": 19,
+      "frame_end": 19,
+      "frame_idx": 19,
+      "time_start_s": 4.75,
+      "time_end_s": 4.75,
+      "image_path": "frame_0019.png",
+      "position_start": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Shall I start moving now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "path_pose_index_start": 19,
+      "path_pose_index_end": 19,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 19,
+      "frame_end": 19,
+      "frame_idx": 19,
+      "time_start_s": 4.75,
+      "time_end_s": 4.75,
+      "image_path": "frame_0019.png",
+      "position_start": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Yes, please do.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "path_pose_index_start": 19,
+      "path_pose_index_end": 19,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 19,
+      "frame_end": 19,
+      "frame_idx": 19,
+      "time_start_s": 4.75,
+      "time_end_s": 4.75,
+      "image_path": "frame_0019.png",
+      "position_start": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "That table over there is what I call my art table.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 19,
+      "waypoint_end": 19,
+      "path_pose_index_start": 19,
+      "path_pose_index_end": 19,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0006_3",
+          "type": "alias",
+          "value": "my art table",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_124"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_98"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_98",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my art table",
+      "frame_start": 19,
+      "frame_end": 19,
+      "frame_idx": 19,
+      "time_start_s": 4.75,
+      "time_end_s": 4.75,
+      "image_path": "frame_0019.png",
+      "position_start": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          0.6080546089750125,
+          0.0,
+          0.7938952024695984
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Earlier, I mentioned my bed—it's not in this room, but it's where I like to relax.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 21,
+      "waypoint_end": 21,
+      "path_pose_index_start": 21,
+      "path_pose_index_end": 21,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0010_3",
+          "type": "alias",
+          "value": "my bed",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_110"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_110",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "supplemental_social_aside_not_visible",
+      "content_desc_hint": "Household nickname or label people use. | my bed",
+      "frame_start": 21,
+      "frame_end": 21,
+      "frame_idx": 21,
+      "time_start_s": 5.25,
+      "time_end_s": 5.25,
+      "image_path": "frame_0021.png",
+      "position_start": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "We also call this one the coffee table.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 21,
+      "waypoint_end": 21,
+      "path_pose_index_start": 21,
+      "path_pose_index_end": 21,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0003_3",
+          "type": "alias",
+          "value": "coffee table",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | coffee table",
+      "frame_start": 21,
+      "frame_end": 21,
+      "frame_idx": 21,
+      "time_start_s": 5.25,
+      "time_end_s": 5.25,
+      "image_path": "frame_0021.png",
+      "position_start": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.86662483215332,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.7071067811865475,
+          0.0,
+          0.7071067811865476
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Yuna spends hours drawing at the couch.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 22,
+      "waypoint_end": 22,
+      "path_pose_index_start": 22,
+      "path_pose_index_end": 22,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0002_8",
+          "type": "personal_association",
+          "value": "Yuna spends hours drawing here",
+          "person_id": "Nfvxx8J5NCo_p3",
+          "speaker_id": null,
+          "utterance_framing": "General personal meaning or habit of association—not a live event on this walk."
+        }
+      ],
+      "visible_object_ids": [
+        "couch_34"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "couch_34"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "couch_34",
+          "category": "couch",
+          "short_referent": "the couch"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "General personal meaning or habit of association—not a live event on this walk. | Yuna spends hours drawing here",
+      "frame_start": 22,
+      "frame_end": 22,
+      "frame_idx": 22,
+      "time_start_s": 5.5,
+      "time_end_s": 5.5,
+      "image_path": "frame_0022.png",
+      "position_start": {
+        "position": [
+          -11.516624450683594,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.2669330412658907,
+          0.0,
+          0.9637150779564168
+        ]
+      },
+      "position_end": {
+        "position": [
+          -11.516624450683594,
+          0.1808570772409439,
+          3.5476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.2669330412658907,
+          0.0,
+          0.9637150779564168
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "This cabinet usually stores board games and photo albums.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 27,
+      "waypoint_end": 27,
+      "path_pose_index_start": 27,
+      "path_pose_index_end": 27,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0008_2",
+          "type": "routine_use",
+          "value": "stores board games and photo albums",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_52",
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "cabinet_52"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "cabinet_52",
+          "category": "cabinet",
+          "short_referent": "the cabinet"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | stores board games and photo albums",
+      "frame_start": 27,
+      "frame_end": 27,
+      "frame_idx": 27,
+      "time_start_s": 6.75,
+      "time_end_s": 6.75,
+      "image_path": "frame_0027.png",
+      "position_start": {
+        "position": [
+          -8.753058433532715,
+          0.1808570772409439,
+          -3.5484611988067627
+        ],
+        "rotation": [
+          0.0,
+          -0.9796931049325841,
+          0.0,
+          0.20050291805246379
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.753058433532715,
+          0.1808570772409439,
+          -3.5484611988067627
+        ],
+        "rotation": [
+          0.0,
+          -0.9796931049325841,
+          0.0,
+          0.20050291805246379
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I arrive at the right location?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Looks right to me.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "In the evenings, everyone gathers around this table.",
+      "turn_type": "post_arrival_comment",
+      "phase": 1,
+      "goal_id": "phase1_2",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0003_5",
+          "type": "significance",
+          "value": "gathers everyone in the evenings",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Standing importance or meaning for the household—not something occurring right now unless obvious."
+        }
+      ],
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_36"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_36",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "post_arrival_at_goal_wp",
+      "content_desc_hint": "Standing importance or meaning for the household—not something occurring right now unless obvious. | gathers everyone in the evenings",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Head to the stainless steel refrigerator.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_refrigerator_55_2",
+          "type": "attribute",
+          "key": "material",
+          "value": "stainless steel",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "stainless steel refrigerator"
+        }
+      ],
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [
+        "refrigerator_55"
+      ],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "stainless steel refrigerator",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I proceed now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Yes, that's good.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "answer_robot_ack",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "The refrigerator has a shattered door.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 28,
+      "waypoint_end": 28,
+      "path_pose_index_start": 28,
+      "path_pose_index_end": 28,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_refrigerator_55_3",
+          "type": "attribute",
+          "key": "other",
+          "value": "shattered door",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "with a shattered door"
+        }
+      ],
+      "visible_object_ids": [
+        "couch_34",
+        "table_36"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "with a shattered door",
+      "frame_start": 28,
+      "frame_end": 28,
+      "frame_idx": 28,
+      "time_start_s": 7.0,
+      "time_end_s": 7.0,
+      "image_path": "frame_0028.png",
+      "position_start": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.151870727539062,
+          0.1808570772409439,
+          -2.1412250995635986
+        ],
+        "rotation": [
+          0.0,
+          0.7051043153554623,
+          0.0,
+          0.709103592197293
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "We all call it the fridge.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 30,
+      "waypoint_end": 30,
+      "path_pose_index_start": 30,
+      "path_pose_index_end": 30,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0020_3",
+          "type": "alias",
+          "value": "the fridge",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_52"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | the fridge",
+      "frame_start": 30,
+      "frame_end": 30,
+      "frame_idx": 30,
+      "time_start_s": 7.5,
+      "time_end_s": 7.5,
+      "image_path": "frame_0030.png",
+      "position_start": {
+        "position": [
+          -9.066624641418457,
+          0.1808570772409439,
+          -2.1523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.38268315702741756,
+          0.0,
+          0.9238796465598368
+        ]
+      },
+      "position_end": {
+        "position": [
+          -9.066624641418457,
+          0.1808570772409439,
+          -2.1523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.38268315702741756,
+          0.0,
+          0.9238796465598368
+        ]
+      }
+    },
+    {
+      "speaker": "Minho",
+      "text": "That refrigerator always reminds us of the time the door cracked.",
+      "turn_type": "dynamic_update",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 32,
+      "waypoint_end": 32,
+      "path_pose_index_start": 32,
+      "path_pose_index_end": 32,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0020_0",
+          "payload": {
+            "type": "update_candidate",
+            "target_fact_type": "significance",
+            "old": "keeps the family's food fresh",
+            "new": "reminds the family of the time the door cracked",
+            "plausible_speakers": [
+              "Nfvxx8J5NCo_p2"
+            ],
+            "event_id": "Nfvxx8J5NCo_dyn_0020_0"
+          }
+        }
+      ],
+      "visible_object_ids": [
+        "cabinet_52",
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p2",
+      "temporal_note": "dynamic_candidate",
+      "content_desc_hint": "State how things are now in simple words; do not assume listeners remember the old situation.",
+      "frame_start": 32,
+      "frame_end": 32,
+      "frame_idx": 32,
+      "time_start_s": 8.0,
+      "time_end_s": 8.0,
+      "image_path": "frame_0032.png",
+      "position_start": {
+        "position": [
+          -8.753058433532715,
+          0.1808570772409439,
+          -3.5484611988067627
+        ],
+        "rotation": [
+          0.0,
+          -0.9825142824048544,
+          0.0,
+          0.18618723068587234
+        ]
+      },
+      "position_end": {
+        "position": [
+          -8.753058433532715,
+          0.1808570772409439,
+          -3.5484611988067627
+        ],
+        "rotation": [
+          0.0,
+          -0.9825142824048544,
+          0.0,
+          0.18618723068587234
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Did I make it to the correct spot?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ],
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Yes, this is right.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_4",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "refrigerator_55"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "refrigerator_55",
+          "category": "refrigerator",
+          "short_referent": "the refrigerator"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "Go to the double wardrobe.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_wardrobe_271_0",
+          "type": "attribute",
+          "key": "other",
+          "value": "double wardrobe",
+          "subject": null,
+          "relation": null,
+          "object": null,
+          "evidence_quote": "double wardrobe"
+        }
+      ],
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [
+        "wardrobe_271"
+      ],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "double wardrobe | Visibility timing (episode_info observed_list): at path index 34, wardrobe_271 (first in view @ waypoint 46) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Should I go now?",
+      "turn_type": "robot_ack",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [],
+      "temporal_note": "reply_to_nav_instruct",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "Yes, please.",
+      "turn_type": "user_robot_ack_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 34,
+      "waypoint_end": 34,
+      "path_pose_index_start": 34,
+      "path_pose_index_end": 34,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "refrigerator_55"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "temporal_note": "answer_robot_ack",
+      "content_desc_hint": "Visibility timing (episode_info observed_list): at path index 34, wardrobe_271 (first in view @ waypoint 46) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 34,
+      "frame_end": 34,
+      "frame_idx": 34,
+      "time_start_s": 8.5,
+      "time_end_s": 8.5,
+      "image_path": "frame_0034.png",
+      "position_start": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.916624546051025,
+          0.1808570772409439,
+          -1.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          -0.893399152660189,
+          0.0,
+          0.4492637911361834
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "We call this one my closet.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 38,
+      "waypoint_end": 38,
+      "path_pose_index_start": 38,
+      "path_pose_index_end": 38,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0015_3",
+          "type": "alias",
+          "value": "my closet",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p3",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my closet | Visibility timing (episode_info observed_list): at path index 38, wardrobe_271 (first in view @ waypoint 46) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 38,
+      "frame_end": 38,
+      "frame_idx": 38,
+      "time_start_s": 9.5,
+      "time_end_s": 9.5,
+      "image_path": "frame_0038.png",
+      "position_start": {
+        "position": [
+          -0.26662445068359375,
+          0.1808570772409439,
+          -1.3523375988006592
+        ],
+        "rotation": [
+          0.0,
+          -0.0237893988887484,
+          0.0,
+          0.9997169922035496
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.26662445068359375,
+          0.1808570772409439,
+          -1.3523375988006592
+        ],
+        "rotation": [
+          0.0,
+          -0.0237893988887484,
+          0.0,
+          0.9997169922035496
+        ]
+      }
+    },
+    {
+      "speaker": "Jiho",
+      "text": "I usually nap and sleep on the bed here.",
+      "turn_type": "observed_along_path",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 45,
+      "waypoint_end": 45,
+      "path_pose_index_start": 45,
+      "path_pose_index_end": 45,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0011_2",
+          "type": "routine_use",
+          "value": "Jiho naps and sleeps here",
+          "person_id": "Nfvxx8J5NCo_p4",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "bed_267"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_267"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_267",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p4",
+      "temporal_note": "episode_info.observed_list",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | Jiho naps and sleeps here",
+      "frame_start": 45,
+      "frame_end": 45,
+      "frame_idx": 45,
+      "time_start_s": 11.25,
+      "time_end_s": 11.25,
+      "image_path": "frame_0045.png",
+      "position_start": {
+        "position": [
+          1.1833763122558594,
+          0.1808570772409439,
+          -1.3523375988006592
+        ],
+        "rotation": [
+          0.0,
+          -0.4926986929413585,
+          0.0,
+          0.8701999758526066
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.1833763122558594,
+          0.1808570772409439,
+          -1.3523375988006592
+        ],
+        "rotation": [
+          0.0,
+          -0.4926986929413585,
+          0.0,
+          0.8701999758526066
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Am I at the correct location now?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "path_pose_index_start": 46,
+      "path_pose_index_end": 46,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "frame_start": 46,
+      "frame_end": 46,
+      "frame_idx": 46,
+      "time_start_s": 11.5,
+      "time_end_s": 11.5,
+      "image_path": "frame_0046.png",
+      "position_start": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      }
+    },
+    {
+      "speaker": "Yuna",
+      "text": "Yes, that's the spot.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_3",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "path_pose_index_start": 46,
+      "path_pose_index_end": 46,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p3",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 46,
+      "frame_end": 46,
+      "frame_idx": 46,
+      "time_start_s": 11.5,
+      "time_end_s": 11.5,
+      "image_path": "frame_0046.png",
+      "position_start": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Go to the table near the oven and stove.",
+      "turn_type": "nav_instruct",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "path_pose_index_start": 46,
+      "path_pose_index_end": 46,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_table_47_1",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "near",
+          "object": "oven and stove",
+          "evidence_quote": "located near the oven and stove",
+          "subject_object_id": "table_47",
+          "subject_desc_excerpt": "kitchen table. the table is located near the oven and stove, and is adjacent to the shelf. the microwave is positioned above the table. look for a rectangular surface in the kitchen area.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [
+        "table_47"
+      ],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "nav_after_prior_goal_arrival",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the kitchen table. the table is located near the oven a… near the oven and stove Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: located near the oven and stove | Visibility timing (episode_info observed_list): at path index 46, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 46,
+      "frame_end": 46,
+      "frame_idx": 46,
+      "time_start_s": 11.5,
+      "time_end_s": 11.5,
+      "image_path": "frame_0046.png",
+      "position_start": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is there a shelf next to the table you mean?",
+      "turn_type": "robot_goal_disambiguation_question",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "path_pose_index_start": 46,
+      "path_pose_index_end": 46,
+      "fact_refs": [
+        {
+          "kind": "phase1_goal_anchor",
+          "object_id": "table_47",
+          "clarify_about": "relation"
+        }
+      ],
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [
+        "table_47"
+      ],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "temporal_note": "robot_asks_one_grounded_detail",
+      "content_desc_hint": "kitchen table. the table is located near the oven and stove, and is adjacent to the shelf. the microwave is positioned above the table. look for a rectangular surface in the kitchen area. | Visibility timing (episode_info observed_list): at path index 46, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 46,
+      "frame_end": 46,
+      "frame_idx": 46,
+      "time_start_s": 11.5,
+      "time_end_s": 11.5,
+      "image_path": "frame_0046.png",
+      "position_start": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Yes, the table is adjacent to the shelf.",
+      "turn_type": "user_goal_disambiguation_answer",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "path_pose_index_start": 46,
+      "path_pose_index_end": 46,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_table_47_2",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "adjacent_to",
+          "object": "shelf",
+          "evidence_quote": "is adjacent to the shelf",
+          "subject_object_id": "table_47",
+          "subject_desc_excerpt": "kitchen table. the table is located near the oven and stove, and is adjacent to the shelf. the microwave is positioned above the table. look for a rectangular surface in the kitchen area.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [
+        "table_47"
+      ],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "user_one_fact_answer",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the kitchen table. the table is located near the oven a… (adjacent to the shelf) Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: is adjacent to the shelf | Visibility timing (episode_info observed_list): at path index 46, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 46,
+      "frame_end": 46,
+      "frame_idx": 46,
+      "time_start_s": 11.5,
+      "time_end_s": 11.5,
+      "image_path": "frame_0046.png",
+      "position_start": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "The microwave is positioned above that table.",
+      "turn_type": "user_perceptual_detail",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "path_pose_index_start": 46,
+      "path_pose_index_end": 46,
+      "fact_refs": [
+        {
+          "kind": "perceptual",
+          "id": "Nfvxx8J5NCo_pf_table_47_3",
+          "type": "relation",
+          "key": null,
+          "value": null,
+          "subject": null,
+          "relation": "below",
+          "object": "microwave",
+          "evidence_quote": "the microwave is positioned above the table",
+          "subject_object_id": "table_47",
+          "subject_desc_excerpt": "kitchen table. the table is located near the oven and stove, and is adjacent to the shelf. the microwave is positioned above the table. look for a rectangular surface in the kitchen area.",
+          "relation_roles": "The focal object (subject of this spatial relation) is the one described in subject_desc_excerpt — the same object row this perceptual fact belongs to. The JSON field \"object\" names the other entity in the relation (landmark), often free text from the description, not necessarily another database id. Do not swap focal object and landmark when speaking."
+        }
+      ],
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "perceptual_detail_same_wp_as_nav",
+      "content_desc_hint": "One short phrase for the target object, e.g.: the kitchen table. the table is located near the oven a… below the microwave Focal object = this metadata row; JSON 'object' = landmark (do not swap). Quote: the microwave is positioned above the table | Visibility timing (episode_info observed_list): at path index 46, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 46,
+      "frame_end": 46,
+      "frame_idx": 46,
+      "time_start_s": 11.5,
+      "time_end_s": 11.5,
+      "image_path": "frame_0046.png",
+      "position_start": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      }
+    },
+    {
+      "speaker": "Jiho",
+      "text": "Everyone says 'the double closet.'",
+      "turn_type": "dynamic_misstatement",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "path_pose_index_start": 46,
+      "path_pose_index_end": 46,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0015_1",
+          "dynamic_utterance_role": "misbelief",
+          "type": "correction_candidate",
+          "incorrect_summary": "Everyone says 'the double closet'."
+        }
+      ],
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p4",
+      "temporal_note": "dynamic_misbelief_before_correction",
+      "content_desc_hint": "Everyone says 'the double closet'.",
+      "frame_start": 46,
+      "frame_end": 46,
+      "frame_idx": 46,
+      "time_start_s": 11.5,
+      "time_end_s": 11.5,
+      "image_path": "frame_0046.png",
+      "position_start": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "We also call this one my work table.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 52,
+      "waypoint_end": 52,
+      "path_pose_index_start": 52,
+      "path_pose_index_end": 52,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0005_3",
+          "type": "alias",
+          "value": "my work table",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p1",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "supplemental_goal_social_aside",
+      "content_desc_hint": "Household nickname or label people use. | my work table | Visibility timing (episode_info observed_list): at path index 52, table_47 (first in view @ waypoint 71) — not yet in camera view at this index. Phrase as a destination ahead / further along the route / you will see it when you get there; do not imply it is currently visible in-frame.",
+      "frame_start": 52,
+      "frame_end": 52,
+      "frame_idx": 52,
+      "time_start_s": 13.0,
+      "time_end_s": 13.0,
+      "image_path": "frame_0052.png",
+      "position_start": {
+        "position": [
+          -0.21662425994873047,
+          0.1808570772409439,
+          -2.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          0.34525289979897217,
+          0.0,
+          0.938509688378549
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.21662425994873047,
+          0.1808570772409439,
+          -2.6523375511169434
+        ],
+        "rotation": [
+          0.0,
+          0.34525289979897217,
+          0.0,
+          0.938509688378549
+        ]
+      }
+    },
+    {
+      "speaker": "Jiho",
+      "text": "That's my bed.",
+      "turn_type": "user_recall_info",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 53,
+      "waypoint_end": 53,
+      "path_pose_index_start": 53,
+      "path_pose_index_end": 53,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0011_3",
+          "type": "alias",
+          "value": "my bed",
+          "person_id": null,
+          "speaker_id": "Nfvxx8J5NCo_p4",
+          "utterance_framing": "Household nickname or label people use."
+        }
+      ],
+      "visible_object_ids": [],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "bed_267"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "bed_267",
+          "category": "bed",
+          "short_referent": "the bed"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p4",
+      "temporal_note": "recall_may_desync_from_visible",
+      "content_desc_hint": "Household nickname or label people use. | my bed",
+      "frame_start": 53,
+      "frame_end": 53,
+      "frame_idx": 53,
+      "time_start_s": 13.25,
+      "time_end_s": 13.25,
+      "image_path": "frame_0053.png",
+      "position_start": {
+        "position": [
+          -0.6370168328285217,
+          0.1808570772409439,
+          -3.1463937759399414
+        ],
+        "rotation": [
+          0.0,
+          -0.938509688378549,
+          0.0,
+          0.34525289979897206
+        ]
+      },
+      "position_end": {
+        "position": [
+          -0.6370168328285217,
+          0.1808570772409439,
+          -3.1463937759399414
+        ],
+        "rotation": [
+          0.0,
+          -0.938509688378549,
+          0.0,
+          0.34525289979897206
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "The oven and stove are used daily to cook dinners.",
+      "turn_type": "robot_info",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 70,
+      "waypoint_end": 70,
+      "path_pose_index_start": 70,
+      "path_pose_index_end": 70,
+      "fact_refs": [
+        {
+          "kind": "social",
+          "id": "Nfvxx8J5NCo_sf_0007_2",
+          "type": "routine_use",
+          "value": "used daily to cook dinners",
+          "person_id": "Nfvxx8J5NCo_p1",
+          "speaker_id": null,
+          "utterance_framing": "Typical or usual purpose in this home (not an action happening at this moment)."
+        }
+      ],
+      "visible_object_ids": [
+        "oven and stove_48"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "oven and stove_48"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "oven and stove_48",
+          "category": "oven and stove",
+          "short_referent": "the oven and stove"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "info_at_visible_window",
+      "content_desc_hint": "Typical or usual purpose in this home (not an action happening at this moment). | used daily to cook dinners",
+      "frame_start": 70,
+      "frame_end": 70,
+      "frame_idx": 70,
+      "time_start_s": 17.5,
+      "time_end_s": 17.5,
+      "image_path": "frame_0070.png",
+      "position_start": {
+        "position": [
+          -7.316624641418457,
+          0.1808570772409439,
+          0.447662353515625
+        ],
+        "rotation": [
+          0.0,
+          0.9965926494554865,
+          0.0,
+          0.08248085263437749
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.316624641418457,
+          0.1808570772409439,
+          0.447662353515625
+        ],
+        "rotation": [
+          0.0,
+          0.9965926494554865,
+          0.0,
+          0.08248085263437749
+        ]
+      }
+    },
+    {
+      "speaker": "Jiho",
+      "text": "No, it's actually 'the double wardrobe' for all of us.",
+      "turn_type": "dynamic_correction",
+      "phase": 1,
+      "goal_id": null,
+      "waypoint_start": 46,
+      "waypoint_end": 46,
+      "path_pose_index_start": 46,
+      "path_pose_index_end": 46,
+      "fact_refs": [
+        {
+          "kind": "dynamic",
+          "id": "Nfvxx8J5NCo_dyn_0015_1",
+          "dynamic_utterance_role": "correction",
+          "type": "correction_candidate",
+          "correct_summary": "It's 'the double wardrobe' for all.",
+          "prior_incorrect_summary": "Everyone says 'the double closet'."
+        }
+      ],
+      "visible_object_ids": [
+        "wardrobe_271"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "wardrobe_271"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "wardrobe_271",
+          "category": "wardrobe",
+          "short_referent": "the wardrobe"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p4",
+      "temporal_note": "dynamic_correction_after_misbelief",
+      "content_desc_hint": "Everyone says 'the double closet'. | It's 'the double wardrobe' for all. | Same speaker's prior line was deliberately wrong. 1–2 short sentences: naturally take that back (varied colloquial phrasing—do not reuse the same opener every time) and state the accurate fact so listeners know the NEW line is the truth. No labels like 'Correction:'; avoid bare 'Actually,' as a filler opener.",
+      "frame_start": 46,
+      "frame_end": 46,
+      "frame_idx": 46,
+      "time_start_s": 11.5,
+      "time_end_s": 11.5,
+      "image_path": "frame_0046.png",
+      "position_start": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      },
+      "position_end": {
+        "position": [
+          1.4333763122558594,
+          0.1808570772409439,
+          -1.5023376941680908
+        ],
+        "rotation": [
+          0.0,
+          0.01281766079787494,
+          0.0,
+          0.9999178504115579
+        ]
+      }
+    },
+    {
+      "speaker": "robot",
+      "text": "Is this the right place?",
+      "turn_type": "robot_arrival",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "oven and stove_48",
+        "table_47"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -7.416625022888184,
+          0.1808570772409439,
+          1.0476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.9991360407160977,
+          0.0,
+          0.04155926060651646
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.416625022888184,
+          0.1808570772409439,
+          1.0476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.9991360407160977,
+          0.0,
+          0.04155926060651646
+        ]
+      }
+    },
+    {
+      "speaker": "Hana",
+      "text": "Yes, you've got it.",
+      "turn_type": "user_robot_arrival_reply",
+      "phase": 1,
+      "goal_id": "phase1_0",
+      "waypoint_start": 71,
+      "waypoint_end": 71,
+      "path_pose_index_start": 71,
+      "path_pose_index_end": 71,
+      "fact_refs": [],
+      "visible_object_ids": [
+        "oven and stove_48",
+        "table_47"
+      ],
+      "commanded_object_ids": [],
+      "content_object_ids": [
+        "table_47"
+      ],
+      "content_object_refs": [
+        {
+          "object_id": "table_47",
+          "category": "table",
+          "short_referent": "the table"
+        }
+      ],
+      "speaker_person_id": "Nfvxx8J5NCo_p1",
+      "temporal_note": "answer_robot_arrival",
+      "frame_start": 71,
+      "frame_end": 71,
+      "frame_idx": 71,
+      "time_start_s": 17.75,
+      "time_end_s": 17.75,
+      "image_path": "frame_0071.png",
+      "position_start": {
+        "position": [
+          -7.416625022888184,
+          0.1808570772409439,
+          1.0476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.9991360407160977,
+          0.0,
+          0.04155926060651646
+        ]
+      },
+      "position_end": {
+        "position": [
+          -7.416625022888184,
+          0.1808570772409439,
+          1.0476622581481934
+        ],
+        "rotation": [
+          0.0,
+          -0.9991360407160977,
+          0.0,
+          0.04155926060651646
+        ]
+      }
+    }
+  ],
+  "surface_validation": {
+    "mode": "all",
+    "rules": {
+      "kind": "rules",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "llm": {
+      "kind": "llm",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      }
+    },
+    "structured": {
+      "kind": "structured",
+      "issues": [],
+      "summary": {
+        "critical": 0,
+        "warning": 0,
+        "info": 0
+      }
+    },
+    "combined_issues": [],
+    "combined_summary": {
+      "critical": 0,
+      "warning": 0,
+      "major": 0,
+      "info": 0
+    }
+  },
+  "surface_validation_repair": [
+    {
+      "attempt": 1,
+      "status": "ok",
+      "before_summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 1,
+        "info": 0
+      },
+      "after_summary": {
+        "critical": 0,
+        "warning": 0,
+        "major": 0,
+        "info": 0
+      },
+      "raw_indices": [
+        48
+      ],
+      "expanded_indices": [
+        48
+      ],
+      "regenerated_turns": 1
+    }
+  ],
+  "delayed_dynamic_reorder": {
+    "target_gap": 4,
+    "max_gap": 6,
+    "avoid_correction_turns": true,
+    "moves": [
+      {
+        "correction_id": "Nfvxx8J5NCo_dyn_0014_1",
+        "misbelief_index": 8,
+        "old_correction_index": 9,
+        "new_correction_index": 12,
+        "old_gap": 1,
+        "new_gap": 4
+      },
+      {
+        "correction_id": "Nfvxx8J5NCo_dyn_0015_1",
+        "misbelief_index": 43,
+        "old_correction_index": 44,
+        "new_correction_index": 47,
+        "old_gap": 1,
+        "new_gap": 4
+      }
+    ]
+  }
+}

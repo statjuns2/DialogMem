@@ -1,0 +1,6176 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "a8BtkwhxdRV_0_5g",
+ "scene_id": "a8BtkwhxdRV",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: bathtub located below the towel bar",
+   "instruction_en": "Go to the bathtub that is positioned below the towel bar.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "relation",
+     "evidence_text": "bathtub located below the towel bar"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_1",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the bathtub that we encountered only once.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Evelyn uses it most evenings; now Nora started using it after school lately",
+   "instruction_en": "Go to the bathtub that Evelyn used most evenings before Nora started using it after school recently.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Evelyn uses it most evenings; now Nora started using it after school lately"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual relation and social dynamics cues.",
+   "cue_summary": "perceptual: bathtub located below the towel bar; social: previously Evelyn uses it most evenings; now Nora started using it after school lately",
+   "instruction_en": "Go to the bathtub below the towel bar that Evelyn used most evenings before Nora started using it after school lately.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "relation",
+     "evidence_text": "bathtub located below the towel bar"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Evelyn uses it most evenings; now Nora started using it after school lately"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual relation and episodic frequency cues.",
+   "cue_summary": "perceptual: bathtub located below the towel bar; episodic: we only came across it once",
+   "instruction_en": "Go to the bathtub below the towel bar that we came across only once.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "relation",
+     "evidence_text": "bathtub located below the towel bar"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual relation, episodic frequency, and social dynamics cues.",
+   "cue_summary": "perceptual: bathtub located below the towel bar; episodic: we only came across it once; social: previously Evelyn uses it most evenings; now Nora started using it after school lately",
+   "instruction_en": "Go to the bathtub below the towel bar that we encountered only once and that Evelyn used most evenings before Nora started using it after school lately.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "frequency",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "relation",
+     "evidence_text": "bathtub located below the towel bar"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Evelyn uses it most evenings; now Nora started using it after school lately"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_6",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: king size bed",
+   "instruction_en": "Go to the king size bed.",
+   "object_id": "bed_115",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_115",
+    "position_3d": [
+     -2.38856,
+     1.58675,
+     1.03594
+    ],
+    "semantic_id": 115,
+    "first_observed_pose": {
+     "position": [
+      0.24181890487670898,
+      1.1908085346221924,
+      1.335021734237671
+     ],
+     "rotation": [
+      0.0,
+      0.3826826981307841,
+      0.0,
+      0.9238798366407523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654210831889,
+      0.0,
+      0.6511309312265989
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654237803966,
+      0.0,
+      0.6511309280827038
+     ]
+    },
+    "max_coverage": 0.04554361979166666,
+    "label": "king size bed located near the wardrobe, pillow, and towel.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 57,
+    "last_waypoint_idx": 58,
+    "observed_path_pose_indices": [
+     57,
+     58
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_7",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the first one we noticed",
+   "instruction_en": "Go to the bathtub that was the first one we noticed.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "order",
+     "evidence_text": "it was the first one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_8",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Liam calls it \"Ev's tub\"",
+   "instruction_en": "Go to the bathtub that Liam calls 'Ev's tub'.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "shared-reference",
+     "evidence_text": "Liam calls it \"Ev's tub\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: bathtub located below the towel bar; social: Liam calls it \"Ev's tub\"",
+   "instruction_en": "Go to the bathtub below the towel bar that Liam calls 'Ev's tub'.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "relation",
+     "evidence_text": "bathtub located below the towel bar"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "shared-reference",
+     "evidence_text": "Liam calls it \"Ev's tub\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: bathtub located below the towel bar; episodic: it was the first one we noticed",
+   "instruction_en": "Go to the bathtub below the towel bar that was the first one we noticed.",
+   "object_id": "bathtub_32",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "bathtub_32",
+    "position_3d": [
+     -2.75643,
+     1.27038,
+     6.97581
+    ],
+    "semantic_id": 32,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086129975615,
+      0.0,
+      0.4909129786824395
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.758181095123291,
+      1.1908085346221924,
+      6.535021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.8712086099169805,
+      0.0,
+      0.49091298414945456
+     ]
+    },
+    "max_coverage": 0.12447591145833334,
+    "label": "bathtub located below the towel bar and beside the container.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 2,
+    "observed_path_pose_indices": [
+     1,
+     2
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "relation",
+     "evidence_text": "bathtub located below the towel bar"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathtub_32",
+     "fact_type": "order",
+     "evidence_text": "it was the first one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_11",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social dynamics cues.",
+   "cue_summary": "perceptual: king size bed; episodic: we only came across it once; social: previously Liam owns it alone; now Liam and Evelyn co-own it",
+   "instruction_en": "Go to the king size bed that we encountered only once and that was previously owned by Liam alone but now is co-owned by Liam and Evelyn.",
+   "object_id": "bed_115",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_115",
+    "position_3d": [
+     -2.38856,
+     1.58675,
+     1.03594
+    ],
+    "semantic_id": 115,
+    "first_observed_pose": {
+     "position": [
+      0.24181890487670898,
+      1.1908085346221924,
+      1.335021734237671
+     ],
+     "rotation": [
+      0.0,
+      0.3826826981307841,
+      0.0,
+      0.9238798366407523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654210831889,
+      0.0,
+      0.6511309312265989
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654237803966,
+      0.0,
+      0.6511309280827038
+     ]
+    },
+    "max_coverage": 0.04554361979166666,
+    "label": "king size bed located near the wardrobe, pillow, and towel.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 57,
+    "last_waypoint_idx": 58,
+    "observed_path_pose_indices": [
+     57,
+     58
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Liam owns it alone; now Liam and Evelyn co-own it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_14",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Liam owns it alone; now Liam and Evelyn co-own it",
+   "instruction_en": "Go to the bed that was owned only by Liam before, but now Liam and Evelyn co-own it.",
+   "object_id": "bed_115",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_115",
+    "position_3d": [
+     -2.38856,
+     1.58675,
+     1.03594
+    ],
+    "semantic_id": 115,
+    "first_observed_pose": {
+     "position": [
+      0.24181890487670898,
+      1.1908085346221924,
+      1.335021734237671
+     ],
+     "rotation": [
+      0.0,
+      0.3826826981307841,
+      0.0,
+      0.9238798366407523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654210831889,
+      0.0,
+      0.6511309312265989
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654237803966,
+      0.0,
+      0.6511309280827038
+     ]
+    },
+    "max_coverage": 0.04554361979166666,
+    "label": "king size bed located near the wardrobe, pillow, and towel.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 57,
+    "last_waypoint_idx": 58,
+    "observed_path_pose_indices": [
+     57,
+     58
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Liam owns it alone; now Liam and Evelyn co-own it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_15",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: king size bed; social: previously Liam owns it alone; now Liam and Evelyn co-own it",
+   "instruction_en": "Go to the king size bed that used to belong only to Liam, but now is co-owned by Liam and Evelyn.",
+   "object_id": "bed_115",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_115",
+    "position_3d": [
+     -2.38856,
+     1.58675,
+     1.03594
+    ],
+    "semantic_id": 115,
+    "first_observed_pose": {
+     "position": [
+      0.24181890487670898,
+      1.1908085346221924,
+      1.335021734237671
+     ],
+     "rotation": [
+      0.0,
+      0.3826826981307841,
+      0.0,
+      0.9238798366407523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654210831889,
+      0.0,
+      0.6511309312265989
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654237803966,
+      0.0,
+      0.6511309280827038
+     ]
+    },
+    "max_coverage": 0.04554361979166666,
+    "label": "king size bed located near the wardrobe, pillow, and towel.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 57,
+    "last_waypoint_idx": 58,
+    "observed_path_pose_indices": [
+     57,
+     58
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Liam owns it alone; now Liam and Evelyn co-own it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: king size bed; episodic: we only came across it once",
+   "instruction_en": "Go to the king size bed that we only came across once.",
+   "object_id": "bed_115",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_115",
+    "position_3d": [
+     -2.38856,
+     1.58675,
+     1.03594
+    ],
+    "semantic_id": 115,
+    "first_observed_pose": {
+     "position": [
+      0.24181890487670898,
+      1.1908085346221924,
+      1.335021734237671
+     ],
+     "rotation": [
+      0.0,
+      0.3826826981307841,
+      0.0,
+      0.9238798366407523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654210831889,
+      0.0,
+      0.6511309312265989
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654237803966,
+      0.0,
+      0.6511309280827038
+     ]
+    },
+    "max_coverage": 0.04554361979166666,
+    "label": "king size bed located near the wardrobe, pillow, and towel.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 57,
+    "last_waypoint_idx": 58,
+    "observed_path_pose_indices": [
+     57,
+     58
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: king size bed; episodic: we only came across it once; social: Evelyn calls it \"the family's big bed\"",
+   "instruction_en": "Go to the king size bed that we only came across once and that Evelyn calls the family's big bed.",
+   "object_id": "bed_115",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_115",
+    "position_3d": [
+     -2.38856,
+     1.58675,
+     1.03594
+    ],
+    "semantic_id": 115,
+    "first_observed_pose": {
+     "position": [
+      0.24181890487670898,
+      1.1908085346221924,
+      1.335021734237671
+     ],
+     "rotation": [
+      0.0,
+      0.3826826981307841,
+      0.0,
+      0.9238798366407523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654210831889,
+      0.0,
+      0.6511309312265989
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654237803966,
+      0.0,
+      0.6511309280827038
+     ]
+    },
+    "max_coverage": 0.04554361979166666,
+    "label": "king size bed located near the wardrobe, pillow, and towel.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 57,
+    "last_waypoint_idx": 58,
+    "observed_path_pose_indices": [
+     57,
+     58
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "attribute",
+     "evidence_text": "king size bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"the family's big bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_19",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 8th one we noticed",
+   "instruction_en": "Go to the bed that was the 8th one we noticed.",
+   "object_id": "bed_115",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_115",
+    "position_3d": [
+     -2.38856,
+     1.58675,
+     1.03594
+    ],
+    "semantic_id": 115,
+    "first_observed_pose": {
+     "position": [
+      0.24181890487670898,
+      1.1908085346221924,
+      1.335021734237671
+     ],
+     "rotation": [
+      0.0,
+      0.3826826981307841,
+      0.0,
+      0.9238798366407523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654210831889,
+      0.0,
+      0.6511309312265989
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654237803966,
+      0.0,
+      0.6511309280827038
+     ]
+    },
+    "max_coverage": 0.04554361979166666,
+    "label": "king size bed located near the wardrobe, pillow, and towel.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 57,
+    "last_waypoint_idx": 58,
+    "observed_path_pose_indices": [
+     57,
+     58
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "order",
+     "evidence_text": "it was the 8th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_20",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Evelyn calls it \"the family's big bed\"",
+   "instruction_en": "Go to the bed that Evelyn calls the family's big bed.",
+   "object_id": "bed_115",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "bed_115",
+    "position_3d": [
+     -2.38856,
+     1.58675,
+     1.03594
+    ],
+    "semantic_id": 115,
+    "first_observed_pose": {
+     "position": [
+      0.24181890487670898,
+      1.1908085346221924,
+      1.335021734237671
+     ],
+     "rotation": [
+      0.0,
+      0.3826826981307841,
+      0.0,
+      0.9238798366407523
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654210831889,
+      0.0,
+      0.6511309312265989
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      1.1850216388702393
+     ],
+     "rotation": [
+      0.0,
+      0.7589654237803966,
+      0.0,
+      0.6511309280827038
+     ]
+    },
+    "max_coverage": 0.04554361979166666,
+    "label": "king size bed located near the wardrobe, pillow, and towel.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 57,
+    "last_waypoint_idx": 58,
+    "observed_path_pose_indices": [
+     57,
+     58
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_115",
+     "fact_type": "shared-reference",
+     "evidence_text": "Evelyn calls it \"the family's big bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_21",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: two twin beds; social: Most say 'the wardrobe twins'.",
+   "instruction_en": "Go to the two twin beds that most people call the wardrobe twins.",
+   "object_id": "bed_259",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "bed_259",
+    "position_3d": [
+     4.60133,
+     1.34989,
+     0.21582
+    ],
+    "semantic_id": 259,
+    "first_observed_pose": {
+     "position": [
+      2.241819381713867,
+      1.1908085346221924,
+      0.8850216865539551
+     ],
+     "rotation": [
+      0.0,
+      -0.5788035577542205,
+      0.0,
+      0.8154670082419379
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.41524842381477356,
+      1.1908085346221924,
+      0.9886569976806641
+     ],
+     "rotation": [
+      0.0,
+      -0.8249614038308741,
+      0.0,
+      0.5651890676485113
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.241819381713867,
+      1.1908085346221924,
+      0.8850216865539551
+     ],
+     "rotation": [
+      0.0,
+      -0.578803554132531,
+      0.0,
+      0.8154670108125467
+     ]
+    },
+    "max_coverage": 0.0946875,
+    "label": "two twin beds in the room. the beds are located near the wardrobe.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 23,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     23
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_259",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_259",
+     "fact_type": "dynamics",
+     "evidence_text": "Most say 'the wardrobe twins'."
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: Most say 'the wardrobe twins'.",
+   "instruction_en": "Go to the bed most people call 'the wardrobe twins'.",
+   "object_id": "bed_259",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "bed_259",
+    "position_3d": [
+     4.60133,
+     1.34989,
+     0.21582
+    ],
+    "semantic_id": 259,
+    "first_observed_pose": {
+     "position": [
+      2.241819381713867,
+      1.1908085346221924,
+      0.8850216865539551
+     ],
+     "rotation": [
+      0.0,
+      -0.5788035577542205,
+      0.0,
+      0.8154670082419379
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.41524842381477356,
+      1.1908085346221924,
+      0.9886569976806641
+     ],
+     "rotation": [
+      0.0,
+      -0.8249614038308741,
+      0.0,
+      0.5651890676485113
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.241819381713867,
+      1.1908085346221924,
+      0.8850216865539551
+     ],
+     "rotation": [
+      0.0,
+      -0.578803554132531,
+      0.0,
+      0.8154670108125467
+     ]
+    },
+    "max_coverage": 0.0946875,
+    "label": "two twin beds in the room. the beds are located near the wardrobe.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 23,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     23
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_259",
+     "fact_type": "dynamics",
+     "evidence_text": "Most say 'the wardrobe twins'."
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: two twin beds; social: Mason calls it \"Lucas's twin beds\"",
+   "instruction_en": "Go to the two twin beds that Mason calls 'Lucas's twin beds'.",
+   "object_id": "bed_259",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "bed_259",
+    "position_3d": [
+     4.60133,
+     1.34989,
+     0.21582
+    ],
+    "semantic_id": 259,
+    "first_observed_pose": {
+     "position": [
+      2.241819381713867,
+      1.1908085346221924,
+      0.8850216865539551
+     ],
+     "rotation": [
+      0.0,
+      -0.5788035577542205,
+      0.0,
+      0.8154670082419379
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.41524842381477356,
+      1.1908085346221924,
+      0.9886569976806641
+     ],
+     "rotation": [
+      0.0,
+      -0.8249614038308741,
+      0.0,
+      0.5651890676485113
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.241819381713867,
+      1.1908085346221924,
+      0.8850216865539551
+     ],
+     "rotation": [
+      0.0,
+      -0.578803554132531,
+      0.0,
+      0.8154670108125467
+     ]
+    },
+    "max_coverage": 0.0946875,
+    "label": "two twin beds in the room. the beds are located near the wardrobe.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 23,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     23
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_259",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_259",
+     "fact_type": "shared-reference",
+     "evidence_text": "Mason calls it \"Lucas's twin beds\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_28",
+   "reason": "The instruction combines perceptual attribute and episodic order cues.",
+   "cue_summary": "perceptual: two twin beds; episodic: it was the 6th one we noticed",
+   "instruction_en": "Go to the two twin beds that were the 6th ones we noticed.",
+   "object_id": "bed_259",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "bed_259",
+    "position_3d": [
+     4.60133,
+     1.34989,
+     0.21582
+    ],
+    "semantic_id": 259,
+    "first_observed_pose": {
+     "position": [
+      2.241819381713867,
+      1.1908085346221924,
+      0.8850216865539551
+     ],
+     "rotation": [
+      0.0,
+      -0.5788035577542205,
+      0.0,
+      0.8154670082419379
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -0.41524842381477356,
+      1.1908085346221924,
+      0.9886569976806641
+     ],
+     "rotation": [
+      0.0,
+      -0.8249614038308741,
+      0.0,
+      0.5651890676485113
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.241819381713867,
+      1.1908085346221924,
+      0.8850216865539551
+     ],
+     "rotation": [
+      0.0,
+      -0.578803554132531,
+      0.0,
+      0.8154670108125467
+     ]
+    },
+    "max_coverage": 0.0946875,
+    "label": "two twin beds in the room. the beds are located near the wardrobe.",
+    "room_id": "room_6",
+    "first_waypoint_idx": 23,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     23
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_259",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_259",
+     "fact_type": "order",
+     "evidence_text": "it was the 6th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_32",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Nora calls it \"Nora's twin beds\"",
+   "instruction_en": "Go to the bed that Nora calls 'Nora's twin beds'.",
+   "object_id": "bed_260",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_260",
+    "position_3d": [
+     4.27869,
+     1.25002,
+     -1.12419
+    ],
+    "semantic_id": 260,
+    "label": "two twin beds located next to the nightstand and pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.491819381713867,
+      1.1908085346221924,
+      0.6850216388702393
+     ],
+     "rotation": [
+      0.0,
+      -0.09853707044741346,
+      0.0,
+      0.9951333808830058
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.22471059416450198,
+      0.0,
+      0.9744255481411787
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.18291015625,
+    "room_id": "room_6",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     14,
+     23,
+     24
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Nora's twin beds\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_33",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: two twin beds; social: Nora calls it \"Nora's twin beds\"",
+   "instruction_en": "Go to the two twin beds that Nora calls 'Nora's twin beds'.",
+   "object_id": "bed_260",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_260",
+    "position_3d": [
+     4.27869,
+     1.25002,
+     -1.12419
+    ],
+    "semantic_id": 260,
+    "label": "two twin beds located next to the nightstand and pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.491819381713867,
+      1.1908085346221924,
+      0.6850216388702393
+     ],
+     "rotation": [
+      0.0,
+      -0.09853707044741346,
+      0.0,
+      0.9951333808830058
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.22471059416450198,
+      0.0,
+      0.9744255481411787
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.18291015625,
+    "room_id": "room_6",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     14,
+     23,
+     24
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Nora's twin beds\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_34",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: two twin beds; episodic: we came across it twice",
+   "instruction_en": "Go to the two twin beds that we came across twice.",
+   "object_id": "bed_260",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_260",
+    "position_3d": [
+     4.27869,
+     1.25002,
+     -1.12419
+    ],
+    "semantic_id": 260,
+    "label": "two twin beds located next to the nightstand and pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.491819381713867,
+      1.1908085346221924,
+      0.6850216388702393
+     ],
+     "rotation": [
+      0.0,
+      -0.09853707044741346,
+      0.0,
+      0.9951333808830058
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.22471059416450198,
+      0.0,
+      0.9744255481411787
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.18291015625,
+    "room_id": "room_6",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     14,
+     23,
+     24
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: two twin beds; episodic: we came across it twice; social: Nora calls it \"Nora's twin beds\"",
+   "instruction_en": "Go to the two twin beds that we came across twice and Nora calls 'Nora's twin beds'.",
+   "object_id": "bed_260",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_260",
+    "position_3d": [
+     4.27869,
+     1.25002,
+     -1.12419
+    ],
+    "semantic_id": 260,
+    "label": "two twin beds located next to the nightstand and pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.491819381713867,
+      1.1908085346221924,
+      0.6850216388702393
+     ],
+     "rotation": [
+      0.0,
+      -0.09853707044741346,
+      0.0,
+      0.9951333808830058
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.22471059416450198,
+      0.0,
+      0.9744255481411787
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.18291015625,
+    "room_id": "room_6",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     14,
+     23,
+     24
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Nora's twin beds\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_36",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located next to the nightstand",
+   "instruction_en": "Go to the bed that is next to the nightstand.",
+   "object_id": "bed_260",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_260",
+    "position_3d": [
+     4.27869,
+     1.25002,
+     -1.12419
+    ],
+    "semantic_id": 260,
+    "label": "two twin beds located next to the nightstand and pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.491819381713867,
+      1.1908085346221924,
+      0.6850216388702393
+     ],
+     "rotation": [
+      0.0,
+      -0.09853707044741346,
+      0.0,
+      0.9951333808830058
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.22471059416450198,
+      0.0,
+      0.9744255481411787
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.18291015625,
+    "room_id": "room_6",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     14,
+     23,
+     24
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "relation",
+     "evidence_text": "located next to the nightstand"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_37",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 4th one we noticed",
+   "instruction_en": "Go to the bed that was the 4th one we noticed.",
+   "object_id": "bed_260",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_260",
+    "position_3d": [
+     4.27869,
+     1.25002,
+     -1.12419
+    ],
+    "semantic_id": 260,
+    "label": "two twin beds located next to the nightstand and pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.491819381713867,
+      1.1908085346221924,
+      0.6850216388702393
+     ],
+     "rotation": [
+      0.0,
+      -0.09853707044741346,
+      0.0,
+      0.9951333808830058
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.22471059416450198,
+      0.0,
+      0.9744255481411787
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.18291015625,
+    "room_id": "room_6",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     14,
+     23,
+     24
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "order",
+     "evidence_text": "it was the 4th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_38",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Nora calls it \"Mason's beds\"",
+   "instruction_en": "Go to the bed that Nora calls 'Mason's beds.'",
+   "object_id": "bed_301",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "bed_301",
+    "position_3d": [
+     5.6887,
+     1.39529,
+     4.31581
+    ],
+    "semantic_id": 301,
+    "first_observed_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798366407525,
+      0.0,
+      0.3826826981307839
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.491819381713867,
+      1.1908085346221924,
+      3.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.6891937348541792,
+      0.0,
+      0.7245771151766713
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.141819000244141,
+      1.1908085346221924,
+      3.4350218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.8891675434716436,
+      0.0,
+      0.45758177371547787
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "label": "two twin beds. the beds are located near a rafter, a nightstand, a curtain, and a pillow.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 33,
+    "last_waypoint_idx": 36,
+    "observed_path_pose_indices": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Mason's beds\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_39",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located next to the nightstand; social: Nora calls it \"Nora's twin beds\"",
+   "instruction_en": "Go to the bed next to the nightstand that Nora calls 'Nora's twin beds.'",
+   "object_id": "bed_260",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_260",
+    "position_3d": [
+     4.27869,
+     1.25002,
+     -1.12419
+    ],
+    "semantic_id": 260,
+    "label": "two twin beds located next to the nightstand and pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.491819381713867,
+      1.1908085346221924,
+      0.6850216388702393
+     ],
+     "rotation": [
+      0.0,
+      -0.09853707044741346,
+      0.0,
+      0.9951333808830058
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.22471059416450198,
+      0.0,
+      0.9744255481411787
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.18291015625,
+    "room_id": "room_6",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     14,
+     23,
+     24
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "relation",
+     "evidence_text": "located next to the nightstand"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Nora's twin beds\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_40",
+   "reason": "The instruction combines perceptual attribute and episodic order cues.",
+   "cue_summary": "perceptual: two twin beds; episodic: it was the 4th one we noticed",
+   "instruction_en": "Go to the two twin beds that were the 4th ones we noticed.",
+   "object_id": "bed_260",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_260",
+    "position_3d": [
+     4.27869,
+     1.25002,
+     -1.12419
+    ],
+    "semantic_id": 260,
+    "label": "two twin beds located next to the nightstand and pillow.",
+    "first_observed_pose": {
+     "position": [
+      2.491819381713867,
+      1.1908085346221924,
+      0.6850216388702393
+     ],
+     "rotation": [
+      0.0,
+      -0.09853707044741346,
+      0.0,
+      0.9951333808830058
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.22471059416450198,
+      0.0,
+      0.9744255481411787
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.4512298107147217,
+      1.1908085346221924,
+      0.46227094531059265
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.18291015625,
+    "room_id": "room_6",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 24,
+    "observed_path_pose_indices": [
+     14,
+     23,
+     24
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_260",
+     "fact_type": "order",
+     "evidence_text": "it was the 4th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: two twin beds; episodic: we only came across it once; social: Nora calls it \"Mason's beds\"",
+   "instruction_en": "Go to the two twin beds that we only came across once and that Nora calls 'Mason's beds.'",
+   "object_id": "bed_301",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "bed_301",
+    "position_3d": [
+     5.6887,
+     1.39529,
+     4.31581
+    ],
+    "semantic_id": 301,
+    "first_observed_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798366407525,
+      0.0,
+      0.3826826981307839
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.491819381713867,
+      1.1908085346221924,
+      3.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.6891937348541792,
+      0.0,
+      0.7245771151766713
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.141819000244141,
+      1.1908085346221924,
+      3.4350218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.8891675434716436,
+      0.0,
+      0.45758177371547787
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "label": "two twin beds. the beds are located near a rafter, a nightstand, a curtain, and a pillow.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 33,
+    "last_waypoint_idx": 36,
+    "observed_path_pose_indices": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Mason's beds\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_44",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Mason because place for cousin sleepovers",
+   "instruction_en": "Go to the bed that is important to Mason because it's where cousins have sleepovers.",
+   "object_id": "bed_301",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "bed_301",
+    "position_3d": [
+     5.6887,
+     1.39529,
+     4.31581
+    ],
+    "semantic_id": 301,
+    "first_observed_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798366407525,
+      0.0,
+      0.3826826981307839
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.491819381713867,
+      1.1908085346221924,
+      3.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.6891937348541792,
+      0.0,
+      0.7245771151766713
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.141819000244141,
+      1.1908085346221924,
+      3.4350218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.8891675434716436,
+      0.0,
+      0.45758177371547787
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "label": "two twin beds. the beds are located near a rafter, a nightstand, a curtain, and a pillow.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 33,
+    "last_waypoint_idx": 36,
+    "observed_path_pose_indices": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "significance",
+     "evidence_text": "important to Mason because place for cousin sleepovers"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_45",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: two twin beds; social: Nora calls it \"Mason's beds\"",
+   "instruction_en": "Go to the two twin beds that Nora calls 'Mason's beds.'",
+   "object_id": "bed_301",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "bed_301",
+    "position_3d": [
+     5.6887,
+     1.39529,
+     4.31581
+    ],
+    "semantic_id": 301,
+    "first_observed_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798366407525,
+      0.0,
+      0.3826826981307839
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.491819381713867,
+      1.1908085346221924,
+      3.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.6891937348541792,
+      0.0,
+      0.7245771151766713
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.141819000244141,
+      1.1908085346221924,
+      3.4350218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.8891675434716436,
+      0.0,
+      0.45758177371547787
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "label": "two twin beds. the beds are located near a rafter, a nightstand, a curtain, and a pillow.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 33,
+    "last_waypoint_idx": 36,
+    "observed_path_pose_indices": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Mason's beds\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_46",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: two twin beds; episodic: we only came across it once",
+   "instruction_en": "Go to the two twin beds that we only came across once.",
+   "object_id": "bed_301",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "bed_301",
+    "position_3d": [
+     5.6887,
+     1.39529,
+     4.31581
+    ],
+    "semantic_id": 301,
+    "first_observed_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798366407525,
+      0.0,
+      0.3826826981307839
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.491819381713867,
+      1.1908085346221924,
+      3.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.6891937348541792,
+      0.0,
+      0.7245771151766713
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.141819000244141,
+      1.1908085346221924,
+      3.4350218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.8891675434716436,
+      0.0,
+      0.45758177371547787
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "label": "two twin beds. the beds are located near a rafter, a nightstand, a curtain, and a pillow.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 33,
+    "last_waypoint_idx": 36,
+    "observed_path_pose_indices": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_47",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social significance cues.",
+   "cue_summary": "perceptual: two twin beds; episodic: we only came across it once; social: important to Mason because place for cousin sleepovers",
+   "instruction_en": "Go to the two twin beds that we only came across once and that are important to Mason because they're for cousin sleepovers.",
+   "object_id": "bed_301",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "bed_301",
+    "position_3d": [
+     5.6887,
+     1.39529,
+     4.31581
+    ],
+    "semantic_id": 301,
+    "first_observed_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798366407525,
+      0.0,
+      0.3826826981307839
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.491819381713867,
+      1.1908085346221924,
+      3.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.6891937348541792,
+      0.0,
+      0.7245771151766713
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.141819000244141,
+      1.1908085346221924,
+      3.4350218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.8891675434716436,
+      0.0,
+      0.45758177371547787
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "label": "two twin beds. the beds are located near a rafter, a nightstand, a curtain, and a pillow.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 33,
+    "last_waypoint_idx": 36,
+    "observed_path_pose_indices": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "attribute",
+     "evidence_text": "two twin beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "significance",
+     "evidence_text": "important to Mason because place for cousin sleepovers"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_48",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near a rafter",
+   "instruction_en": "Go to the bed that is located near a rafter.",
+   "object_id": "bed_301",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "bed_301",
+    "position_3d": [
+     5.6887,
+     1.39529,
+     4.31581
+    ],
+    "semantic_id": 301,
+    "first_observed_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798366407525,
+      0.0,
+      0.3826826981307839
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.491819381713867,
+      1.1908085346221924,
+      3.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.6891937348541792,
+      0.0,
+      0.7245771151766713
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.141819000244141,
+      1.1908085346221924,
+      3.4350218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.8891675434716436,
+      0.0,
+      0.45758177371547787
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "label": "two twin beds. the beds are located near a rafter, a nightstand, a curtain, and a pillow.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 33,
+    "last_waypoint_idx": 36,
+    "observed_path_pose_indices": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "relation",
+     "evidence_text": "located near a rafter"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_49",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 7th one we noticed",
+   "instruction_en": "Go to the bed that was the 7th one we noticed.",
+   "object_id": "bed_301",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "bed_301",
+    "position_3d": [
+     5.6887,
+     1.39529,
+     4.31581
+    ],
+    "semantic_id": 301,
+    "first_observed_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798366407525,
+      0.0,
+      0.3826826981307839
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      4.491819381713867,
+      1.1908085346221924,
+      3.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.6891937348541792,
+      0.0,
+      0.7245771151766713
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      4.141819000244141,
+      1.1908085346221924,
+      3.4350218772888184
+     ],
+     "rotation": [
+      0.0,
+      -0.8891675434716436,
+      0.0,
+      0.45758177371547787
+     ]
+    },
+    "max_coverage": 0.16820963541666667,
+    "label": "two twin beds. the beds are located near a rafter, a nightstand, a curtain, and a pillow.",
+    "room_id": "room_7",
+    "first_waypoint_idx": 33,
+    "last_waypoint_idx": 36,
+    "observed_path_pose_indices": [
+     33,
+     34,
+     35,
+     36
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_301",
+     "fact_type": "order",
+     "evidence_text": "it was the 7th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_50",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Liam calls it \"the guest singles\"",
+   "instruction_en": "Go to the bed that Liam calls the guest singles.",
+   "object_id": "bed_302",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_302",
+    "position_3d": [
+     5.30035,
+     1.31391,
+     2.75624
+    ],
+    "semantic_id": 302,
+    "label": "the bed that is located near the nightstand and wardrobe. the bed is described as two single beds.",
+    "first_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798424597683,
+      0.0,
+      0.3826826840824048
+     ]
+    },
+    "max_coverage": 0.13869140625,
+    "room_id": "room_7",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 18,
+    "observed_path_pose_indices": [
+     18
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "shared-reference",
+     "evidence_text": "Liam calls it \"the guest singles\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: described as two single beds; social: Liam calls it \"the guest singles\"",
+   "instruction_en": "Go to the two single beds that Liam calls the guest singles.",
+   "object_id": "bed_302",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_302",
+    "position_3d": [
+     5.30035,
+     1.31391,
+     2.75624
+    ],
+    "semantic_id": 302,
+    "label": "the bed that is located near the nightstand and wardrobe. the bed is described as two single beds.",
+    "first_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798424597683,
+      0.0,
+      0.3826826840824048
+     ]
+    },
+    "max_coverage": 0.13869140625,
+    "room_id": "room_7",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 18,
+    "observed_path_pose_indices": [
+     18
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "attribute",
+     "evidence_text": "described as two single beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "shared-reference",
+     "evidence_text": "Liam calls it \"the guest singles\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_52",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: described as two single beds; episodic: we came across it twice",
+   "instruction_en": "Go to the two single beds that we came across twice.",
+   "object_id": "bed_302",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_302",
+    "position_3d": [
+     5.30035,
+     1.31391,
+     2.75624
+    ],
+    "semantic_id": 302,
+    "label": "the bed that is located near the nightstand and wardrobe. the bed is described as two single beds.",
+    "first_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798424597683,
+      0.0,
+      0.3826826840824048
+     ]
+    },
+    "max_coverage": 0.13869140625,
+    "room_id": "room_7",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 18,
+    "observed_path_pose_indices": [
+     18
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "attribute",
+     "evidence_text": "described as two single beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_53",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: described as two single beds; episodic: we came across it twice; social: Liam calls it \"the guest singles\"",
+   "instruction_en": "Go to the two single beds that we came across twice and that Liam calls the guest singles.",
+   "object_id": "bed_302",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_302",
+    "position_3d": [
+     5.30035,
+     1.31391,
+     2.75624
+    ],
+    "semantic_id": 302,
+    "label": "the bed that is located near the nightstand and wardrobe. the bed is described as two single beds.",
+    "first_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798424597683,
+      0.0,
+      0.3826826840824048
+     ]
+    },
+    "max_coverage": 0.13869140625,
+    "room_id": "room_7",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 18,
+    "observed_path_pose_indices": [
+     18
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "attribute",
+     "evidence_text": "described as two single beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "shared-reference",
+     "evidence_text": "Liam calls it \"the guest singles\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_54",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: described as two single beds",
+   "instruction_en": "Go to the two single beds.",
+   "object_id": "bed_302",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_302",
+    "position_3d": [
+     5.30035,
+     1.31391,
+     2.75624
+    ],
+    "semantic_id": 302,
+    "label": "the bed that is located near the nightstand and wardrobe. the bed is described as two single beds.",
+    "first_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798424597683,
+      0.0,
+      0.3826826840824048
+     ]
+    },
+    "max_coverage": 0.13869140625,
+    "room_id": "room_7",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 18,
+    "observed_path_pose_indices": [
+     18
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "attribute",
+     "evidence_text": "described as two single beds"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_56",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Lucas calls it \"Grandma's comfy bed\"",
+   "instruction_en": "Go to the bed that Lucas calls Grandma's comfy bed.",
+   "object_id": "bed_90",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bed_90",
+    "position_3d": [
+     -2.78554,
+     1.68749,
+     3.35279
+    ],
+    "semantic_id": 90,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.09853798297931085,
+      0.0,
+      0.9951332905246257
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      2.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      0.8209198603600575,
+      0.0,
+      0.5710434159207369
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.13608072916666666,
+    "label": "bed located near the curtain and rafter. the bed is a double bed with a white duvet and a red blanket.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Grandma's comfy bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_57",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the nightstand; social: Liam calls it \"the guest singles\"",
+   "instruction_en": "Go to the bed located near the nightstand that Liam calls the guest singles.",
+   "object_id": "bed_302",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_302",
+    "position_3d": [
+     5.30035,
+     1.31391,
+     2.75624
+    ],
+    "semantic_id": 302,
+    "label": "the bed that is located near the nightstand and wardrobe. the bed is described as two single beds.",
+    "first_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798424597683,
+      0.0,
+      0.3826826840824048
+     ]
+    },
+    "max_coverage": 0.13869140625,
+    "room_id": "room_7",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 18,
+    "observed_path_pose_indices": [
+     18
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "relation",
+     "evidence_text": "located near the nightstand"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "shared-reference",
+     "evidence_text": "Liam calls it \"the guest singles\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_58",
+   "reason": "The instruction combines perceptual attribute and episodic order cues.",
+   "cue_summary": "perceptual: described as two single beds; episodic: it was the 5th one we noticed",
+   "instruction_en": "Go to the two single beds that were the 5th ones we noticed.",
+   "object_id": "bed_302",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_302",
+    "position_3d": [
+     5.30035,
+     1.31391,
+     2.75624
+    ],
+    "semantic_id": 302,
+    "label": "the bed that is located near the nightstand and wardrobe. the bed is described as two single beds.",
+    "first_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798424597683,
+      0.0,
+      0.3826826840824048
+     ]
+    },
+    "max_coverage": 0.13869140625,
+    "room_id": "room_7",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 18,
+    "observed_path_pose_indices": [
+     18
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "attribute",
+     "evidence_text": "described as two single beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "order",
+     "evidence_text": "it was the 5th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_59",
+   "reason": "The instruction combines perceptual attribute, episodic order, and social shared-reference cues.",
+   "cue_summary": "perceptual: described as two single beds; episodic: it was the 5th one we noticed; social: Liam calls it \"the guest singles\"",
+   "instruction_en": "Go to the two single beds that were the 5th ones we noticed and that Liam calls the guest singles.",
+   "object_id": "bed_302",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_302",
+    "position_3d": [
+     5.30035,
+     1.31391,
+     2.75624
+    ],
+    "semantic_id": 302,
+    "label": "the bed that is located near the nightstand and wardrobe. the bed is described as two single beds.",
+    "first_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798424597683,
+      0.0,
+      0.3826826840824048
+     ]
+    },
+    "max_coverage": 0.13869140625,
+    "room_id": "room_7",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 18,
+    "observed_path_pose_indices": [
+     18
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "order",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "attribute",
+     "evidence_text": "described as two single beds"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "order",
+     "evidence_text": "it was the 5th one we noticed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "shared-reference",
+     "evidence_text": "Liam calls it \"the guest singles\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_60",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the nightstand",
+   "instruction_en": "Go to the bed that is located near the nightstand.",
+   "object_id": "bed_302",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bed_302",
+    "position_3d": [
+     5.30035,
+     1.31391,
+     2.75624
+    ],
+    "semantic_id": 302,
+    "label": "the bed that is located near the nightstand and wardrobe. the bed is described as two single beds.",
+    "first_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.5918188095092773,
+      1.1908085346221924,
+      -0.014978408813476562
+     ],
+     "rotation": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.741819381713867,
+      1.1908085346221924,
+      2.585021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.9238798424597683,
+      0.0,
+      0.3826826840824048
+     ]
+    },
+    "max_coverage": 0.13869140625,
+    "room_id": "room_7",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 18,
+    "observed_path_pose_indices": [
+     18
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_302",
+     "fact_type": "relation",
+     "evidence_text": "located near the nightstand"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_62",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Harper owns the dresser; now Evelyn inherited it",
+   "instruction_en": "Go to the dresser that used to belong to Harper but now is Evelyn's.",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Harper owns the dresser; now Evelyn inherited it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_63",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: the bed is a double bed; social: Lucas calls it \"Grandma's comfy bed\"",
+   "instruction_en": "Go to the double bed that Lucas calls \"Grandma's comfy bed.\"",
+   "object_id": "bed_90",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bed_90",
+    "position_3d": [
+     -2.78554,
+     1.68749,
+     3.35279
+    ],
+    "semantic_id": 90,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.09853798297931085,
+      0.0,
+      0.9951332905246257
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      2.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      0.8209198603600575,
+      0.0,
+      0.5710434159207369
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.13608072916666666,
+    "label": "bed located near the curtain and rafter. the bed is a double bed with a white duvet and a red blanket.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "attribute",
+     "evidence_text": "the bed is a double bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Grandma's comfy bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_64",
+   "reason": "The instruction combines perceptual attribute and episodic frequency cues.",
+   "cue_summary": "perceptual: the bed is a double bed; episodic: we came across it twice",
+   "instruction_en": "Go to the double bed that we came across twice.",
+   "object_id": "bed_90",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bed_90",
+    "position_3d": [
+     -2.78554,
+     1.68749,
+     3.35279
+    ],
+    "semantic_id": 90,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.09853798297931085,
+      0.0,
+      0.9951332905246257
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      2.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      0.8209198603600575,
+      0.0,
+      0.5710434159207369
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.13608072916666666,
+    "label": "bed located near the curtain and rafter. the bed is a double bed with a white duvet and a red blanket.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "attribute",
+     "evidence_text": "the bed is a double bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_65",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: the bed is a double bed; episodic: we came across it twice; social: Lucas calls it \"Grandma's comfy bed\"",
+   "instruction_en": "Go to the double bed that we came across twice and Lucas calls \"Grandma's comfy bed.\"",
+   "object_id": "bed_90",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bed_90",
+    "position_3d": [
+     -2.78554,
+     1.68749,
+     3.35279
+    ],
+    "semantic_id": 90,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.09853798297931085,
+      0.0,
+      0.9951332905246257
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      2.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      0.8209198603600575,
+      0.0,
+      0.5710434159207369
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.13608072916666666,
+    "label": "bed located near the curtain and rafter. the bed is a double bed with a white duvet and a red blanket.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "attribute",
+     "evidence_text": "the bed is a double bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Grandma's comfy bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_66",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: the bed is a double bed",
+   "instruction_en": "Go to the double bed.",
+   "object_id": "bed_90",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bed_90",
+    "position_3d": [
+     -2.78554,
+     1.68749,
+     3.35279
+    ],
+    "semantic_id": 90,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.09853798297931085,
+      0.0,
+      0.9951332905246257
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      2.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      0.8209198603600575,
+      0.0,
+      0.5710434159207369
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.13608072916666666,
+    "label": "bed located near the curtain and rafter. the bed is a double bed with a white duvet and a red blanket.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "attribute",
+     "evidence_text": "the bed is a double bed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_67",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 2nd one we noticed",
+   "instruction_en": "Go to the bed that was the 2nd one we noticed.",
+   "object_id": "bed_90",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bed_90",
+    "position_3d": [
+     -2.78554,
+     1.68749,
+     3.35279
+    ],
+    "semantic_id": 90,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.09853798297931085,
+      0.0,
+      0.9951332905246257
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      2.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      0.8209198603600575,
+      0.0,
+      0.5710434159207369
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.13608072916666666,
+    "label": "bed located near the curtain and rafter. the bed is a double bed with a white duvet and a red blanket.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "order",
+     "evidence_text": "it was the 2nd one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_68",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"Harper's old dresser\"",
+   "instruction_en": "Go to the dresser that Harper calls \"Harper's old dresser.\"",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's old dresser\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_69",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: bed located near the curtain; social: Lucas calls it \"Grandma's comfy bed\"",
+   "instruction_en": "Go to the bed located near the curtain that Lucas calls \"Grandma's comfy bed.\"",
+   "object_id": "bed_90",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bed_90",
+    "position_3d": [
+     -2.78554,
+     1.68749,
+     3.35279
+    ],
+    "semantic_id": 90,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.09853798297931085,
+      0.0,
+      0.9951332905246257
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      2.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      0.8209198603600575,
+      0.0,
+      0.5710434159207369
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.13608072916666666,
+    "label": "bed located near the curtain and rafter. the bed is a double bed with a white duvet and a red blanket.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "relation",
+     "evidence_text": "bed located near the curtain"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Grandma's comfy bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_70",
+   "reason": "The instruction combines perceptual attribute and episodic order cues.",
+   "cue_summary": "perceptual: the bed is a double bed; episodic: it was the 2nd one we noticed",
+   "instruction_en": "Go to the double bed that was the 2nd one we noticed.",
+   "object_id": "bed_90",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bed_90",
+    "position_3d": [
+     -2.78554,
+     1.68749,
+     3.35279
+    ],
+    "semantic_id": 90,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.09853798297931085,
+      0.0,
+      0.9951332905246257
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      2.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      0.8209198603600575,
+      0.0,
+      0.5710434159207369
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.13608072916666666,
+    "label": "bed located near the curtain and rafter. the bed is a double bed with a white duvet and a red blanket.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "attribute",
+     "evidence_text": "the bed is a double bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "order",
+     "evidence_text": "it was the 2nd one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_71",
+   "reason": "The instruction combines perceptual attribute, episodic order, and social shared-reference cues.",
+   "cue_summary": "perceptual: the bed is a double bed; episodic: it was the 2nd one we noticed; social: Lucas calls it \"Grandma's comfy bed\"",
+   "instruction_en": "Go to the double bed that was the 2nd one we noticed and Lucas calls \"Grandma's comfy bed.\"",
+   "object_id": "bed_90",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bed_90",
+    "position_3d": [
+     -2.78554,
+     1.68749,
+     3.35279
+    ],
+    "semantic_id": 90,
+    "first_observed_pose": {
+     "position": [
+      -5.008181095123291,
+      1.1908085346221924,
+      6.285021781921387
+     ],
+     "rotation": [
+      0.0,
+      -0.09853798297931085,
+      0.0,
+      0.9951332905246257
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      0.09181928634643555,
+      1.1908085346221924,
+      2.6850218772888184
+     ],
+     "rotation": [
+      0.0,
+      0.8209198603600575,
+      0.0,
+      0.5710434159207369
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.13608072916666666,
+    "label": "bed located near the curtain and rafter. the bed is a double bed with a white duvet and a red blanket.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 5,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "order",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "attribute",
+     "evidence_text": "the bed is a double bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "order",
+     "evidence_text": "it was the 2nd one we noticed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bed_90",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Grandma's comfy bed\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_72",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: dresser located below the mirror",
+   "instruction_en": "Go to the dresser that is located below the mirror.",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "relation",
+     "evidence_text": "dresser located below the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_73",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the bed",
+   "instruction_en": "Head to the dresser that was seen on the way to the bed.",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the bed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_74",
+   "reason": "The instruction combines perceptual relation and social dynamics cues.",
+   "cue_summary": "perceptual: dresser located below the mirror; social: previously Harper owns the dresser; now Evelyn inherited it",
+   "instruction_en": "Find the dresser below the mirror that was previously owned by Harper and is now inherited by Evelyn.",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "relation",
+     "evidence_text": "dresser located below the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Harper owns the dresser; now Evelyn inherited it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_75",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: dresser located below the mirror; episodic: seen on the way to the bed",
+   "instruction_en": "Go to the dresser below the mirror that you saw on the way to the bed.",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "relation",
+     "evidence_text": "dresser located below the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the bed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_76",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: dresser located below the mirror; episodic: seen on the way to the bed; social: previously Harper owns the dresser; now Evelyn inherited it",
+   "instruction_en": "Navigate to the dresser below the mirror that was seen on the way to the bed and was previously Harper's but is now Evelyn's.",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "relation",
+     "evidence_text": "dresser located below the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Harper owns the dresser; now Evelyn inherited it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_77",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the dresser that we came across twice.",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_78",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: dresser located below the mirror; social: Harper calls it \"Harper's old dresser\"",
+   "instruction_en": "Head to the dresser below the mirror that Harper refers to as 'Harper's old dresser.'",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "relation",
+     "evidence_text": "dresser located below the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"Harper's old dresser\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_79",
+   "reason": "The instruction combines perceptual relation and episodic frequency cues.",
+   "cue_summary": "perceptual: dresser located below the mirror; episodic: we came across it twice",
+   "instruction_en": "Go to the dresser below the mirror that we came across twice.",
+   "object_id": "dresser_96",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "dresser_96",
+    "position_3d": [
+     -3.2383,
+     1.57003,
+     5.85647
+    ],
+    "semantic_id": 96,
+    "label": "dresser located below the mirror in the room.",
+    "first_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.6101675797697318,
+      0.0,
+      0.7922723803073966
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.608180999755859,
+      1.1908085346221924,
+      5.335021495819092
+     ],
+     "rotation": [
+      0.0,
+      -0.610167583372854,
+      0.0,
+      0.7922723775324565
+     ]
+    },
+    "max_coverage": 0.15399739583333333,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 8,
+    "observed_path_pose_indices": [
+     8
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "relation",
+     "evidence_text": "dresser located below the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "dresser_96",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

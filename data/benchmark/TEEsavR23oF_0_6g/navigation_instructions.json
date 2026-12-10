@@ -1,0 +1,7597 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "TEEsavR23oF_0_6g",
+ "scene_id": "TEEsavR23oF",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: balustrade, which is a wooden railing",
+   "instruction_en": "Go to the wooden railing balustrade.",
+   "object_id": "balustrade_194",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_194",
+    "position_3d": [
+     -7.14143,
+     3.62515,
+     -2.58291
+    ],
+    "semantic_id": 194,
+    "label": "balustrade, which is a wooden railing that encloses a staircase. it is located near the couch, on the right side of the table and in front of the curtain.",
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.555901050567627,
+      3.1633780002593994,
+      -1.1007877588272095
+     ],
+     "rotation": [
+      0.0,
+      0.26815416040127565,
+      0.0,
+      0.9633760149907652
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.9970011711120605,
+      3.1633780002593994,
+      -4.372880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.9993644999762176,
+      0.0,
+      0.035645423090276754
+     ]
+    },
+    "max_coverage": 0.06013020833333333,
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     0,
+     3,
+     5
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "attribute",
+     "evidence_text": "balustrade, which is a wooden railing"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_1",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 4th one we noticed",
+   "instruction_en": "Go to the couch that was the 4th one we noticed.",
+   "object_id": "couch_186",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_186",
+    "position_3d": [
+     -6.59397,
+     3.52994,
+     -1.46677
+    ],
+    "semantic_id": 186,
+    "label": "brown leather couch by referencing other objects in the room. start by locating the bag, which is to the right of the couch. then, move towards the right until you reach the blanket, which is below the couch. finally, look for the shirt, which is on the right side of the couch. the couch should be in between the bag, blanket, and shirt.",
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.7180649454551294,
+      0.0,
+      0.6959761016791611
+     ]
+    },
+    "max_coverage": 0.134375,
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_186",
+     "fact_type": "order",
+     "evidence_text": "it was the 4th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Daniel calls it \"Daniel's drying rail\"",
+   "instruction_en": "Go to the balustrade that Daniel calls Daniel's drying rail.",
+   "object_id": "balustrade_287",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "balustrade_287",
+    "position_3d": [
+     -9.26029,
+     2.2998,
+     -3.88326
+    ],
+    "semantic_id": 287,
+    "first_observed_pose": {
+     "position": [
+      -5.6970014572143555,
+      3.1633780002593994,
+      -4.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.7800417537787858,
+      0.0,
+      0.625727466523339
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786251282074,
+      0.0,
+      0.2615917078112825
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786280763816,
+      0.0,
+      0.2615916969335877
+     ]
+    },
+    "max_coverage": 0.04331705729166667,
+    "label": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 66,
+    "observed_path_pose_indices": [
+     66
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Daniel's drying rail\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual attribute and social dynamics cues.",
+   "cue_summary": "perceptual: balustrade, which is a wooden railing; social: previously Elijah uses it the most; now Sophia uses it to play and watch the street",
+   "instruction_en": "Go to the wooden railing balustrade that was mostly used by Elijah before, but now Sophia uses it to play and watch the street.",
+   "object_id": "balustrade_194",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_194",
+    "position_3d": [
+     -7.14143,
+     3.62515,
+     -2.58291
+    ],
+    "semantic_id": 194,
+    "label": "balustrade, which is a wooden railing that encloses a staircase. it is located near the couch, on the right side of the table and in front of the curtain.",
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.555901050567627,
+      3.1633780002593994,
+      -1.1007877588272095
+     ],
+     "rotation": [
+      0.0,
+      0.26815416040127565,
+      0.0,
+      0.9633760149907652
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.9970011711120605,
+      3.1633780002593994,
+      -4.372880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.9993644999762176,
+      0.0,
+      0.035645423090276754
+     ]
+    },
+    "max_coverage": 0.06013020833333333,
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     0,
+     3,
+     5
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "attribute",
+     "evidence_text": "balustrade, which is a wooden railing"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Elijah uses it the most; now Sophia uses it to play and watch the street"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: balustrade, which is a wooden railing; episodic: seen on the way to the couch",
+   "instruction_en": "Go to the wooden railing balustrade that you saw on the way to the couch.",
+   "object_id": "balustrade_194",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_194",
+    "position_3d": [
+     -7.14143,
+     3.62515,
+     -2.58291
+    ],
+    "semantic_id": 194,
+    "label": "balustrade, which is a wooden railing that encloses a staircase. it is located near the couch, on the right side of the table and in front of the curtain.",
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.555901050567627,
+      3.1633780002593994,
+      -1.1007877588272095
+     ],
+     "rotation": [
+      0.0,
+      0.26815416040127565,
+      0.0,
+      0.9633760149907652
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.9970011711120605,
+      3.1633780002593994,
+      -4.372880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.9993644999762176,
+      0.0,
+      0.035645423090276754
+     ]
+    },
+    "max_coverage": 0.06013020833333333,
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     0,
+     3,
+     5
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "attribute",
+     "evidence_text": "balustrade, which is a wooden railing"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social dynamics cues.",
+   "cue_summary": "perceptual: balustrade, which is a wooden railing; episodic: seen on the way to the couch; social: previously Elijah uses it the most; now Sophia uses it to play and watch the street",
+   "instruction_en": "Go to the wooden railing balustrade you saw on the way to the couch, which was mostly used by Elijah before but is now used by Sophia to play and watch the street.",
+   "object_id": "balustrade_194",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_194",
+    "position_3d": [
+     -7.14143,
+     3.62515,
+     -2.58291
+    ],
+    "semantic_id": 194,
+    "label": "balustrade, which is a wooden railing that encloses a staircase. it is located near the couch, on the right side of the table and in front of the curtain.",
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.555901050567627,
+      3.1633780002593994,
+      -1.1007877588272095
+     ],
+     "rotation": [
+      0.0,
+      0.26815416040127565,
+      0.0,
+      0.9633760149907652
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.9970011711120605,
+      3.1633780002593994,
+      -4.372880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.9993644999762176,
+      0.0,
+      0.035645423090276754
+     ]
+    },
+    "max_coverage": 0.06013020833333333,
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     0,
+     3,
+     5
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "attribute",
+     "evidence_text": "balustrade, which is a wooden railing"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Elijah uses it the most; now Sophia uses it to play and watch the street"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_6",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: encloses a staircase",
+   "instruction_en": "Go to the balustrade that encloses a staircase.",
+   "object_id": "balustrade_194",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_194",
+    "position_3d": [
+     -7.14143,
+     3.62515,
+     -2.58291
+    ],
+    "semantic_id": 194,
+    "label": "balustrade, which is a wooden railing that encloses a staircase. it is located near the couch, on the right side of the table and in front of the curtain.",
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.555901050567627,
+      3.1633780002593994,
+      -1.1007877588272095
+     ],
+     "rotation": [
+      0.0,
+      0.26815416040127565,
+      0.0,
+      0.9633760149907652
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.9970011711120605,
+      3.1633780002593994,
+      -4.372880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.9993644999762176,
+      0.0,
+      0.035645423090276754
+     ]
+    },
+    "max_coverage": 0.06013020833333333,
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     0,
+     3,
+     5
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "relation",
+     "evidence_text": "encloses a staircase"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_7",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 6th one we noticed",
+   "instruction_en": "Go to the wardrobe that was the 6th one we noticed.",
+   "object_id": "wardrobe_135",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "wardrobe_135",
+    "position_3d": [
+     -3.0413,
+     3.92635,
+     -2.47722
+    ],
+    "semantic_id": 135,
+    "label": "wooden wardrobe with a mirror on the door. it is located to the right of the couch, below the toy, and above the bicycle.",
+    "first_observed_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9012587947744954,
+      0.0,
+      0.43328118449988595
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9012587947744954,
+      0.0,
+      0.43328118449988595
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -1.212939977645874
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.23503255208333335,
+    "room_id": "room_3",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     4
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_135",
+     "fact_type": "order",
+     "evidence_text": "it was the 6th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Sophia calls it \"Sophia's softie\"",
+   "instruction_en": "Go to the blanket that Sophia calls Sophia's softie.",
+   "object_id": "blanket_189",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "blanket_189",
+    "position_3d": [
+     -6.74151,
+     3.76903,
+     -1.5229
+    ],
+    "semantic_id": 189,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.957758665084839,
+      2.910691976547241,
+      -2.604532241821289
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9959593339735882,
+      0.0,
+      0.08980537328516049
+     ]
+    },
+    "max_coverage": 0.054563802083333335,
+    "label": "blanket that is located below the couch and to the left of the bag.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's softie\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction is grounded in the social dynamics cue.",
+   "cue_summary": "social: previously Elijah uses it the most; now Sophia uses it to play and watch the street",
+   "instruction_en": "Go to the balustrade that was mostly used by Elijah before, but now Sophia uses it to play and watch the street.",
+   "object_id": "balustrade_194",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_194",
+    "position_3d": [
+     -7.14143,
+     3.62515,
+     -2.58291
+    ],
+    "semantic_id": 194,
+    "label": "balustrade, which is a wooden railing that encloses a staircase. it is located near the couch, on the right side of the table and in front of the curtain.",
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.555901050567627,
+      3.1633780002593994,
+      -1.1007877588272095
+     ],
+     "rotation": [
+      0.0,
+      0.26815416040127565,
+      0.0,
+      0.9633760149907652
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.9970011711120605,
+      3.1633780002593994,
+      -4.372880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.9993644999762176,
+      0.0,
+      0.035645423090276754
+     ]
+    },
+    "max_coverage": 0.06013020833333333,
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     0,
+     3,
+     5
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "dynamics"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Elijah uses it the most; now Sophia uses it to play and watch the street"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_11",
+   "reason": "The instruction combines perceptual relation and social dynamics cues.",
+   "cue_summary": "perceptual: encloses a staircase; social: previously Elijah uses it the most; now Sophia uses it to play and watch the street",
+   "instruction_en": "Go to the balustrade that encloses a staircase and was mostly used by Elijah before, but now Sophia uses it to play and watch the street.",
+   "object_id": "balustrade_194",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_194",
+    "position_3d": [
+     -7.14143,
+     3.62515,
+     -2.58291
+    ],
+    "semantic_id": 194,
+    "label": "balustrade, which is a wooden railing that encloses a staircase. it is located near the couch, on the right side of the table and in front of the curtain.",
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.555901050567627,
+      3.1633780002593994,
+      -1.1007877588272095
+     ],
+     "rotation": [
+      0.0,
+      0.26815416040127565,
+      0.0,
+      0.9633760149907652
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.9970011711120605,
+      3.1633780002593994,
+      -4.372880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.9993644999762176,
+      0.0,
+      0.035645423090276754
+     ]
+    },
+    "max_coverage": 0.06013020833333333,
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 5,
+    "observed_path_pose_indices": [
+     0,
+     3,
+     5
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "dynamics"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "relation",
+     "evidence_text": "encloses a staircase"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_194",
+     "fact_type": "dynamics",
+     "evidence_text": "previously Elijah uses it the most; now Sophia uses it to play and watch the street"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_13",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: the balustrade is a wrought iron railing; episodic: seen on the way to the couch; social: Daniel calls it \"Daniel's drying rail\"",
+   "instruction_en": "Go to the wrought iron railing that Daniel calls 'Daniel's drying rail' and that was seen on the way to the couch.",
+   "object_id": "balustrade_287",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "balustrade_287",
+    "position_3d": [
+     -9.26029,
+     2.2998,
+     -3.88326
+    ],
+    "semantic_id": 287,
+    "first_observed_pose": {
+     "position": [
+      -5.6970014572143555,
+      3.1633780002593994,
+      -4.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.7800417537787858,
+      0.0,
+      0.625727466523339
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786251282074,
+      0.0,
+      0.2615917078112825
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786280763816,
+      0.0,
+      0.2615916969335877
+     ]
+    },
+    "max_coverage": 0.04331705729166667,
+    "label": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 66,
+    "observed_path_pose_indices": [
+     66
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "attribute",
+     "evidence_text": "the balustrade is a wrought iron railing"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Daniel's drying rail\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_14",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: the balustrade is a wrought iron railing",
+   "instruction_en": "Go to the wrought iron railing.",
+   "object_id": "balustrade_287",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "balustrade_287",
+    "position_3d": [
+     -9.26029,
+     2.2998,
+     -3.88326
+    ],
+    "semantic_id": 287,
+    "first_observed_pose": {
+     "position": [
+      -5.6970014572143555,
+      3.1633780002593994,
+      -4.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.7800417537787858,
+      0.0,
+      0.625727466523339
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786251282074,
+      0.0,
+      0.2615917078112825
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786280763816,
+      0.0,
+      0.2615916969335877
+     ]
+    },
+    "max_coverage": 0.04331705729166667,
+    "label": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 66,
+    "observed_path_pose_indices": [
+     66
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "attribute",
+     "evidence_text": "the balustrade is a wrought iron railing"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Sophia because Sophia's comfort blanket",
+   "instruction_en": "Go to the blanket that is important to Sophia because it is her comfort blanket.",
+   "object_id": "blanket_189",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "blanket_189",
+    "position_3d": [
+     -6.74151,
+     3.76903,
+     -1.5229
+    ],
+    "semantic_id": 189,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.957758665084839,
+      2.910691976547241,
+      -2.604532241821289
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9959593339735882,
+      0.0,
+      0.08980537328516049
+     ]
+    },
+    "max_coverage": 0.054563802083333335,
+    "label": "blanket that is located below the couch and to the left of the bag.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "significance",
+     "evidence_text": "important to Sophia because Sophia's comfort blanket"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: the balustrade is a wrought iron railing; social: Daniel calls it \"Daniel's drying rail\"",
+   "instruction_en": "Go to the wrought iron railing that Daniel calls 'Daniel's drying rail'.",
+   "object_id": "balustrade_287",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "balustrade_287",
+    "position_3d": [
+     -9.26029,
+     2.2998,
+     -3.88326
+    ],
+    "semantic_id": 287,
+    "first_observed_pose": {
+     "position": [
+      -5.6970014572143555,
+      3.1633780002593994,
+      -4.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.7800417537787858,
+      0.0,
+      0.625727466523339
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786251282074,
+      0.0,
+      0.2615917078112825
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786280763816,
+      0.0,
+      0.2615916969335877
+     ]
+    },
+    "max_coverage": 0.04331705729166667,
+    "label": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 66,
+    "observed_path_pose_indices": [
+     66
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "attribute",
+     "evidence_text": "the balustrade is a wrought iron railing"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Daniel's drying rail\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_18",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: the balustrade is a wrought iron railing; episodic: seen on the way to the couch",
+   "instruction_en": "Go to the wrought iron railing that was seen on the way to the couch.",
+   "object_id": "balustrade_287",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "balustrade_287",
+    "position_3d": [
+     -9.26029,
+     2.2998,
+     -3.88326
+    ],
+    "semantic_id": 287,
+    "first_observed_pose": {
+     "position": [
+      -5.6970014572143555,
+      3.1633780002593994,
+      -4.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.7800417537787858,
+      0.0,
+      0.625727466523339
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786251282074,
+      0.0,
+      0.2615917078112825
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786280763816,
+      0.0,
+      0.2615916969335877
+     ]
+    },
+    "max_coverage": 0.04331705729166667,
+    "label": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 66,
+    "observed_path_pose_indices": [
+     66
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "attribute",
+     "evidence_text": "the balustrade is a wrought iron railing"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_19",
+   "reason": "The instruction combines perceptual attribute, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: the balustrade is a wrought iron railing; episodic: we came across it twice; social: Daniel calls it \"Daniel's drying rail\"",
+   "instruction_en": "Go to the wrought iron balustrade that Daniel calls \"Daniel's drying rail\" and that we saw twice.",
+   "object_id": "balustrade_287",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "balustrade_287",
+    "position_3d": [
+     -9.26029,
+     2.2998,
+     -3.88326
+    ],
+    "semantic_id": 287,
+    "first_observed_pose": {
+     "position": [
+      -5.6970014572143555,
+      3.1633780002593994,
+      -4.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.7800417537787858,
+      0.0,
+      0.625727466523339
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786251282074,
+      0.0,
+      0.2615917078112825
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786280763816,
+      0.0,
+      0.2615916969335877
+     ]
+    },
+    "max_coverage": 0.04331705729166667,
+    "label": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 66,
+    "observed_path_pose_indices": [
+     66
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "attribute",
+     "evidence_text": "the balustrade is a wrought iron railing"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Daniel's drying rail\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_20",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: balustrade near the couch",
+   "instruction_en": "Go to the balustrade near the couch.",
+   "object_id": "balustrade_287",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "balustrade_287",
+    "position_3d": [
+     -9.26029,
+     2.2998,
+     -3.88326
+    ],
+    "semantic_id": 287,
+    "first_observed_pose": {
+     "position": [
+      -5.6970014572143555,
+      3.1633780002593994,
+      -4.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.7800417537787858,
+      0.0,
+      0.625727466523339
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786251282074,
+      0.0,
+      0.2615917078112825
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786280763816,
+      0.0,
+      0.2615916969335877
+     ]
+    },
+    "max_coverage": 0.04331705729166667,
+    "label": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 66,
+    "observed_path_pose_indices": [
+     66
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "relation",
+     "evidence_text": "balustrade near the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_22",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Elijah calls it \"Daniel's black mirror cupboard\"",
+   "instruction_en": "Go to the cabinet that Elijah calls 'Daniel's black mirror cupboard'.",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "shared-reference",
+     "evidence_text": "Elijah calls it \"Daniel's black mirror cupboard\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_23",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: balustrade near the couch; social: Daniel calls it \"Daniel's drying rail\"",
+   "instruction_en": "Go to the balustrade near the couch that Daniel calls 'Daniel's drying rail'.",
+   "object_id": "balustrade_287",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "balustrade_287",
+    "position_3d": [
+     -9.26029,
+     2.2998,
+     -3.88326
+    ],
+    "semantic_id": 287,
+    "first_observed_pose": {
+     "position": [
+      -5.6970014572143555,
+      3.1633780002593994,
+      -4.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.7800417537787858,
+      0.0,
+      0.625727466523339
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786251282074,
+      0.0,
+      0.2615917078112825
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786280763816,
+      0.0,
+      0.2615916969335877
+     ]
+    },
+    "max_coverage": 0.04331705729166667,
+    "label": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 66,
+    "observed_path_pose_indices": [
+     66
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "relation",
+     "evidence_text": "balustrade near the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Daniel's drying rail\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_24",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: blanket that is located below the couch; episodic: seen on the way to the couch",
+   "instruction_en": "Go to the blanket under the couch that you saw while heading to the couch.",
+   "object_id": "blanket_189",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "blanket_189",
+    "position_3d": [
+     -6.74151,
+     3.76903,
+     -1.5229
+    ],
+    "semantic_id": 189,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.957758665084839,
+      2.910691976547241,
+      -2.604532241821289
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9959593339735882,
+      0.0,
+      0.08980537328516049
+     ]
+    },
+    "max_coverage": 0.054563802083333335,
+    "label": "blanket that is located below the couch and to the left of the bag.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "relation",
+     "evidence_text": "blanket that is located below the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_25",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: blanket that is located below the couch; episodic: seen on the way to the couch; social: Sophia calls it \"Sophia's softie\"",
+   "instruction_en": "Find the blanket under the couch that you passed on the way to the couch, which Sophia calls \"Sophia's softie.\"",
+   "object_id": "blanket_189",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "blanket_189",
+    "position_3d": [
+     -6.74151,
+     3.76903,
+     -1.5229
+    ],
+    "semantic_id": 189,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.957758665084839,
+      2.910691976547241,
+      -2.604532241821289
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9959593339735882,
+      0.0,
+      0.08980537328516049
+     ]
+    },
+    "max_coverage": 0.054563802083333335,
+    "label": "blanket that is located below the couch and to the left of the bag.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "relation",
+     "evidence_text": "blanket that is located below the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's softie\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: blanket that is located below the couch",
+   "instruction_en": "Go to the blanket that is under the couch.",
+   "object_id": "blanket_189",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "blanket_189",
+    "position_3d": [
+     -6.74151,
+     3.76903,
+     -1.5229
+    ],
+    "semantic_id": 189,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.957758665084839,
+      2.910691976547241,
+      -2.604532241821289
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9959593339735882,
+      0.0,
+      0.08980537328516049
+     ]
+    },
+    "max_coverage": 0.054563802083333335,
+    "label": "blanket that is located below the couch and to the left of the bag.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "relation",
+     "evidence_text": "blanket that is located below the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Head to the balustrade that we encountered twice.",
+   "object_id": "balustrade_287",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "balustrade_287",
+    "position_3d": [
+     -9.26029,
+     2.2998,
+     -3.88326
+    ],
+    "semantic_id": 287,
+    "first_observed_pose": {
+     "position": [
+      -5.6970014572143555,
+      3.1633780002593994,
+      -4.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.7800417537787858,
+      0.0,
+      0.625727466523339
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786251282074,
+      0.0,
+      0.2615917078112825
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.464725017547607,
+      2.910691976547241,
+      -5.5117716789245605
+     ],
+     "rotation": [
+      0.0,
+      0.9651786280763816,
+      0.0,
+      0.2615916969335877
+     ]
+    },
+    "max_coverage": 0.04331705729166667,
+    "label": "balustrade near the couch, lamp, and picture. the balustrade is a wrought iron railing.",
+    "room_id": "room_4",
+    "first_waypoint_idx": 66,
+    "last_waypoint_idx": 66,
+    "observed_path_pose_indices": [
+     66
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_287",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_28",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Daniel calls it \"Daniel's knitting couch\"",
+   "instruction_en": "Go to the couch that Daniel calls \"Daniel's knitting couch.\"",
+   "object_id": "couch_132",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_132",
+    "position_3d": [
+     -4.51569,
+     3.55406,
+     -3.42574
+    ],
+    "semantic_id": 132,
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.797001361846924,
+      3.1633780002593994,
+      -1.5228999853134155
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.39705078125,
+    "label": "brown leather couch in the room. it is located near a bicycle and a plush toy.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     5,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Daniel's knitting couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_29",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: blanket that is located below the couch; social: Sophia calls it \"Sophia's softie\"",
+   "instruction_en": "Find the blanket under the couch that Sophia refers to as \"Sophia's softie.\"",
+   "object_id": "blanket_189",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "blanket_189",
+    "position_3d": [
+     -6.74151,
+     3.76903,
+     -1.5229
+    ],
+    "semantic_id": 189,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.957758665084839,
+      2.910691976547241,
+      -2.604532241821289
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9959593339735882,
+      0.0,
+      0.08980537328516049
+     ]
+    },
+    "max_coverage": 0.054563802083333335,
+    "label": "blanket that is located below the couch and to the left of the bag.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "relation",
+     "evidence_text": "blanket that is located below the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's softie\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_31",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: blanket that is located below the couch; episodic: seen on the way to the couch; social: important to Sophia because Sophia's comfort blanket",
+   "instruction_en": "Find the blanket under the couch that you saw on the way to the couch and is important to Sophia as her comfort blanket.",
+   "object_id": "blanket_189",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "blanket_189",
+    "position_3d": [
+     -6.74151,
+     3.76903,
+     -1.5229
+    ],
+    "semantic_id": 189,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.957758665084839,
+      2.910691976547241,
+      -2.604532241821289
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9959593339735882,
+      0.0,
+      0.08980537328516049
+     ]
+    },
+    "max_coverage": 0.054563802083333335,
+    "label": "blanket that is located below the couch and to the left of the bag.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "relation",
+     "evidence_text": "blanket that is located below the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "significance",
+     "evidence_text": "important to Sophia because Sophia's comfort blanket"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_32",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: cabinet with a black mirror on it",
+   "instruction_en": "Go to the cabinet with a black mirror on it.",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "relation",
+     "evidence_text": "cabinet with a black mirror on it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_33",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the couch",
+   "instruction_en": "Go to the blanket you saw while heading to the couch.",
+   "object_id": "blanket_189",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "blanket_189",
+    "position_3d": [
+     -6.74151,
+     3.76903,
+     -1.5229
+    ],
+    "semantic_id": 189,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.957758665084839,
+      2.910691976547241,
+      -2.604532241821289
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9959593339735882,
+      0.0,
+      0.08980537328516049
+     ]
+    },
+    "max_coverage": 0.054563802083333335,
+    "label": "blanket that is located below the couch and to the left of the bag.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "blanket_189",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_34",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Nora because favorite spot for Nora's crafts",
+   "instruction_en": "Go to the couch that is Nora's favorite spot for crafts.",
+   "object_id": "couch_132",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_132",
+    "position_3d": [
+     -4.51569,
+     3.55406,
+     -3.42574
+    ],
+    "semantic_id": 132,
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.797001361846924,
+      3.1633780002593994,
+      -1.5228999853134155
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.39705078125,
+    "label": "brown leather couch in the room. it is located near a bicycle and a plush toy.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     5,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "significance",
+     "evidence_text": "important to Nora because favorite spot for Nora's crafts"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: cabinet with a black mirror on it; social: Elijah calls it \"Daniel's black mirror cupboard\"",
+   "instruction_en": "Find the cabinet with a black mirror on it that Elijah calls \"Daniel's black mirror cupboard.\"",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "relation",
+     "evidence_text": "cabinet with a black mirror on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "shared-reference",
+     "evidence_text": "Elijah calls it \"Daniel's black mirror cupboard\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_36",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: cabinet with a black mirror on it; episodic: seen on the way to the couch",
+   "instruction_en": "Go to the cabinet with a black mirror on it that was passed on the way to the couch.",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "relation",
+     "evidence_text": "cabinet with a black mirror on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_37",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: cabinet with a black mirror on it; episodic: seen on the way to the couch; social: Elijah calls it \"Daniel's black mirror cupboard\"",
+   "instruction_en": "Go to the cabinet with a black mirror on it that was seen on the way to the couch and is called \"Daniel's black mirror cupboard\" by Elijah.",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "relation",
+     "evidence_text": "cabinet with a black mirror on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "shared-reference",
+     "evidence_text": "Elijah calls it \"Daniel's black mirror cupboard\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_40",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Sophia calls it \"Sophia's bear table\"",
+   "instruction_en": "Go to the nightstand that Sophia calls \"Sophia's bear table.\"",
+   "object_id": "nightstand_22",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "nightstand_22",
+    "position_3d": [
+     -1.27152,
+     3.53914,
+     -8.49409
+    ],
+    "semantic_id": 22,
+    "label": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+    "first_observed_pose": {
+     "position": [
+      -2.097001075744629,
+      3.1633780002593994,
+      -5.672880172729492
+     ],
+     "rotation": [
+      0.0,
+      -0.3826828816900396,
+      0.0,
+      0.9238797606081688
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.8970012664794922,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.07536708876953646,
+      0.0,
+      0.9971558563887618
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.1470012664794922,
+      3.1633780002593994,
+      -6.572880268096924
+     ],
+     "rotation": [
+      0.0,
+      0.2941713997256492,
+      0.0,
+      0.9557526811803629
+     ]
+    },
+    "max_coverage": 0.07851236979166666,
+    "room_id": "room_1",
+    "first_waypoint_idx": 19,
+    "last_waypoint_idx": 20,
+    "observed_path_pose_indices": [
+     19,
+     20
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's bear table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: brown leather couch; social: Daniel calls it \"Daniel's knitting couch\"",
+   "instruction_en": "Go to the brown leather couch that Daniel calls \"Daniel's knitting couch.\"",
+   "object_id": "couch_132",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_132",
+    "position_3d": [
+     -4.51569,
+     3.55406,
+     -3.42574
+    ],
+    "semantic_id": 132,
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.797001361846924,
+      3.1633780002593994,
+      -1.5228999853134155
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.39705078125,
+    "label": "brown leather couch in the room. it is located near a bicycle and a plush toy.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     5,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Daniel's knitting couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_42",
+   "reason": "The instruction combines perceptual relation and episodic frequency cues.",
+   "cue_summary": "perceptual: cabinet with a black mirror on it; episodic: we only came across it once",
+   "instruction_en": "Go to the cabinet with a black mirror on it that we only came across once.",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "relation",
+     "evidence_text": "cabinet with a black mirror on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_43",
+   "reason": "The instruction combines perceptual relation, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: cabinet with a black mirror on it; episodic: we only came across it once; social: Elijah calls it \"Daniel's black mirror cupboard\"",
+   "instruction_en": "Go to the cabinet with a black mirror on it that we only came across once and that Elijah calls \"Daniel's black mirror cupboard.\"",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "relation",
+     "evidence_text": "cabinet with a black mirror on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "shared-reference",
+     "evidence_text": "Elijah calls it \"Daniel's black mirror cupboard\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_44",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near a bicycle",
+   "instruction_en": "Go to the couch located near a bicycle.",
+   "object_id": "couch_132",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_132",
+    "position_3d": [
+     -4.51569,
+     3.55406,
+     -3.42574
+    ],
+    "semantic_id": 132,
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.797001361846924,
+      3.1633780002593994,
+      -1.5228999853134155
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.39705078125,
+    "label": "brown leather couch in the room. it is located near a bicycle and a plush toy.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     5,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "relation",
+     "evidence_text": "located near a bicycle"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_45",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the couch",
+   "instruction_en": "Go to the cabinet that was seen on the way to the couch.",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_46",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Nora calls it \"Nora's fluffy towel\"",
+   "instruction_en": "Go to the towel that Nora calls \"Nora's fluffy towel.\"",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Nora's fluffy towel\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_47",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: brown leather couch; social: important to Nora because favorite spot for Nora's crafts",
+   "instruction_en": "Go to the brown leather couch that is important to Nora because it's her favorite spot for crafts.",
+   "object_id": "couch_132",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_132",
+    "position_3d": [
+     -4.51569,
+     3.55406,
+     -3.42574
+    ],
+    "semantic_id": 132,
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.797001361846924,
+      3.1633780002593994,
+      -1.5228999853134155
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.39705078125,
+    "label": "brown leather couch in the room. it is located near a bicycle and a plush toy.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     5,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "significance",
+     "evidence_text": "important to Nora because favorite spot for Nora's crafts"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_48",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: cabinet with a black mirror on it; episodic: it was the 9th one we noticed",
+   "instruction_en": "Go to the cabinet that has a black mirror on it and was the 9th one we noticed.",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "relation",
+     "evidence_text": "cabinet with a black mirror on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "order",
+     "evidence_text": "it was the 9th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_49",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: brown leather couch; episodic: seen on the way to the wardrobe; social: Daniel calls it \"Daniel's knitting couch\"",
+   "instruction_en": "Go to the brown leather couch that Daniel calls \"Daniel's knitting couch\" and was seen on the way to the wardrobe.",
+   "object_id": "couch_132",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_132",
+    "position_3d": [
+     -4.51569,
+     3.55406,
+     -3.42574
+    ],
+    "semantic_id": 132,
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.797001361846924,
+      3.1633780002593994,
+      -1.5228999853134155
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.39705078125,
+    "label": "brown leather couch in the room. it is located near a bicycle and a plush toy.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     5,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the wardrobe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Daniel's knitting couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we only came across it once",
+   "instruction_en": "Go to the cabinet that we only came across once.",
+   "object_id": "cabinet_44",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_44",
+    "position_3d": [
+     -4.32408,
+     3.56418,
+     -8.3895
+    ],
+    "semantic_id": 44,
+    "label": "cabinet with a black mirror on it. the cabinet is located to the right of the towel.",
+    "first_observed_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      0.3826845337134694,
+      0.0,
+      0.9238790763170819
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.047000885009766,
+      3.1633780002593994,
+      -6.922880172729492
+     ],
+     "rotation": [
+      0.0,
+      0.3361865503515374,
+      0.0,
+      0.9417954148129695
+     ]
+    },
+    "max_coverage": 0.224140625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     41,
+     42,
+     43,
+     46,
+     47,
+     48
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_44",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_52",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Sophia because Sophia's favorite for bath time",
+   "instruction_en": "Go to the towel that's Sophia's favorite for bath time.",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "significance",
+     "evidence_text": "important to Sophia because Sophia's favorite for bath time"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_53",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located near a bicycle; social: Daniel calls it \"Daniel's knitting couch\"",
+   "instruction_en": "Go to the couch located near a bicycle that Daniel calls \"Daniel's knitting couch\".",
+   "object_id": "couch_132",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "couch_132",
+    "position_3d": [
+     -4.51569,
+     3.55406,
+     -3.42574
+    ],
+    "semantic_id": 132,
+    "first_observed_pose": {
+     "position": [
+      -5.590580940246582,
+      3.1633780002593994,
+      -1.0119556188583374
+     ],
+     "rotation": [
+      0.0,
+      0.07257160452491106,
+      0.0,
+      0.9973632047637812
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.797001361846924,
+      3.1633780002593994,
+      -1.5228999853134155
+     ],
+     "rotation": [
+      0.0,
+      0.8680219750420802,
+      0.0,
+      0.496525780643912
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.39705078125,
+    "label": "brown leather couch in the room. it is located near a bicycle and a plush toy.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 0,
+    "last_waypoint_idx": 6,
+    "observed_path_pose_indices": [
+     0,
+     5,
+     6
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "relation",
+     "evidence_text": "located near a bicycle"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_132",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Daniel's knitting couch\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_55",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: nightstand with a teddy bear on it; episodic: seen on the way to the couch; social: Sophia calls it \"Sophia's bear table\"",
+   "instruction_en": "Go to the nightstand with a teddy bear on it that was seen on the way to the couch and is called \"Sophia's bear table\" by Sophia.",
+   "object_id": "nightstand_22",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "nightstand_22",
+    "position_3d": [
+     -1.27152,
+     3.53914,
+     -8.49409
+    ],
+    "semantic_id": 22,
+    "label": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+    "first_observed_pose": {
+     "position": [
+      -2.097001075744629,
+      3.1633780002593994,
+      -5.672880172729492
+     ],
+     "rotation": [
+      0.0,
+      -0.3826828816900396,
+      0.0,
+      0.9238797606081688
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.8970012664794922,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.07536708876953646,
+      0.0,
+      0.9971558563887618
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.1470012664794922,
+      3.1633780002593994,
+      -6.572880268096924
+     ],
+     "rotation": [
+      0.0,
+      0.2941713997256492,
+      0.0,
+      0.9557526811803629
+     ]
+    },
+    "max_coverage": 0.07851236979166666,
+    "room_id": "room_1",
+    "first_waypoint_idx": 19,
+    "last_waypoint_idx": 20,
+    "observed_path_pose_indices": [
+     19,
+     20
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "relation",
+     "evidence_text": "nightstand with a teddy bear on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's bear table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_56",
+   "reason": "This instruction uses the perceptual relation that the bag is to the right of the couch, so the couch is to the left of the bag, as stated in the cue_fact.",
+   "cue_summary": "perceptual: the bag, which is to the right of the couch",
+   "instruction_en": "Go to the couch to the left of the bag.",
+   "object_id": "couch_186",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_186",
+    "position_3d": [
+     -6.59397,
+     3.52994,
+     -1.46677
+    ],
+    "semantic_id": 186,
+    "label": "brown leather couch by referencing other objects in the room. start by locating the bag, which is to the right of the couch. then, move towards the right until you reach the blanket, which is below the couch. finally, look for the shirt, which is on the right side of the couch. the couch should be in between the bag, blanket, and shirt.",
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.7180649454551294,
+      0.0,
+      0.6959761016791611
+     ]
+    },
+    "max_coverage": 0.134375,
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_186",
+     "fact_type": "relation",
+     "evidence_text": "the bag, which is to the right of the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_58",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"Daniel's TV wardrobe\"",
+   "instruction_en": "Go to the wardrobe that Amelia calls \"Daniel's TV wardrobe\".",
+   "object_id": "wardrobe_11",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "wardrobe_11",
+    "position_3d": [
+     -0.21129,
+     3.59345,
+     -5.02502
+    ],
+    "semantic_id": 11,
+    "first_observed_pose": {
+     "position": [
+      -2.647001266479492,
+      3.1633780002593994,
+      -5.322880268096924
+     ],
+     "rotation": [
+      0.0,
+      -0.4812092811072415,
+      0.0,
+      0.8766057424955942
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.9470014572143555,
+      3.1633780002593994,
+      -6.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.9992633446666493,
+      0.0,
+      0.038376659646473736
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.9470014572143555,
+      3.1633780002593994,
+      -5.5228800773620605
+     ],
+     "rotation": [
+      0.0,
+      -0.6943733452707589,
+      0.0,
+      0.7196149368776996
+     ]
+    },
+    "max_coverage": 0.16240559895833334,
+    "label": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     18,
+     21,
+     27,
+     28,
+     29
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Daniel's TV wardrobe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_59",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: nightstand with a teddy bear on it; social: Sophia calls it \"Sophia's bear table\"",
+   "instruction_en": "Go to the nightstand with a teddy bear on it that Sophia calls \"Sophia's bear table\".",
+   "object_id": "nightstand_22",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "nightstand_22",
+    "position_3d": [
+     -1.27152,
+     3.53914,
+     -8.49409
+    ],
+    "semantic_id": 22,
+    "label": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+    "first_observed_pose": {
+     "position": [
+      -2.097001075744629,
+      3.1633780002593994,
+      -5.672880172729492
+     ],
+     "rotation": [
+      0.0,
+      -0.3826828816900396,
+      0.0,
+      0.9238797606081688
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.8970012664794922,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.07536708876953646,
+      0.0,
+      0.9971558563887618
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.1470012664794922,
+      3.1633780002593994,
+      -6.572880268096924
+     ],
+     "rotation": [
+      0.0,
+      0.2941713997256492,
+      0.0,
+      0.9557526811803629
+     ]
+    },
+    "max_coverage": 0.07851236979166666,
+    "room_id": "room_1",
+    "first_waypoint_idx": 19,
+    "last_waypoint_idx": 20,
+    "observed_path_pose_indices": [
+     19,
+     20
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "relation",
+     "evidence_text": "nightstand with a teddy bear on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's bear table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_62",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: nightstand with a teddy bear on it",
+   "instruction_en": "Go to the nightstand with a teddy bear on it.",
+   "object_id": "nightstand_22",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "nightstand_22",
+    "position_3d": [
+     -1.27152,
+     3.53914,
+     -8.49409
+    ],
+    "semantic_id": 22,
+    "label": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+    "first_observed_pose": {
+     "position": [
+      -2.097001075744629,
+      3.1633780002593994,
+      -5.672880172729492
+     ],
+     "rotation": [
+      0.0,
+      -0.3826828816900396,
+      0.0,
+      0.9238797606081688
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.8970012664794922,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.07536708876953646,
+      0.0,
+      0.9971558563887618
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.1470012664794922,
+      3.1633780002593994,
+      -6.572880268096924
+     ],
+     "rotation": [
+      0.0,
+      0.2941713997256492,
+      0.0,
+      0.9557526811803629
+     ]
+    },
+    "max_coverage": 0.07851236979166666,
+    "room_id": "room_1",
+    "first_waypoint_idx": 19,
+    "last_waypoint_idx": 20,
+    "observed_path_pose_indices": [
+     19,
+     20
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "relation",
+     "evidence_text": "nightstand with a teddy bear on it"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_64",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Daniel calls it \"Grandpa's coat closet\"",
+   "instruction_en": "Go to the wardrobe that Daniel calls 'Grandpa's coat closet'.",
+   "object_id": "wardrobe_137",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "wardrobe_137",
+    "position_3d": [
+     -2.99139,
+     4.02401,
+     -1.21294
+    ],
+    "semantic_id": 137,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994262488514,
+      0.0,
+      0.7025854087314265
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994303101969,
+      0.0,
+      0.7025854046179748
+     ]
+    },
+    "max_coverage": 0.07102864583333333,
+    "label": "wardrobe located next to the couch, on the left side of the room.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Grandpa's coat closet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_65",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: white towel; social: Nora calls it \"Nora's fluffy towel\"",
+   "instruction_en": "Go to the white towel that Nora calls 'Nora's fluffy towel'.",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "attribute",
+     "evidence_text": "white towel"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Nora's fluffy towel\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_67",
+   "reason": "The instruction combines perceptual relation, episodic order, and social shared-reference cues.",
+   "cue_summary": "perceptual: nightstand with a teddy bear on it; episodic: it was the 8th one we noticed; social: Sophia calls it \"Sophia's bear table\"",
+   "instruction_en": "Go to the nightstand with a teddy bear on it that was the 8th one we noticed and that Sophia calls 'Sophia's bear table'.",
+   "object_id": "nightstand_22",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "nightstand_22",
+    "position_3d": [
+     -1.27152,
+     3.53914,
+     -8.49409
+    ],
+    "semantic_id": 22,
+    "label": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+    "first_observed_pose": {
+     "position": [
+      -2.097001075744629,
+      3.1633780002593994,
+      -5.672880172729492
+     ],
+     "rotation": [
+      0.0,
+      -0.3826828816900396,
+      0.0,
+      0.9238797606081688
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.8970012664794922,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.07536708876953646,
+      0.0,
+      0.9971558563887618
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.1470012664794922,
+      3.1633780002593994,
+      -6.572880268096924
+     ],
+     "rotation": [
+      0.0,
+      0.2941713997256492,
+      0.0,
+      0.9557526811803629
+     ]
+    },
+    "max_coverage": 0.07851236979166666,
+    "room_id": "room_1",
+    "first_waypoint_idx": 19,
+    "last_waypoint_idx": 20,
+    "observed_path_pose_indices": [
+     19,
+     20
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "order",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "relation",
+     "evidence_text": "nightstand with a teddy bear on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "order",
+     "evidence_text": "it was the 8th one we noticed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's bear table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_68",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: white towel",
+   "instruction_en": "Go to the white towel.",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "attribute",
+     "evidence_text": "white towel"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_70",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Elijah because keeps Elijah's walking stick and umbrella",
+   "instruction_en": "Go to the wardrobe that is important to Elijah because it keeps Elijah's walking stick and umbrella.",
+   "object_id": "wardrobe_137",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "wardrobe_137",
+    "position_3d": [
+     -2.99139,
+     4.02401,
+     -1.21294
+    ],
+    "semantic_id": 137,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994262488514,
+      0.0,
+      0.7025854087314265
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994303101969,
+      0.0,
+      0.7025854046179748
+     ]
+    },
+    "max_coverage": 0.07102864583333333,
+    "label": "wardrobe located next to the couch, on the left side of the room.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "significance",
+     "evidence_text": "important to Elijah because keeps Elijah's walking stick and umbrella"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_71",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: white towel; social: important to Sophia because Sophia's favorite for bath time",
+   "instruction_en": "Go to the white towel that is important to Sophia because it's her favorite for bath time.",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "attribute",
+     "evidence_text": "white towel"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "significance",
+     "evidence_text": "important to Sophia because Sophia's favorite for bath time"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_72",
+   "reason": "The instruction combines perceptual attribute and episodic order cues.",
+   "cue_summary": "perceptual: brown leather couch; episodic: it was the 4th one we noticed",
+   "instruction_en": "Go to the brown leather couch that was the 4th one we noticed.",
+   "object_id": "couch_186",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_186",
+    "position_3d": [
+     -6.59397,
+     3.52994,
+     -1.46677
+    ],
+    "semantic_id": 186,
+    "label": "brown leather couch by referencing other objects in the room. start by locating the bag, which is to the right of the couch. then, move towards the right until you reach the blanket, which is below the couch. finally, look for the shirt, which is on the right side of the couch. the couch should be in between the bag, blanket, and shirt.",
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.7180649454551294,
+      0.0,
+      0.6959761016791611
+     ]
+    },
+    "max_coverage": 0.134375,
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_186",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_186",
+     "fact_type": "order",
+     "evidence_text": "it was the 4th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_73",
+   "reason": "The instruction combines perceptual relation, episodic relative-order, and social shared-reference cues.",
+   "cue_summary": "perceptual: nightstand with a teddy bear on it; episodic: we noticed it earlier or later than the couch; social: Sophia calls it \"Sophia's bear table\"",
+   "instruction_en": "Go to the nightstand with a teddy bear on it that Sophia calls \"Sophia's bear table\" and that we noticed at a different time than the couch.",
+   "object_id": "nightstand_22",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "nightstand_22",
+    "position_3d": [
+     -1.27152,
+     3.53914,
+     -8.49409
+    ],
+    "semantic_id": 22,
+    "label": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+    "first_observed_pose": {
+     "position": [
+      -2.097001075744629,
+      3.1633780002593994,
+      -5.672880172729492
+     ],
+     "rotation": [
+      0.0,
+      -0.3826828816900396,
+      0.0,
+      0.9238797606081688
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.8970012664794922,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.07536708876953646,
+      0.0,
+      0.9971558563887618
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.1470012664794922,
+      3.1633780002593994,
+      -6.572880268096924
+     ],
+     "rotation": [
+      0.0,
+      0.2941713997256492,
+      0.0,
+      0.9557526811803629
+     ]
+    },
+    "max_coverage": 0.07851236979166666,
+    "room_id": "room_1",
+    "first_waypoint_idx": 19,
+    "last_waypoint_idx": 20,
+    "observed_path_pose_indices": [
+     19,
+     20
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "relative-order",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "relation",
+     "evidence_text": "nightstand with a teddy bear on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "relative-order",
+     "evidence_text": "we noticed it earlier or later than the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sophia calls it \"Sophia's bear table\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_74",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located inside the cabinet",
+   "instruction_en": "Go to the towel located inside the cabinet.",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "relation",
+     "evidence_text": "located inside the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_75",
+   "reason": "The instruction directly expresses the episodic relative-order cue, matching the provided cue_fact.",
+   "cue_summary": "episodic: we noticed it earlier or later than the couch",
+   "instruction_en": "Go to the couch that we noticed earlier or later than the couch.",
+   "object_id": "couch_186",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_186",
+    "position_3d": [
+     -6.59397,
+     3.52994,
+     -1.46677
+    ],
+    "semantic_id": 186,
+    "label": "brown leather couch by referencing other objects in the room. start by locating the bag, which is to the right of the couch. then, move towards the right until you reach the blanket, which is below the couch. finally, look for the shirt, which is on the right side of the couch. the couch should be in between the bag, blanket, and shirt.",
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.7180649454551294,
+      0.0,
+      0.6959761016791611
+     ]
+    },
+    "max_coverage": 0.134375,
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "relative-order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_186",
+     "fact_type": "relative-order",
+     "evidence_text": "we noticed it earlier or later than the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_76",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located inside the cabinet; social: Nora calls it \"Nora's fluffy towel\"",
+   "instruction_en": "Go to the towel located inside the cabinet that Nora calls \"Nora's fluffy towel.\"",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "relation",
+     "evidence_text": "located inside the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Nora's fluffy towel\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_77",
+   "reason": "This instruction combines the perceptual attribute (brown leather) and the episodic relative-order cue, as specified in the cue_facts.",
+   "cue_summary": "perceptual: brown leather couch; episodic: we noticed it earlier or later than the couch",
+   "instruction_en": "Go to the brown leather couch that we noticed earlier or later than the couch.",
+   "object_id": "couch_186",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "couch_186",
+    "position_3d": [
+     -6.59397,
+     3.52994,
+     -1.46677
+    ],
+    "semantic_id": 186,
+    "label": "brown leather couch by referencing other objects in the room. start by locating the bag, which is to the right of the couch. then, move towards the right until you reach the blanket, which is below the couch. finally, look for the shirt, which is on the right side of the couch. the couch should be in between the bag, blanket, and shirt.",
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.491485118865967,
+      3.1633780002593994,
+      -2.6511776447296143
+     ],
+     "rotation": [
+      0.0,
+      0.7180649454551294,
+      0.0,
+      0.6959761016791611
+     ]
+    },
+    "max_coverage": 0.134375,
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 3,
+    "observed_path_pose_indices": [
+     3
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "relative-order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_186",
+     "fact_type": "attribute",
+     "evidence_text": "brown leather couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "couch_186",
+     "fact_type": "relative-order",
+     "evidence_text": "we noticed it earlier or later than the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_78",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: white towel; episodic: seen on the way to the couch; social: Nora calls it \"Nora's fluffy towel\"",
+   "instruction_en": "Go to the white towel that Nora calls \"Nora's fluffy towel,\" which was seen on the way to the couch.",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "attribute",
+     "evidence_text": "white towel"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "shared-reference",
+     "evidence_text": "Nora calls it \"Nora's fluffy towel\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_79",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: wardrobe that contains a tv",
+   "instruction_en": "Go to the wardrobe that contains a TV.",
+   "object_id": "wardrobe_11",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "wardrobe_11",
+    "position_3d": [
+     -0.21129,
+     3.59345,
+     -5.02502
+    ],
+    "semantic_id": 11,
+    "first_observed_pose": {
+     "position": [
+      -2.647001266479492,
+      3.1633780002593994,
+      -5.322880268096924
+     ],
+     "rotation": [
+      0.0,
+      -0.4812092811072415,
+      0.0,
+      0.8766057424955942
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.9470014572143555,
+      3.1633780002593994,
+      -6.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.9992633446666493,
+      0.0,
+      0.038376659646473736
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.9470014572143555,
+      3.1633780002593994,
+      -5.5228800773620605
+     ],
+     "rotation": [
+      0.0,
+      -0.6943733452707589,
+      0.0,
+      0.7196149368776996
+     ]
+    },
+    "max_coverage": 0.16240559895833334,
+    "label": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     18,
+     21,
+     27,
+     28,
+     29
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "relation",
+     "evidence_text": "wardrobe that contains a tv"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_80",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the couch",
+   "instruction_en": "Go to the nightstand seen on the way to the couch.",
+   "object_id": "nightstand_22",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "nightstand_22",
+    "position_3d": [
+     -1.27152,
+     3.53914,
+     -8.49409
+    ],
+    "semantic_id": 22,
+    "label": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+    "first_observed_pose": {
+     "position": [
+      -2.097001075744629,
+      3.1633780002593994,
+      -5.672880172729492
+     ],
+     "rotation": [
+      0.0,
+      -0.3826828816900396,
+      0.0,
+      0.9238797606081688
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.8970012664794922,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.07536708876953646,
+      0.0,
+      0.9971558563887618
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.1470012664794922,
+      3.1633780002593994,
+      -6.572880268096924
+     ],
+     "rotation": [
+      0.0,
+      0.2941713997256492,
+      0.0,
+      0.9557526811803629
+     ]
+    },
+    "max_coverage": 0.07851236979166666,
+    "room_id": "room_1",
+    "first_waypoint_idx": 19,
+    "last_waypoint_idx": 20,
+    "observed_path_pose_indices": [
+     19,
+     20
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_81",
+   "reason": "The instruction combines perceptual relation and social significance cues.",
+   "cue_summary": "perceptual: located inside the cabinet; social: important to Sophia because Sophia's favorite for bath time",
+   "instruction_en": "Go to the towel located inside the cabinet that is Sophia's favorite for bath time.",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "relation",
+     "evidence_text": "located inside the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "significance",
+     "evidence_text": "important to Sophia because Sophia's favorite for bath time"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_82",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: nightstand with a teddy bear on it; episodic: seen on the way to the couch",
+   "instruction_en": "Go to the nightstand with a teddy bear on it that was seen on the way to the couch.",
+   "object_id": "nightstand_22",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "nightstand_22",
+    "position_3d": [
+     -1.27152,
+     3.53914,
+     -8.49409
+    ],
+    "semantic_id": 22,
+    "label": "nightstand with a teddy bear on it. the nightstand is located to the right of the table lamp and below the bed. the pillow is on the left side of the nightstand, and the plush toy is on the right side of the nightstand.",
+    "first_observed_pose": {
+     "position": [
+      -2.097001075744629,
+      3.1633780002593994,
+      -5.672880172729492
+     ],
+     "rotation": [
+      0.0,
+      -0.3826828816900396,
+      0.0,
+      0.9238797606081688
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.8970012664794922,
+      3.1633780002593994,
+      -5.872880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.07536708876953646,
+      0.0,
+      0.9971558563887618
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.1470012664794922,
+      3.1633780002593994,
+      -6.572880268096924
+     ],
+     "rotation": [
+      0.0,
+      0.2941713997256492,
+      0.0,
+      0.9557526811803629
+     ]
+    },
+    "max_coverage": 0.07851236979166666,
+    "room_id": "room_1",
+    "first_waypoint_idx": 19,
+    "last_waypoint_idx": 20,
+    "observed_path_pose_indices": [
+     19,
+     20
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "relation",
+     "evidence_text": "nightstand with a teddy bear on it"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "nightstand_22",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_83",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: white towel; episodic: seen on the way to the couch; social: important to Sophia because Sophia's favorite for bath time",
+   "instruction_en": "Go to the white towel that is Sophia's favorite for bath time and was seen on the way to the couch.",
+   "object_id": "towel_42",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "towel_42",
+    "position_3d": [
+     -3.53551,
+     3.8552,
+     -7.8586
+    ],
+    "semantic_id": 42,
+    "first_observed_pose": {
+     "position": [
+      -5.967047214508057,
+      3.1633780002593994,
+      -7.717263698577881
+     ],
+     "rotation": [
+      0.0,
+      -0.8132488112098206,
+      0.0,
+      0.5819161203006957
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550879677221,
+      0.0,
+      0.7905828522299503
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.097001552581787,
+      3.1633780002593994,
+      -7.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.6123550755741769,
+      0.0,
+      0.7905828618295139
+     ]
+    },
+    "max_coverage": 0.035927734375,
+    "label": "white towel located inside the cabinet.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 46,
+    "last_waypoint_idx": 48,
+    "observed_path_pose_indices": [
+     46,
+     47,
+     48
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "attribute",
+     "evidence_text": "white towel"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "towel_42",
+     "fact_type": "significance",
+     "evidence_text": "important to Sophia because Sophia's favorite for bath time"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_84",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: wooden wardrobe",
+   "instruction_en": "Go to the wooden wardrobe.",
+   "object_id": "wardrobe_135",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "wardrobe_135",
+    "position_3d": [
+     -3.0413,
+     3.92635,
+     -2.47722
+    ],
+    "semantic_id": 135,
+    "label": "wooden wardrobe with a mirror on the door. it is located to the right of the couch, below the toy, and above the bicycle.",
+    "first_observed_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9012587947744954,
+      0.0,
+      0.43328118449988595
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9012587947744954,
+      0.0,
+      0.43328118449988595
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -1.212939977645874
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.23503255208333335,
+    "room_id": "room_3",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     4
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_135",
+     "fact_type": "attribute",
+     "evidence_text": "wooden wardrobe"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_86",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: wardrobe that contains a tv; social: Amelia calls it \"Daniel's TV wardrobe\"",
+   "instruction_en": "Go to the wardrobe that contains a TV and is called \"Daniel's TV wardrobe\" by Amelia.",
+   "object_id": "wardrobe_11",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "wardrobe_11",
+    "position_3d": [
+     -0.21129,
+     3.59345,
+     -5.02502
+    ],
+    "semantic_id": 11,
+    "first_observed_pose": {
+     "position": [
+      -2.647001266479492,
+      3.1633780002593994,
+      -5.322880268096924
+     ],
+     "rotation": [
+      0.0,
+      -0.4812092811072415,
+      0.0,
+      0.8766057424955942
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.9470014572143555,
+      3.1633780002593994,
+      -6.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.9992633446666493,
+      0.0,
+      0.038376659646473736
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.9470014572143555,
+      3.1633780002593994,
+      -5.5228800773620605
+     ],
+     "rotation": [
+      0.0,
+      -0.6943733452707589,
+      0.0,
+      0.7196149368776996
+     ]
+    },
+    "max_coverage": 0.16240559895833334,
+    "label": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     18,
+     21,
+     27,
+     28,
+     29
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "relation",
+     "evidence_text": "wardrobe that contains a tv"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Daniel's TV wardrobe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_87",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: wardrobe that contains a tv; episodic: seen on the way to the couch",
+   "instruction_en": "Go to the wardrobe that contains a TV and was seen on the way to the couch.",
+   "object_id": "wardrobe_11",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "wardrobe_11",
+    "position_3d": [
+     -0.21129,
+     3.59345,
+     -5.02502
+    ],
+    "semantic_id": 11,
+    "first_observed_pose": {
+     "position": [
+      -2.647001266479492,
+      3.1633780002593994,
+      -5.322880268096924
+     ],
+     "rotation": [
+      0.0,
+      -0.4812092811072415,
+      0.0,
+      0.8766057424955942
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.9470014572143555,
+      3.1633780002593994,
+      -6.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.9992633446666493,
+      0.0,
+      0.038376659646473736
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.9470014572143555,
+      3.1633780002593994,
+      -5.5228800773620605
+     ],
+     "rotation": [
+      0.0,
+      -0.6943733452707589,
+      0.0,
+      0.7196149368776996
+     ]
+    },
+    "max_coverage": 0.16240559895833334,
+    "label": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     18,
+     21,
+     27,
+     28,
+     29
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "relation",
+     "evidence_text": "wardrobe that contains a tv"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_88",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: wardrobe that contains a tv; episodic: seen on the way to the couch; social: Amelia calls it \"Daniel's TV wardrobe\"",
+   "instruction_en": "Go to the wardrobe that contains a TV, was seen on the way to the couch, and is called \"Daniel's TV wardrobe\" by Amelia.",
+   "object_id": "wardrobe_11",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "wardrobe_11",
+    "position_3d": [
+     -0.21129,
+     3.59345,
+     -5.02502
+    ],
+    "semantic_id": 11,
+    "first_observed_pose": {
+     "position": [
+      -2.647001266479492,
+      3.1633780002593994,
+      -5.322880268096924
+     ],
+     "rotation": [
+      0.0,
+      -0.4812092811072415,
+      0.0,
+      0.8766057424955942
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.9470014572143555,
+      3.1633780002593994,
+      -6.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.9992633446666493,
+      0.0,
+      0.038376659646473736
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.9470014572143555,
+      3.1633780002593994,
+      -5.5228800773620605
+     ],
+     "rotation": [
+      0.0,
+      -0.6943733452707589,
+      0.0,
+      0.7196149368776996
+     ]
+    },
+    "max_coverage": 0.16240559895833334,
+    "label": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     18,
+     21,
+     27,
+     28,
+     29
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "relation",
+     "evidence_text": "wardrobe that contains a tv"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"Daniel's TV wardrobe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_89",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: with a mirror on the door",
+   "instruction_en": "Go to the wardrobe with a mirror on the door.",
+   "object_id": "wardrobe_135",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "wardrobe_135",
+    "position_3d": [
+     -3.0413,
+     3.92635,
+     -2.47722
+    ],
+    "semantic_id": 135,
+    "label": "wooden wardrobe with a mirror on the door. it is located to the right of the couch, below the toy, and above the bicycle.",
+    "first_observed_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9012587947744954,
+      0.0,
+      0.43328118449988595
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.897001266479492,
+      3.1633780002593994,
+      -2.9728803634643555
+     ],
+     "rotation": [
+      0.0,
+      -0.9012587947744954,
+      0.0,
+      0.43328118449988595
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -3.5470008850097656,
+      3.1633780002593994,
+      -1.212939977645874
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.23503255208333335,
+    "room_id": "room_3",
+    "first_waypoint_idx": 4,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     4
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_135",
+     "fact_type": "relation",
+     "evidence_text": "with a mirror on the door"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_90",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the couch",
+   "instruction_en": "Go to the wardrobe seen on the way to the couch.",
+   "object_id": "wardrobe_11",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "wardrobe_11",
+    "position_3d": [
+     -0.21129,
+     3.59345,
+     -5.02502
+    ],
+    "semantic_id": 11,
+    "first_observed_pose": {
+     "position": [
+      -2.647001266479492,
+      3.1633780002593994,
+      -5.322880268096924
+     ],
+     "rotation": [
+      0.0,
+      -0.4812092811072415,
+      0.0,
+      0.8766057424955942
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.9470014572143555,
+      3.1633780002593994,
+      -6.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.9992633446666493,
+      0.0,
+      0.038376659646473736
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.9470014572143555,
+      3.1633780002593994,
+      -5.5228800773620605
+     ],
+     "rotation": [
+      0.0,
+      -0.6943733452707589,
+      0.0,
+      0.7196149368776996
+     ]
+    },
+    "max_coverage": 0.16240559895833334,
+    "label": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     18,
+     21,
+     27,
+     28,
+     29
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_91",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: on the left side of the room; social: Daniel calls it \"Grandpa's coat closet\"",
+   "instruction_en": "Go to the wardrobe on the left side of the room that Daniel calls \"Grandpa's coat closet.\"",
+   "object_id": "wardrobe_137",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "wardrobe_137",
+    "position_3d": [
+     -2.99139,
+     4.02401,
+     -1.21294
+    ],
+    "semantic_id": 137,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994262488514,
+      0.0,
+      0.7025854087314265
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994303101969,
+      0.0,
+      0.7025854046179748
+     ]
+    },
+    "max_coverage": 0.07102864583333333,
+    "label": "wardrobe located next to the couch, on the left side of the room.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "attribute",
+     "evidence_text": "on the left side of the room"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Grandpa's coat closet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_94",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: on the left side of the room",
+   "instruction_en": "Go to the wardrobe on the left side of the room.",
+   "object_id": "wardrobe_137",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "wardrobe_137",
+    "position_3d": [
+     -2.99139,
+     4.02401,
+     -1.21294
+    ],
+    "semantic_id": 137,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994262488514,
+      0.0,
+      0.7025854087314265
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994303101969,
+      0.0,
+      0.7025854046179748
+     ]
+    },
+    "max_coverage": 0.07102864583333333,
+    "label": "wardrobe located next to the couch, on the left side of the room.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "attribute",
+     "evidence_text": "on the left side of the room"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_96",
+   "reason": "The instruction combines perceptual attribute and social significance cues.",
+   "cue_summary": "perceptual: on the left side of the room; social: important to Elijah because keeps Elijah's walking stick and umbrella",
+   "instruction_en": "Go to the wardrobe on the left side of the room that is important to Elijah because it holds Elijah's walking stick and umbrella.",
+   "object_id": "wardrobe_137",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "wardrobe_137",
+    "position_3d": [
+     -2.99139,
+     4.02401,
+     -1.21294
+    ],
+    "semantic_id": 137,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994262488514,
+      0.0,
+      0.7025854087314265
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994303101969,
+      0.0,
+      0.7025854046179748
+     ]
+    },
+    "max_coverage": 0.07102864583333333,
+    "label": "wardrobe located next to the couch, on the left side of the room.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "attribute",
+     "evidence_text": "on the left side of the room"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "significance",
+     "evidence_text": "important to Elijah because keeps Elijah's walking stick and umbrella"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_97",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: wardrobe that contains a tv; episodic: it was the 7th one we noticed",
+   "instruction_en": "Go to the wardrobe that contains a TV and was the 7th one we noticed.",
+   "object_id": "wardrobe_11",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "wardrobe_11",
+    "position_3d": [
+     -0.21129,
+     3.59345,
+     -5.02502
+    ],
+    "semantic_id": 11,
+    "first_observed_pose": {
+     "position": [
+      -2.647001266479492,
+      3.1633780002593994,
+      -5.322880268096924
+     ],
+     "rotation": [
+      0.0,
+      -0.4812092811072415,
+      0.0,
+      0.8766057424955942
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.9470014572143555,
+      3.1633780002593994,
+      -6.522880554199219
+     ],
+     "rotation": [
+      0.0,
+      -0.9992633446666493,
+      0.0,
+      0.038376659646473736
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.9470014572143555,
+      3.1633780002593994,
+      -5.5228800773620605
+     ],
+     "rotation": [
+      0.0,
+      -0.6943733452707589,
+      0.0,
+      0.7196149368776996
+     ]
+    },
+    "max_coverage": 0.16240559895833334,
+    "label": "wardrobe that contains a tv. the wardrobe is located below the tv and to the right of it.",
+    "room_id": "room_1",
+    "first_waypoint_idx": 18,
+    "last_waypoint_idx": 29,
+    "observed_path_pose_indices": [
+     18,
+     21,
+     27,
+     28,
+     29
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "relation",
+     "evidence_text": "wardrobe that contains a tv"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_11",
+     "fact_type": "order",
+     "evidence_text": "it was the 7th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_98",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: on the left side of the room; episodic: seen on the way to the couch; social: Daniel calls it \"Grandpa's coat closet\"",
+   "instruction_en": "Go to the wardrobe on the left side of the room that you saw on the way to the couch and that Daniel calls 'Grandpa's coat closet.'",
+   "object_id": "wardrobe_137",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "wardrobe_137",
+    "position_3d": [
+     -2.99139,
+     4.02401,
+     -1.21294
+    ],
+    "semantic_id": 137,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994262488514,
+      0.0,
+      0.7025854087314265
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994303101969,
+      0.0,
+      0.7025854046179748
+     ]
+    },
+    "max_coverage": 0.07102864583333333,
+    "label": "wardrobe located next to the couch, on the left side of the room.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "attribute",
+     "evidence_text": "on the left side of the room"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the couch"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "shared-reference",
+     "evidence_text": "Daniel calls it \"Grandpa's coat closet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_99",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: wardrobe located next to the couch",
+   "instruction_en": "Go to the wardrobe located next to the couch.",
+   "object_id": "wardrobe_137",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "wardrobe_137",
+    "position_3d": [
+     -2.99139,
+     4.02401,
+     -1.21294
+    ],
+    "semantic_id": 137,
+    "first_observed_pose": {
+     "position": [
+      -5.967594146728516,
+      3.1633780002593994,
+      -4.108216285705566
+     ],
+     "rotation": [
+      0.0,
+      -0.9995180181453974,
+      0.0,
+      0.031044023622867747
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994262488514,
+      0.0,
+      0.7025854087314265
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -5.397001266479492,
+      3.1633780002593994,
+      -2.622880458831787
+     ],
+     "rotation": [
+      0.0,
+      -0.7115994303101969,
+      0.0,
+      0.7025854046179748
+     ]
+    },
+    "max_coverage": 0.07102864583333333,
+    "label": "wardrobe located next to the couch, on the left side of the room.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 3,
+    "last_waypoint_idx": 4,
+    "observed_path_pose_indices": [
+     3,
+     4
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_137",
+     "fact_type": "relation",
+     "evidence_text": "wardrobe located next to the couch"
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [
+    {
+     "index": 0,
+     "object_id": "balustrade_287",
+     "result": {
+      "valid": true,
+      "findings": [],
+      "summary": {
+       "critical": 0,
+       "major": 0,
+       "warning": 0,
+       "info": 0
+      }
+     }
+    }
+   ],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

@@ -1,0 +1,16 @@
+# ConceptGraph navigation prompt
+
+In object-selection mode, ConceptGraph navigation asks the reasoner to choose an object crop.
+The selected object's estimated 3D location is then used by the planner.
+
+SYSTEM:
+Task: You are an embodied memory agent in an indoor scene. You must choose the object crop that best matches the navigation instruction. The memory comes from ConceptGraph object detections. Return the selected object in the required format.
+
+USER:
+Instruction: <navigation instruction>
+Dialogue memory from phase 1:
+<phase-1 dialogue, if available>
+Choose the target object from the object-crop memory. Detector labels may be noisy, so use the images as well.
+Object 0: <object label> [IMAGE]
+...
+Please provide your answer in the format 'Object i', where i is the index of the object you choose. You may explain the reason after a new line.

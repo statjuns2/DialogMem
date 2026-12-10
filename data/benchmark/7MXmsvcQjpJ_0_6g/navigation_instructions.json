@@ -1,0 +1,7741 @@
+{
+ "schema_version": 3,
+ "task_definition": {
+  "phase1": "posed RGB-D observations plus dialogue stream are used to form embodied memory",
+  "phase2_task": "navigation",
+  "evaluation_target": "identify the target from retrieval cues and navigate to its stored location",
+  "retrieval_cue_taxonomy": {
+   "perceptual": [
+    "attribute",
+    "relation"
+   ],
+   "episodic": [
+    "order",
+    "relative-order",
+    "episodic-anchor",
+    "frequency"
+   ],
+   "social": [
+    "ownership",
+    "primary-user",
+    "shared-reference",
+    "significance",
+    "shared-users",
+    "dynamics"
+   ],
+   "compositional": [
+    "perceptual+social",
+    "perceptual+episodic",
+    "perceptual+social+episodic"
+   ]
+  }
+ },
+ "episode": "7MXmsvcQjpJ_0_6g",
+ "scene_id": "7MXmsvcQjpJ",
+ "instructions": [
+  {
+   "task": "navigation",
+   "spec_id": "nav_0",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: bag is situated to the right of the robe",
+   "instruction_en": "Go to the bag that is to the right of the robe.",
+   "object_id": "bag_225",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bag_225",
+    "position_3d": [
+     -3.02749,
+     5.50438,
+     -4.42417
+    ],
+    "semantic_id": 225,
+    "label": "bag, which is described as a rucksack. it is located in the vicinity of other objects. look for the wardrobe on your left, and the robe just below it. the bag is situated to the right of the robe. additionally, there is a cabinet nearby to the right of the bag. keep an eye out for a curtain slightly above the cabinet. finally, there is a lamp on the right side of the frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.44721376609820257,
+      0.0,
+      0.8944271057007733
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.17931315104166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "relation",
+     "evidence_text": "bag is situated to the right of the robe"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_1",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 6th one we noticed",
+   "instruction_en": "Go to the bag that was the 6th one noticed.",
+   "object_id": "bag_225",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bag_225",
+    "position_3d": [
+     -3.02749,
+     5.50438,
+     -4.42417
+    ],
+    "semantic_id": 225,
+    "label": "bag, which is described as a rucksack. it is located in the vicinity of other objects. look for the wardrobe on your left, and the robe just below it. the bag is situated to the right of the robe. additionally, there is a cabinet nearby to the right of the bag. keep an eye out for a curtain slightly above the cabinet. finally, there is a lamp on the right side of the frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.44721376609820257,
+      0.0,
+      0.8944271057007733
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.17931315104166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "order",
+     "evidence_text": "it was the 6th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_2",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"the everyday bag\"",
+   "instruction_en": "Go to the bag that Amelia calls the everyday bag.",
+   "object_id": "bag_225",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bag_225",
+    "position_3d": [
+     -3.02749,
+     5.50438,
+     -4.42417
+    ],
+    "semantic_id": 225,
+    "label": "bag, which is described as a rucksack. it is located in the vicinity of other objects. look for the wardrobe on your left, and the robe just below it. the bag is situated to the right of the robe. additionally, there is a cabinet nearby to the right of the bag. keep an eye out for a curtain slightly above the cabinet. finally, there is a lamp on the right side of the frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.44721376609820257,
+      0.0,
+      0.8944271057007733
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.17931315104166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"the everyday bag\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_3",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: bag is situated to the right of the robe; social: Amelia calls it \"the everyday bag\"",
+   "instruction_en": "Go to the bag to the right of the robe that Amelia calls the everyday bag.",
+   "object_id": "bag_225",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bag_225",
+    "position_3d": [
+     -3.02749,
+     5.50438,
+     -4.42417
+    ],
+    "semantic_id": 225,
+    "label": "bag, which is described as a rucksack. it is located in the vicinity of other objects. look for the wardrobe on your left, and the robe just below it. the bag is situated to the right of the robe. additionally, there is a cabinet nearby to the right of the bag. keep an eye out for a curtain slightly above the cabinet. finally, there is a lamp on the right side of the frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.44721376609820257,
+      0.0,
+      0.8944271057007733
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.17931315104166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "relation",
+     "evidence_text": "bag is situated to the right of the robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"the everyday bag\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_4",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: bag is situated to the right of the robe; episodic: seen on the way to the cabinet",
+   "instruction_en": "Go to the bag to the right of the robe that was seen on the way to the cabinet.",
+   "object_id": "bag_225",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bag_225",
+    "position_3d": [
+     -3.02749,
+     5.50438,
+     -4.42417
+    ],
+    "semantic_id": 225,
+    "label": "bag, which is described as a rucksack. it is located in the vicinity of other objects. look for the wardrobe on your left, and the robe just below it. the bag is situated to the right of the robe. additionally, there is a cabinet nearby to the right of the bag. keep an eye out for a curtain slightly above the cabinet. finally, there is a lamp on the right side of the frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.44721376609820257,
+      0.0,
+      0.8944271057007733
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.17931315104166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "relation",
+     "evidence_text": "bag is situated to the right of the robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_5",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: bag is situated to the right of the robe; episodic: seen on the way to the cabinet; social: Amelia calls it \"the everyday bag\"",
+   "instruction_en": "Go to the bag to the right of the robe, seen on the way to the cabinet, that Amelia calls the everyday bag.",
+   "object_id": "bag_225",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bag_225",
+    "position_3d": [
+     -3.02749,
+     5.50438,
+     -4.42417
+    ],
+    "semantic_id": 225,
+    "label": "bag, which is described as a rucksack. it is located in the vicinity of other objects. look for the wardrobe on your left, and the robe just below it. the bag is situated to the right of the robe. additionally, there is a cabinet nearby to the right of the bag. keep an eye out for a curtain slightly above the cabinet. finally, there is a lamp on the right side of the frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.44721376609820257,
+      0.0,
+      0.8944271057007733
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.17931315104166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "relation",
+     "evidence_text": "bag is situated to the right of the robe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"the everyday bag\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_6",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: near the parapet",
+   "instruction_en": "Go to the balustrade near the parapet.",
+   "object_id": "balustrade_289",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_289",
+    "position_3d": [
+     0.49829,
+     4.93386,
+     -3.51413
+    ],
+    "semantic_id": 289,
+    "label": "balustrade that is made of wrought iron. look for it near the parapet, bench, and picture.",
+    "first_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.8108701705932617,
+      4.629639625549316,
+      -2.5107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.16796722080953763,
+      0.0,
+      0.9857925809892871
+     ]
+    },
+    "max_coverage": 0.10070963541666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 23,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     23
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_289",
+     "fact_type": "relation",
+     "evidence_text": "near the parapet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_7",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 11th one we noticed",
+   "instruction_en": "Go to the balustrade that was the 11th one noticed.",
+   "object_id": "balustrade_289",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_289",
+    "position_3d": [
+     0.49829,
+     4.93386,
+     -3.51413
+    ],
+    "semantic_id": 289,
+    "label": "balustrade that is made of wrought iron. look for it near the parapet, bench, and picture.",
+    "first_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.8108701705932617,
+      4.629639625549316,
+      -2.5107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.16796722080953763,
+      0.0,
+      0.9857925809892871
+     ]
+    },
+    "max_coverage": 0.10070963541666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 23,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     23
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_289",
+     "fact_type": "order",
+     "evidence_text": "it was the 11th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_8",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the cabinet",
+   "instruction_en": "Go to the bag that was seen on the way to the cabinet.",
+   "object_id": "bag_225",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "bag_225",
+    "position_3d": [
+     -3.02749,
+     5.50438,
+     -4.42417
+    ],
+    "semantic_id": 225,
+    "label": "bag, which is described as a rucksack. it is located in the vicinity of other objects. look for the wardrobe on your left, and the robe just below it. the bag is situated to the right of the robe. additionally, there is a cabinet nearby to the right of the bag. keep an eye out for a curtain slightly above the cabinet. finally, there is a lamp on the right side of the frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.44721376609820257,
+      0.0,
+      0.8944271057007733
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.17931315104166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 9,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bag_225",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_9",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Sebastian calls it \"the wooden bathroom cabinet\"",
+   "instruction_en": "Go to the bathroom cabinet that Sebastian calls the wooden bathroom cabinet.",
+   "object_id": "bathroom cabinet_201",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_201",
+    "position_3d": [
+     -1.35534,
+     5.01427,
+     -4.31099
+    ],
+    "semantic_id": 201,
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.5608701705932617,
+      4.629639625549316,
+      -4.110753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8043897302897882,
+      0.0,
+      0.5941019792967549
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.18962239583333335,
+    "label": "bathroom cabinet, a wooden cabinet with a sink and a mirror. it is located next to the rack and the shelf. the mirror is on top of the cabinet, and the sink is inside it. the curtain is in front of the cabinet. the tissue box is on the left side of the cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 14,
+    "observed_path_pose_indices": [
+     13,
+     14
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sebastian calls it \"the wooden bathroom cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_10",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: with a sink; social: Sebastian calls it \"the wooden bathroom cabinet\"",
+   "instruction_en": "Go to the bathroom cabinet with a sink that Sebastian calls the wooden bathroom cabinet.",
+   "object_id": "bathroom cabinet_201",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_201",
+    "position_3d": [
+     -1.35534,
+     5.01427,
+     -4.31099
+    ],
+    "semantic_id": 201,
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.5608701705932617,
+      4.629639625549316,
+      -4.110753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8043897302897882,
+      0.0,
+      0.5941019792967549
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.18962239583333335,
+    "label": "bathroom cabinet, a wooden cabinet with a sink and a mirror. it is located next to the rack and the shelf. the mirror is on top of the cabinet, and the sink is inside it. the curtain is in front of the cabinet. the tissue box is on the left side of the cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 14,
+    "observed_path_pose_indices": [
+     13,
+     14
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "relation",
+     "evidence_text": "with a sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sebastian calls it \"the wooden bathroom cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_13",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: with a sink",
+   "instruction_en": "Go to the bathroom cabinet with a sink.",
+   "object_id": "bathroom cabinet_201",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_201",
+    "position_3d": [
+     -1.35534,
+     5.01427,
+     -4.31099
+    ],
+    "semantic_id": 201,
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.5608701705932617,
+      4.629639625549316,
+      -4.110753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8043897302897882,
+      0.0,
+      0.5941019792967549
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.18962239583333335,
+    "label": "bathroom cabinet, a wooden cabinet with a sink and a mirror. it is located next to the rack and the shelf. the mirror is on top of the cabinet, and the sink is inside it. the curtain is in front of the cabinet. the tissue box is on the left side of the cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 14,
+    "observed_path_pose_indices": [
+     13,
+     14
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "relation",
+     "evidence_text": "with a sink"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_14",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 4th one we noticed",
+   "instruction_en": "Go to the cabinet that was the 4th one we noticed.",
+   "object_id": "cabinet_188",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_188",
+    "position_3d": [
+     -2.02164,
+     5.12494,
+     -2.63443
+    ],
+    "semantic_id": 188,
+    "label": "cabinet located next to the wardrobe and the bench. the cabinet is a wooden cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089368731847,
+      0.0,
+      0.8766059314614403
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089544032045,
+      0.0,
+      0.8766059218384136
+     ]
+    },
+    "max_coverage": 0.20686848958333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     8,
+     19,
+     23
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_188",
+     "fact_type": "order",
+     "evidence_text": "it was the 4th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_16",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Harper because reminder of an important trip",
+   "instruction_en": "Go to the bathroom cabinet that is important to Harper because it reminds her of an important trip.",
+   "object_id": "bathroom cabinet_201",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_201",
+    "position_3d": [
+     -1.35534,
+     5.01427,
+     -4.31099
+    ],
+    "semantic_id": 201,
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.5608701705932617,
+      4.629639625549316,
+      -4.110753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8043897302897882,
+      0.0,
+      0.5941019792967549
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.18962239583333335,
+    "label": "bathroom cabinet, a wooden cabinet with a sink and a mirror. it is located next to the rack and the shelf. the mirror is on top of the cabinet, and the sink is inside it. the curtain is in front of the cabinet. the tissue box is on the left side of the cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 14,
+    "observed_path_pose_indices": [
+     13,
+     14
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "significance",
+     "evidence_text": "important to Harper because reminder of an important trip"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_17",
+   "reason": "The instruction combines perceptual relation and social significance cues.",
+   "cue_summary": "perceptual: with a sink; social: important to Harper because reminder of an important trip",
+   "instruction_en": "Go to the bathroom cabinet with a sink that is important to Harper as a reminder of an important trip.",
+   "object_id": "bathroom cabinet_201",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_201",
+    "position_3d": [
+     -1.35534,
+     5.01427,
+     -4.31099
+    ],
+    "semantic_id": 201,
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.5608701705932617,
+      4.629639625549316,
+      -4.110753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8043897302897882,
+      0.0,
+      0.5941019792967549
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.18962239583333335,
+    "label": "bathroom cabinet, a wooden cabinet with a sink and a mirror. it is located next to the rack and the shelf. the mirror is on top of the cabinet, and the sink is inside it. the curtain is in front of the cabinet. the tissue box is on the left side of the cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 14,
+    "observed_path_pose_indices": [
+     13,
+     14
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "relation",
+     "evidence_text": "with a sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "significance",
+     "evidence_text": "important to Harper because reminder of an important trip"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_18",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: near the parapet; episodic: seen on the way to the desk",
+   "instruction_en": "Go to the balustrade near the parapet that was seen on the way to the desk.",
+   "object_id": "balustrade_289",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_289",
+    "position_3d": [
+     0.49829,
+     4.93386,
+     -3.51413
+    ],
+    "semantic_id": 289,
+    "label": "balustrade that is made of wrought iron. look for it near the parapet, bench, and picture.",
+    "first_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.8108701705932617,
+      4.629639625549316,
+      -2.5107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.16796722080953763,
+      0.0,
+      0.9857925809892871
+     ]
+    },
+    "max_coverage": 0.10070963541666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 23,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     23
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_289",
+     "fact_type": "relation",
+     "evidence_text": "near the parapet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_289",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_19",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: with a sink; episodic: seen on the way to the desk; social: Sebastian calls it \"the wooden bathroom cabinet\"",
+   "instruction_en": "Go to the bathroom cabinet with a sink that Sebastian calls the wooden bathroom cabinet, which was seen on the way to the desk.",
+   "object_id": "bathroom cabinet_201",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_201",
+    "position_3d": [
+     -1.35534,
+     5.01427,
+     -4.31099
+    ],
+    "semantic_id": 201,
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.5608701705932617,
+      4.629639625549316,
+      -4.110753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8043897302897882,
+      0.0,
+      0.5941019792967549
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.18962239583333335,
+    "label": "bathroom cabinet, a wooden cabinet with a sink and a mirror. it is located next to the rack and the shelf. the mirror is on top of the cabinet, and the sink is inside it. the curtain is in front of the cabinet. the tissue box is on the left side of the cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 14,
+    "observed_path_pose_indices": [
+     13,
+     14
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "relation",
+     "evidence_text": "with a sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sebastian calls it \"the wooden bathroom cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_20",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: with a mirror on the door",
+   "instruction_en": "Go to the cabinet with a mirror on the door.",
+   "object_id": "cabinet_157",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_157",
+    "position_3d": [
+     -1.48447,
+     5.0618,
+     -0.86643
+    ],
+    "semantic_id": 157,
+    "first_observed_pose": {
+     "position": [
+      -0.5608701705932617,
+      4.629639625549316,
+      -2.3107528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.8903625029707769,
+      0.0,
+      0.4552522523871941
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059314614403,
+      0.0,
+      0.4812089368731847
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059327909206,
+      0.0,
+      0.4812089344513048
+     ]
+    },
+    "max_coverage": 0.15736653645833334,
+    "label": "wooden cabinet with a mirror on the door. the cabinet is located next to the box and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 22,
+    "observed_path_pose_indices": [
+     6,
+     22
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "relation",
+     "evidence_text": "with a mirror on the door"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_21",
+   "reason": "The instruction is grounded in the episodic order cue.",
+   "cue_summary": "episodic: it was the 12th one we noticed",
+   "instruction_en": "Go to the picture that was the 12th one we noticed.",
+   "object_id": "picture_176",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_176",
+    "position_3d": [
+     -5.34406,
+     5.47099,
+     -1.75885
+    ],
+    "semantic_id": 176,
+    "label": "picture located in a room with a mirror and a rug. the picture is near the cabinet, bench, and heater. look around the mirror and rug to locate the picture.",
+    "first_observed_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.960870265960693,
+      4.629639625549316,
+      -0.733180046081543
+     ],
+     "rotation": [
+      0.0,
+      -0.07892591373998047,
+      0.0,
+      0.996880484381307
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.04353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 44,
+    "observed_path_pose_indices": [
+     41,
+     44
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_176",
+     "fact_type": "order",
+     "evidence_text": "it was the 12th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_22",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the desk",
+   "instruction_en": "Go to the balustrade that was seen on the way to the desk.",
+   "object_id": "balustrade_289",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_289",
+    "position_3d": [
+     0.49829,
+     4.93386,
+     -3.51413
+    ],
+    "semantic_id": 289,
+    "label": "balustrade that is made of wrought iron. look for it near the parapet, bench, and picture.",
+    "first_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.8108701705932617,
+      4.629639625549316,
+      -2.5107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.16796722080953763,
+      0.0,
+      0.9857925809892871
+     ]
+    },
+    "max_coverage": 0.10070963541666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 23,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     23
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_289",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_23",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"the cabinet by the window\"",
+   "instruction_en": "Go to the cabinet that Harper calls the cabinet by the window.",
+   "object_id": "cabinet_157",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_157",
+    "position_3d": [
+     -1.48447,
+     5.0618,
+     -0.86643
+    ],
+    "semantic_id": 157,
+    "first_observed_pose": {
+     "position": [
+      -0.5608701705932617,
+      4.629639625549316,
+      -2.3107528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.8903625029707769,
+      0.0,
+      0.4552522523871941
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059314614403,
+      0.0,
+      0.4812089368731847
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059327909206,
+      0.0,
+      0.4812089344513048
+     ]
+    },
+    "max_coverage": 0.15736653645833334,
+    "label": "wooden cabinet with a mirror on the door. the cabinet is located next to the box and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 22,
+    "observed_path_pose_indices": [
+     6,
+     22
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the cabinet by the window\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_24",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: with a mirror on the door; social: Harper calls it \"the cabinet by the window\"",
+   "instruction_en": "Go to the cabinet with a mirror on the door that Harper refers to as the cabinet by the window.",
+   "object_id": "cabinet_157",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_157",
+    "position_3d": [
+     -1.48447,
+     5.0618,
+     -0.86643
+    ],
+    "semantic_id": 157,
+    "first_observed_pose": {
+     "position": [
+      -0.5608701705932617,
+      4.629639625549316,
+      -2.3107528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.8903625029707769,
+      0.0,
+      0.4552522523871941
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059314614403,
+      0.0,
+      0.4812089368731847
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059327909206,
+      0.0,
+      0.4812089344513048
+     ]
+    },
+    "max_coverage": 0.15736653645833334,
+    "label": "wooden cabinet with a mirror on the door. the cabinet is located next to the box and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 22,
+    "observed_path_pose_indices": [
+     6,
+     22
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "relation",
+     "evidence_text": "with a mirror on the door"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the cabinet by the window\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_26",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: with a sink; episodic: seen on the way to the desk; social: important to Harper because reminder of an important trip",
+   "instruction_en": "Go to the bathroom cabinet with a sink that was seen on the way to the desk and is meaningful to Harper as a reminder of an important trip.",
+   "object_id": "bathroom cabinet_201",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_201",
+    "position_3d": [
+     -1.35534,
+     5.01427,
+     -4.31099
+    ],
+    "semantic_id": 201,
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.5608701705932617,
+      4.629639625549316,
+      -4.110753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8043897302897882,
+      0.0,
+      0.5941019792967549
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.18962239583333335,
+    "label": "bathroom cabinet, a wooden cabinet with a sink and a mirror. it is located next to the rack and the shelf. the mirror is on top of the cabinet, and the sink is inside it. the curtain is in front of the cabinet. the tissue box is on the left side of the cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 14,
+    "observed_path_pose_indices": [
+     13,
+     14
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "relation",
+     "evidence_text": "with a sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "significance",
+     "evidence_text": "important to Harper because reminder of an important trip"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_27",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: to the right of the bed",
+   "instruction_en": "Go to the cabinet to the right of the bed.",
+   "object_id": "cabinet_170",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cabinet_170",
+    "position_3d": [
+     -5.27699,
+     4.94966,
+     -0.73318
+    ],
+    "semantic_id": 170,
+    "first_observed_pose": {
+     "position": [
+      -1.4608697891235352,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.9998152751750241,
+      0.0,
+      0.019220185396889033
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.265869140625,
+    "label": "wooden cabinet with two drawers and a shelf. the cabinet is located to the right of the bed, below the picture, and to the left of the lamp.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     7,
+     18,
+     19,
+     20,
+     21
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "relation",
+     "evidence_text": "to the right of the bed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_29",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Sebastian because especially treasured",
+   "instruction_en": "Go to the cabinet that is especially treasured by Sebastian.",
+   "object_id": "cabinet_157",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_157",
+    "position_3d": [
+     -1.48447,
+     5.0618,
+     -0.86643
+    ],
+    "semantic_id": 157,
+    "first_observed_pose": {
+     "position": [
+      -0.5608701705932617,
+      4.629639625549316,
+      -2.3107528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.8903625029707769,
+      0.0,
+      0.4552522523871941
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059314614403,
+      0.0,
+      0.4812089368731847
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059327909206,
+      0.0,
+      0.4812089344513048
+     ]
+    },
+    "max_coverage": 0.15736653645833334,
+    "label": "wooden cabinet with a mirror on the door. the cabinet is located next to the box and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 22,
+    "observed_path_pose_indices": [
+     6,
+     22
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "significance",
+     "evidence_text": "important to Sebastian because especially treasured"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_30",
+   "reason": "The instruction combines perceptual relation and social significance cues.",
+   "cue_summary": "perceptual: with a mirror on the door; social: important to Sebastian because especially treasured",
+   "instruction_en": "Go to the cabinet with a mirror on the door that is especially treasured by Sebastian.",
+   "object_id": "cabinet_157",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_157",
+    "position_3d": [
+     -1.48447,
+     5.0618,
+     -0.86643
+    ],
+    "semantic_id": 157,
+    "first_observed_pose": {
+     "position": [
+      -0.5608701705932617,
+      4.629639625549316,
+      -2.3107528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.8903625029707769,
+      0.0,
+      0.4552522523871941
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059314614403,
+      0.0,
+      0.4812089368731847
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059327909206,
+      0.0,
+      0.4812089344513048
+     ]
+    },
+    "max_coverage": 0.15736653645833334,
+    "label": "wooden cabinet with a mirror on the door. the cabinet is located next to the box and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 22,
+    "observed_path_pose_indices": [
+     6,
+     22
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "relation",
+     "evidence_text": "with a mirror on the door"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "significance",
+     "evidence_text": "important to Sebastian because especially treasured"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_31",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: near the parapet; episodic: it was the 11th one we noticed",
+   "instruction_en": "Go to the balustrade near the parapet that was the 11th one we noticed.",
+   "object_id": "balustrade_289",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "balustrade_289",
+    "position_3d": [
+     0.49829,
+     4.93386,
+     -3.51413
+    ],
+    "semantic_id": 289,
+    "label": "balustrade that is made of wrought iron. look for it near the parapet, bench, and picture.",
+    "first_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -0.8108701705932617,
+      4.629639625549316,
+      -2.5107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.16796722080953763,
+      0.0,
+      0.9857925809892871
+     ]
+    },
+    "max_coverage": 0.10070963541666667,
+    "room_id": "room_4",
+    "first_waypoint_idx": 23,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     23
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_289",
+     "fact_type": "relation",
+     "evidence_text": "near the parapet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "balustrade_289",
+     "fact_type": "order",
+     "evidence_text": "it was the 11th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_33",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located next to the wardrobe",
+   "instruction_en": "Go to the cabinet located next to the wardrobe.",
+   "object_id": "cabinet_188",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_188",
+    "position_3d": [
+     -2.02164,
+     5.12494,
+     -2.63443
+    ],
+    "semantic_id": 188,
+    "label": "cabinet located next to the wardrobe and the bench. the cabinet is a wooden cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089368731847,
+      0.0,
+      0.8766059314614403
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089544032045,
+      0.0,
+      0.8766059218384136
+     ]
+    },
+    "max_coverage": 0.20686848958333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     8,
+     19,
+     23
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_188",
+     "fact_type": "relation",
+     "evidence_text": "located next to the wardrobe"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_35",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Lucas calls it \"Lucas' cabinet\"",
+   "instruction_en": "Go to the cabinet that Lucas calls Lucas' cabinet.",
+   "object_id": "cabinet_170",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cabinet_170",
+    "position_3d": [
+     -5.27699,
+     4.94966,
+     -0.73318
+    ],
+    "semantic_id": 170,
+    "first_observed_pose": {
+     "position": [
+      -1.4608697891235352,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.9998152751750241,
+      0.0,
+      0.019220185396889033
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.265869140625,
+    "label": "wooden cabinet with two drawers and a shelf. the cabinet is located to the right of the bed, below the picture, and to the left of the lamp.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     7,
+     18,
+     19,
+     20,
+     21
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Lucas' cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_36",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: to the right of the bed; social: Lucas calls it \"Lucas' cabinet\"",
+   "instruction_en": "Go to the cabinet to the right of the bed that Lucas refers to as \"Lucas' cabinet.\"",
+   "object_id": "cabinet_170",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cabinet_170",
+    "position_3d": [
+     -5.27699,
+     4.94966,
+     -0.73318
+    ],
+    "semantic_id": 170,
+    "first_observed_pose": {
+     "position": [
+      -1.4608697891235352,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.9998152751750241,
+      0.0,
+      0.019220185396889033
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.265869140625,
+    "label": "wooden cabinet with two drawers and a shelf. the cabinet is located to the right of the bed, below the picture, and to the left of the lamp.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     7,
+     18,
+     19,
+     20,
+     21
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "relation",
+     "evidence_text": "to the right of the bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Lucas' cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_37",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: with a sink; episodic: seen on the way to the desk",
+   "instruction_en": "Go to the bathroom cabinet with a sink that you saw while heading to the desk.",
+   "object_id": "bathroom cabinet_201",
+   "goal_id": "phase1_3",
+   "target_metadata": {
+    "object_id": "bathroom cabinet_201",
+    "position_3d": [
+     -1.35534,
+     5.01427,
+     -4.31099
+    ],
+    "semantic_id": 201,
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -3.5608701705932617,
+      4.629639625549316,
+      -4.110753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8043897302897882,
+      0.0,
+      0.5941019792967549
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage": 0.18962239583333335,
+    "label": "bathroom cabinet, a wooden cabinet with a sink and a mirror. it is located next to the rack and the shelf. the mirror is on top of the cabinet, and the sink is inside it. the curtain is in front of the cabinet. the tissue box is on the left side of the cabinet.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 14,
+    "observed_path_pose_indices": [
+     13,
+     14
+    ],
+    "goal_id": "phase1_3"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "relation",
+     "evidence_text": "with a sink"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "bathroom cabinet_201",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_39",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: desk located near the rack",
+   "instruction_en": "Go to the desk located near the rack.",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "relation",
+     "evidence_text": "desk located near the rack"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_41",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Lucas because reminder of a family milestone",
+   "instruction_en": "Go to the cabinet that is important to Lucas because it reminds him of a family milestone.",
+   "object_id": "cabinet_170",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cabinet_170",
+    "position_3d": [
+     -5.27699,
+     4.94966,
+     -0.73318
+    ],
+    "semantic_id": 170,
+    "first_observed_pose": {
+     "position": [
+      -1.4608697891235352,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.9998152751750241,
+      0.0,
+      0.019220185396889033
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.265869140625,
+    "label": "wooden cabinet with two drawers and a shelf. the cabinet is located to the right of the bed, below the picture, and to the left of the lamp.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     7,
+     18,
+     19,
+     20,
+     21
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "significance",
+     "evidence_text": "important to Lucas because reminder of a family milestone"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_42",
+   "reason": "The instruction combines perceptual relation and social significance cues.",
+   "cue_summary": "perceptual: to the right of the bed; social: important to Lucas because reminder of a family milestone",
+   "instruction_en": "Go to the cabinet to the right of the bed that is important to Lucas as a reminder of a family milestone.",
+   "object_id": "cabinet_170",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cabinet_170",
+    "position_3d": [
+     -5.27699,
+     4.94966,
+     -0.73318
+    ],
+    "semantic_id": 170,
+    "first_observed_pose": {
+     "position": [
+      -1.4608697891235352,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.9998152751750241,
+      0.0,
+      0.019220185396889033
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.265869140625,
+    "label": "wooden cabinet with two drawers and a shelf. the cabinet is located to the right of the bed, below the picture, and to the left of the lamp.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     7,
+     18,
+     19,
+     20,
+     21
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "relation",
+     "evidence_text": "to the right of the bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "significance",
+     "evidence_text": "important to Lucas because reminder of a family milestone"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_43",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: with a mirror on the door; episodic: seen on the way to the desk",
+   "instruction_en": "Go to the cabinet with a mirror on the door that you saw while heading to the desk.",
+   "object_id": "cabinet_157",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_157",
+    "position_3d": [
+     -1.48447,
+     5.0618,
+     -0.86643
+    ],
+    "semantic_id": 157,
+    "first_observed_pose": {
+     "position": [
+      -0.5608701705932617,
+      4.629639625549316,
+      -2.3107528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.8903625029707769,
+      0.0,
+      0.4552522523871941
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059314614403,
+      0.0,
+      0.4812089368731847
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059327909206,
+      0.0,
+      0.4812089344513048
+     ]
+    },
+    "max_coverage": 0.15736653645833334,
+    "label": "wooden cabinet with a mirror on the door. the cabinet is located next to the box and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 22,
+    "observed_path_pose_indices": [
+     6,
+     22
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "relation",
+     "evidence_text": "with a mirror on the door"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_44",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: with a mirror on the door; episodic: seen on the way to the desk; social: Harper calls it \"the cabinet by the window\"",
+   "instruction_en": "Go to the cabinet with a mirror on the door that you saw on the way to the desk and that Harper calls \"the cabinet by the window.\"",
+   "object_id": "cabinet_157",
+   "goal_id": "phase1_1",
+   "target_metadata": {
+    "object_id": "cabinet_157",
+    "position_3d": [
+     -1.48447,
+     5.0618,
+     -0.86643
+    ],
+    "semantic_id": 157,
+    "first_observed_pose": {
+     "position": [
+      -0.5608701705932617,
+      4.629639625549316,
+      -2.3107528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.8903625029707769,
+      0.0,
+      0.4552522523871941
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059314614403,
+      0.0,
+      0.4812089368731847
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.160869598388672,
+      4.629639625549316,
+      -2.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.8766059327909206,
+      0.0,
+      0.4812089344513048
+     ]
+    },
+    "max_coverage": 0.15736653645833334,
+    "label": "wooden cabinet with a mirror on the door. the cabinet is located next to the box and below the picture.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 6,
+    "last_waypoint_idx": 22,
+    "observed_path_pose_indices": [
+     6,
+     22
+    ],
+    "goal_id": "phase1_1"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "relation",
+     "evidence_text": "with a mirror on the door"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_157",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the cabinet by the window\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_45",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the lamp",
+   "instruction_en": "Go to the drawer located near the lamp.",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "relation",
+     "evidence_text": "located near the lamp"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_47",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Ella calls it \"the wooden desk\"",
+   "instruction_en": "Go to the desk that Ella calls \"the wooden desk.\"",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ella calls it \"the wooden desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_48",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: desk located near the rack; social: Ella calls it \"the wooden desk\"",
+   "instruction_en": "Go to the wooden desk near the rack, which Ella refers to as \"the wooden desk.\"",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "relation",
+     "evidence_text": "desk located near the rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ella calls it \"the wooden desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_50",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: to the right of the bed; episodic: seen on the way to the desk; social: Lucas calls it \"Lucas' cabinet\"",
+   "instruction_en": "Go to Lucas' cabinet to the right of the bed, which was seen on the way to the desk.",
+   "object_id": "cabinet_170",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cabinet_170",
+    "position_3d": [
+     -5.27699,
+     4.94966,
+     -0.73318
+    ],
+    "semantic_id": 170,
+    "first_observed_pose": {
+     "position": [
+      -1.4608697891235352,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.9998152751750241,
+      0.0,
+      0.019220185396889033
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.265869140625,
+    "label": "wooden cabinet with two drawers and a shelf. the cabinet is located to the right of the bed, below the picture, and to the left of the lamp.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     7,
+     18,
+     19,
+     20,
+     21
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "relation",
+     "evidence_text": "to the right of the bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"Lucas' cabinet\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_51",
+   "reason": "The instruction is grounded in the perceptual attribute cue.",
+   "cue_summary": "perceptual: look for a large mirror",
+   "instruction_en": "Find the large mirror.",
+   "object_id": "mirror_203",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_203",
+    "position_3d": [
+     -1.07761,
+     5.82137,
+     -4.28758
+    ],
+    "semantic_id": 203,
+    "label": "mirror. the mirror is located above the bathroom cabinet and to the right of the shelf. it is also near the sink and the tissue box. look for a large mirror with a wooden frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.20466145833333332,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     13,
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "attribute"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "attribute",
+     "evidence_text": "look for a large mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_53",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Sebastian calls it \"Sebastian's drawer\"",
+   "instruction_en": "Go to the drawer that Sebastian calls \"Sebastian's drawer.\"",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sebastian calls it \"Sebastian's drawer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_54",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the lamp; social: Sebastian calls it \"Sebastian's drawer\"",
+   "instruction_en": "Head to Sebastian's drawer located near the lamp.",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "relation",
+     "evidence_text": "located near the lamp"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sebastian calls it \"Sebastian's drawer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_55",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: to the right of the bed; episodic: seen on the way to the desk",
+   "instruction_en": "Go to the cabinet to the right of the bed that was seen on the way to the desk.",
+   "object_id": "cabinet_170",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cabinet_170",
+    "position_3d": [
+     -5.27699,
+     4.94966,
+     -0.73318
+    ],
+    "semantic_id": 170,
+    "first_observed_pose": {
+     "position": [
+      -1.4608697891235352,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.9998152751750241,
+      0.0,
+      0.019220185396889033
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.265869140625,
+    "label": "wooden cabinet with two drawers and a shelf. the cabinet is located to the right of the bed, below the picture, and to the left of the lamp.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     7,
+     18,
+     19,
+     20,
+     21
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "relation",
+     "evidence_text": "to the right of the bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_56",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: to the right of the bed; episodic: seen on the way to the desk; social: important to Lucas because reminder of a family milestone",
+   "instruction_en": "Go to the cabinet to the right of the bed that was seen on the way to the desk and is important to Lucas as a reminder of a family milestone.",
+   "object_id": "cabinet_170",
+   "goal_id": "phase1_2",
+   "target_metadata": {
+    "object_id": "cabinet_170",
+    "position_3d": [
+     -5.27699,
+     4.94966,
+     -0.73318
+    ],
+    "semantic_id": 170,
+    "first_observed_pose": {
+     "position": [
+      -1.4608697891235352,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.9998152751750241,
+      0.0,
+      0.019220185396889033
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.265869140625,
+    "label": "wooden cabinet with two drawers and a shelf. the cabinet is located to the right of the bed, below the picture, and to the left of the lamp.",
+    "room_id": "room_2",
+    "first_waypoint_idx": 7,
+    "last_waypoint_idx": 21,
+    "observed_path_pose_indices": [
+     7,
+     18,
+     19,
+     20,
+     21
+    ],
+    "goal_id": "phase1_2"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "relation",
+     "evidence_text": "to the right of the bed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_170",
+     "fact_type": "significance",
+     "evidence_text": "important to Lucas because reminder of a family milestone"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_57",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: the mirror is located above the bathroom cabinet",
+   "instruction_en": "Find the mirror located above the bathroom cabinet.",
+   "object_id": "mirror_203",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_203",
+    "position_3d": [
+     -1.07761,
+     5.82137,
+     -4.28758
+    ],
+    "semantic_id": 203,
+    "label": "mirror. the mirror is located above the bathroom cabinet and to the right of the shelf. it is also near the sink and the tissue box. look for a large mirror with a wooden frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.20466145833333332,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     13,
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "relation",
+     "evidence_text": "the mirror is located above the bathroom cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_59",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Sebastian because only uses for visitors",
+   "instruction_en": "Go to the drawer that is important to Sebastian because he only uses it for visitors.",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "significance",
+     "evidence_text": "important to Sebastian because only uses for visitors"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_60",
+   "reason": "The instruction combines perceptual relation and social significance cues.",
+   "cue_summary": "perceptual: located near the lamp; social: important to Sebastian because only uses for visitors",
+   "instruction_en": "Go to the drawer near the lamp that Sebastian only uses for visitors.",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "relation",
+     "evidence_text": "located near the lamp"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "significance",
+     "evidence_text": "important to Sebastian because only uses for visitors"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_61",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: located next to the wardrobe; episodic: seen on the way to the desk",
+   "instruction_en": "Head to the cabinet next to the wardrobe that was seen on the way to the desk.",
+   "object_id": "cabinet_188",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_188",
+    "position_3d": [
+     -2.02164,
+     5.12494,
+     -2.63443
+    ],
+    "semantic_id": 188,
+    "label": "cabinet located next to the wardrobe and the bench. the cabinet is a wooden cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089368731847,
+      0.0,
+      0.8766059314614403
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089544032045,
+      0.0,
+      0.8766059218384136
+     ]
+    },
+    "max_coverage": 0.20686848958333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     8,
+     19,
+     23
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_188",
+     "fact_type": "relation",
+     "evidence_text": "located next to the wardrobe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_188",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_62",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: desk located near the rack; episodic: seen on the way to the cabinet; social: Ella calls it \"the wooden desk\"",
+   "instruction_en": "Find the desk near the rack that Ella calls the wooden desk and was seen on the way to the cabinet.",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "relation",
+     "evidence_text": "desk located near the rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ella calls it \"the wooden desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_63",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: the picture is near the cabinet",
+   "instruction_en": "Go to the picture near the cabinet.",
+   "object_id": "picture_176",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_176",
+    "position_3d": [
+     -5.34406,
+     5.47099,
+     -1.75885
+    ],
+    "semantic_id": 176,
+    "label": "picture located in a room with a mirror and a rug. the picture is near the cabinet, bench, and heater. look around the mirror and rug to locate the picture.",
+    "first_observed_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.960870265960693,
+      4.629639625549316,
+      -0.733180046081543
+     ],
+     "rotation": [
+      0.0,
+      -0.07892591373998047,
+      0.0,
+      0.996880484381307
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.04353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 44,
+    "observed_path_pose_indices": [
+     41,
+     44
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_176",
+     "fact_type": "relation",
+     "evidence_text": "the picture is near the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_65",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Amelia calls it \"that large mirror\"",
+   "instruction_en": "Go to the mirror that Amelia calls that large mirror.",
+   "object_id": "mirror_203",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_203",
+    "position_3d": [
+     -1.07761,
+     5.82137,
+     -4.28758
+    ],
+    "semantic_id": 203,
+    "label": "mirror. the mirror is located above the bathroom cabinet and to the right of the shelf. it is also near the sink and the tissue box. look for a large mirror with a wooden frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.20466145833333332,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     13,
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"that large mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_66",
+   "reason": "The instruction combines perceptual attribute and social shared-reference cues.",
+   "cue_summary": "perceptual: look for a large mirror; social: Amelia calls it \"that large mirror\"",
+   "instruction_en": "Find the large mirror that Amelia calls that large mirror.",
+   "object_id": "mirror_203",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_203",
+    "position_3d": [
+     -1.07761,
+     5.82137,
+     -4.28758
+    ],
+    "semantic_id": 203,
+    "label": "mirror. the mirror is located above the bathroom cabinet and to the right of the shelf. it is also near the sink and the tissue box. look for a large mirror with a wooden frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.20466145833333332,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     13,
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "attribute",
+     "evidence_text": "look for a large mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"that large mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_68",
+   "reason": "The instruction combines perceptual relation, episodic frequency, and social shared-reference cues.",
+   "cue_summary": "perceptual: desk located near the rack; episodic: we only came across it once; social: Ella calls it \"the wooden desk\"",
+   "instruction_en": "Find the desk near the rack that Ella calls the wooden desk and that we only came across once.",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "frequency",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "relation",
+     "evidence_text": "desk located near the rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ella calls it \"the wooden desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_69",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the mirror",
+   "instruction_en": "Go to the rack near the mirror.",
+   "object_id": "rack_206",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_206",
+    "position_3d": [
+     -1.37009,
+     5.82316,
+     -3.84033
+    ],
+    "semantic_id": 206,
+    "label": "towel rack located near the mirror and the bathroom cabinet in the bathroom.",
+    "first_observed_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.06982096354166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_206",
+     "fact_type": "relation",
+     "evidence_text": "located near the mirror"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_70",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the cabinet",
+   "instruction_en": "Head to the desk that was seen on the way to the cabinet.",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_71",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Lucas calls it \"that wooden rack\"",
+   "instruction_en": "Go to the rack that Lucas calls that wooden rack.",
+   "object_id": "rack_206",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_206",
+    "position_3d": [
+     -1.37009,
+     5.82316,
+     -3.84033
+    ],
+    "semantic_id": 206,
+    "label": "towel rack located near the mirror and the bathroom cabinet in the bathroom.",
+    "first_observed_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.06982096354166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_206",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"that wooden rack\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_72",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: the mirror is located above the bathroom cabinet; social: Amelia calls it \"that large mirror\"",
+   "instruction_en": "Go to the large mirror above the bathroom cabinet that Amelia refers to as \"that large mirror.\"",
+   "object_id": "mirror_203",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_203",
+    "position_3d": [
+     -1.07761,
+     5.82137,
+     -4.28758
+    ],
+    "semantic_id": 203,
+    "label": "mirror. the mirror is located above the bathroom cabinet and to the right of the shelf. it is also near the sink and the tissue box. look for a large mirror with a wooden frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.20466145833333332,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     13,
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "relation",
+     "evidence_text": "the mirror is located above the bathroom cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"that large mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_73",
+   "reason": "The instruction combines perceptual relation and episodic order cues.",
+   "cue_summary": "perceptual: located next to the wardrobe; episodic: it was the 4th one we noticed",
+   "instruction_en": "Go to the cabinet next to the wardrobe that was the 4th one we noticed.",
+   "object_id": "cabinet_188",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "cabinet_188",
+    "position_3d": [
+     -2.02164,
+     5.12494,
+     -2.63443
+    ],
+    "semantic_id": 188,
+    "label": "cabinet located next to the wardrobe and the bench. the cabinet is a wooden cabinet with a mirror on it.",
+    "first_observed_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089368731847,
+      0.0,
+      0.8766059314614403
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -1.7656707763671875,
+      4.629639625549316,
+      -1.1878019571304321
+     ],
+     "rotation": [
+      0.0,
+      0.3139497090222898,
+      0.0,
+      0.9494396137747885
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089544032045,
+      0.0,
+      0.8766059218384136
+     ]
+    },
+    "max_coverage": 0.20686848958333334,
+    "room_id": "room_2",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 23,
+    "observed_path_pose_indices": [
+     8,
+     19,
+     23
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "order"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_188",
+     "fact_type": "relation",
+     "evidence_text": "located next to the wardrobe"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "cabinet_188",
+     "fact_type": "order",
+     "evidence_text": "it was the 4th one we noticed"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_74",
+   "reason": "The instruction combines perceptual relation, episodic order, and social shared-reference cues.",
+   "cue_summary": "perceptual: desk located near the rack; episodic: it was the 13th one we noticed; social: Ella calls it \"the wooden desk\"",
+   "instruction_en": "Go to the wooden desk near the rack that Ella calls \"the wooden desk,\" which was the 13th one we noticed.",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "order",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "relation",
+     "evidence_text": "desk located near the rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "order",
+     "evidence_text": "it was the 13th one we noticed"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ella calls it \"the wooden desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_75",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the picture",
+   "instruction_en": "Go to the rack near the picture.",
+   "object_id": "rack_239",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "rack_239",
+    "position_3d": [
+     -4.77417,
+     5.33674,
+     -4.51733
+    ],
+    "semantic_id": 239,
+    "first_observed_pose": {
+     "position": [
+      -1.8523340225219727,
+      4.629639625549316,
+      -3.9546525478363037
+     ],
+     "rotation": [
+      0.0,
+      0.6083656180525839,
+      0.0,
+      0.7936568999079499
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.910869598388672,
+      4.629639625549316,
+      -3.910753011703491
+     ],
+     "rotation": [
+      0.0,
+      0.5941019792967549,
+      0.0,
+      0.8043897302897882
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.09027669270833333,
+    "label": "wooden rack located near the picture, clothes, and curtain.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     16,
+     17
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_239",
+     "fact_type": "relation",
+     "evidence_text": "located near the picture"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_76",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the desk",
+   "instruction_en": "Go to the drawer that was seen on the way to the desk.",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_77",
+   "reason": "The instruction is grounded in the social significance cue.",
+   "cue_summary": "social: important to Sebastian because only uses for visitors",
+   "instruction_en": "Go to the rack that Sebastian only uses for visitors.",
+   "object_id": "rack_239",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "rack_239",
+    "position_3d": [
+     -4.77417,
+     5.33674,
+     -4.51733
+    ],
+    "semantic_id": 239,
+    "first_observed_pose": {
+     "position": [
+      -1.8523340225219727,
+      4.629639625549316,
+      -3.9546525478363037
+     ],
+     "rotation": [
+      0.0,
+      0.6083656180525839,
+      0.0,
+      0.7936568999079499
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.910869598388672,
+      4.629639625549316,
+      -3.910753011703491
+     ],
+     "rotation": [
+      0.0,
+      0.5941019792967549,
+      0.0,
+      0.8043897302897882
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.09027669270833333,
+    "label": "wooden rack located near the picture, clothes, and curtain.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     16,
+     17
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "significance"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_239",
+     "fact_type": "significance",
+     "evidence_text": "important to Sebastian because only uses for visitors"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_78",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the mirror; social: Lucas calls it \"that wooden rack\"",
+   "instruction_en": "Go to the wooden rack near the mirror that Lucas calls \"that wooden rack.\"",
+   "object_id": "rack_206",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_206",
+    "position_3d": [
+     -1.37009,
+     5.82316,
+     -3.84033
+    ],
+    "semantic_id": 206,
+    "label": "towel rack located near the mirror and the bathroom cabinet in the bathroom.",
+    "first_observed_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.06982096354166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_206",
+     "fact_type": "relation",
+     "evidence_text": "located near the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_206",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"that wooden rack\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_79",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: desk located near the rack; episodic: seen on the way to the cabinet",
+   "instruction_en": "Go to the desk near the rack that was seen on the way to the cabinet.",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "relation",
+     "evidence_text": "desk located near the rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_80",
+   "reason": "The instruction combines perceptual relation, episodic relative-order, and social shared-reference cues.",
+   "cue_summary": "perceptual: desk located near the rack; episodic: we noticed it earlier or later than the cabinet; social: Ella calls it \"the wooden desk\"",
+   "instruction_en": "Go to the wooden desk near the rack that Ella calls \"the wooden desk,\" which we noticed earlier or later than the cabinet.",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "relative-order",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "relation",
+     "evidence_text": "desk located near the rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "relative-order",
+     "evidence_text": "we noticed it earlier or later than the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "shared-reference",
+     "evidence_text": "Ella calls it \"the wooden desk\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_81",
+   "reason": "The instruction is grounded in the perceptual relation cue.",
+   "cue_summary": "perceptual: located near the bag",
+   "instruction_en": "Go to the wardrobe near the bag.",
+   "object_id": "wardrobe_220",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "wardrobe_220",
+    "position_3d": [
+     -3.18422,
+     5.3371,
+     -5.12584
+    ],
+    "semantic_id": 220,
+    "label": "wardrobe that is located near the bag and robe. the wardrobe has a lot of clothes on it.",
+    "first_observed_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089368731847,
+      0.0,
+      0.8766059314614403
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.5107529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.17801432291666666,
+    "room_id": "room_3",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual"
+    ],
+    "types": [
+     "relation"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_220",
+     "fact_type": "relation",
+     "evidence_text": "located near the bag"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_82",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the drawer that we came across twice.",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_83",
+   "reason": "The instruction is grounded in the social shared-reference cue.",
+   "cue_summary": "social: Harper calls it \"the corner wardrobe\"",
+   "instruction_en": "Go to the corner wardrobe that Harper calls \"the corner wardrobe.\"",
+   "object_id": "wardrobe_220",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "wardrobe_220",
+    "position_3d": [
+     -3.18422,
+     5.3371,
+     -5.12584
+    ],
+    "semantic_id": 220,
+    "label": "wardrobe that is located near the bag and robe. the wardrobe has a lot of clothes on it.",
+    "first_observed_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089368731847,
+      0.0,
+      0.8766059314614403
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.5107529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.17801432291666666,
+    "room_id": "room_3",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "easy",
+   "retrieval_cue": {
+    "domains": [
+     "social"
+    ],
+    "types": [
+     "shared-reference"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_220",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the corner wardrobe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_84",
+   "reason": "The instruction combines perceptual relation and social significance cues.",
+   "cue_summary": "perceptual: located near the picture; social: important to Sebastian because only uses for visitors",
+   "instruction_en": "Go to the rack near the picture that Sebastian only uses for visitors.",
+   "object_id": "rack_239",
+   "goal_id": "phase1_4",
+   "target_metadata": {
+    "object_id": "rack_239",
+    "position_3d": [
+     -4.77417,
+     5.33674,
+     -4.51733
+    ],
+    "semantic_id": 239,
+    "first_observed_pose": {
+     "position": [
+      -1.8523340225219727,
+      4.629639625549316,
+      -3.9546525478363037
+     ],
+     "rotation": [
+      0.0,
+      0.6083656180525839,
+      0.0,
+      0.7936568999079499
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.910869598388672,
+      4.629639625549316,
+      -3.910753011703491
+     ],
+     "rotation": [
+      0.0,
+      0.5941019792967549,
+      0.0,
+      0.8043897302897882
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.38268271679069343,
+      0.0,
+      0.923879828911582
+     ]
+    },
+    "max_coverage": 0.09027669270833333,
+    "label": "wooden rack located near the picture, clothes, and curtain.",
+    "room_id": "room_3",
+    "first_waypoint_idx": 16,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     16,
+     17
+    ],
+    "goal_id": "phase1_4"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_239",
+     "fact_type": "relation",
+     "evidence_text": "located near the picture"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_239",
+     "fact_type": "significance",
+     "evidence_text": "important to Sebastian because only uses for visitors"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_85",
+   "reason": "The instruction combines perceptual relation and episodic frequency cues.",
+   "cue_summary": "perceptual: desk located near the rack; episodic: we only came across it once",
+   "instruction_en": "Go to the desk near the rack that we only encountered once.",
+   "object_id": "desk_14",
+   "goal_id": "phase1_0",
+   "target_metadata": {
+    "object_id": "desk_14",
+    "position_3d": [
+     4.60914,
+     4.92766,
+     -5.35811
+    ],
+    "semantic_id": 14,
+    "first_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      3.803778886795044,
+      4.629639625549316,
+      -1.9043834209442139
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.018235677083333332,
+    "label": "desk located near the rack and chest in the attic.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 92,
+    "last_waypoint_idx": 92,
+    "observed_path_pose_indices": [
+     92
+    ],
+    "goal_id": "phase1_0"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "frequency"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "relation",
+     "evidence_text": "desk located near the rack"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "desk_14",
+     "fact_type": "frequency",
+     "evidence_text": "we only came across it once"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_86",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the lamp; episodic: seen on the way to the desk; social: Sebastian calls it \"Sebastian's drawer\"",
+   "instruction_en": "Go to the drawer near the lamp, seen on the way to the desk, which Sebastian refers to as \"Sebastian's drawer.\"",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "relation",
+     "evidence_text": "located near the lamp"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "shared-reference",
+     "evidence_text": "Sebastian calls it \"Sebastian's drawer\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_87",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the desk",
+   "instruction_en": "Go to the mirror that was seen on the way to the desk.",
+   "object_id": "mirror_203",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_203",
+    "position_3d": [
+     -1.07761,
+     5.82137,
+     -4.28758
+    ],
+    "semantic_id": 203,
+    "label": "mirror. the mirror is located above the bathroom cabinet and to the right of the shelf. it is also near the sink and the tissue box. look for a large mirror with a wooden frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.20466145833333332,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     13,
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_88",
+   "reason": "The instruction combines perceptual relation and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the bag; social: Harper calls it \"the corner wardrobe\"",
+   "instruction_en": "Go to the wardrobe near the bag that Harper calls the corner wardrobe.",
+   "object_id": "wardrobe_220",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "wardrobe_220",
+    "position_3d": [
+     -3.18422,
+     5.3371,
+     -5.12584
+    ],
+    "semantic_id": 220,
+    "label": "wardrobe that is located near the bag and robe. the wardrobe has a lot of clothes on it.",
+    "first_observed_pose": {
+     "position": [
+      -1.610870361328125,
+      4.629639625549316,
+      -1.660752773284912
+     ],
+     "rotation": [
+      0.0,
+      0.4812089368731847,
+      0.0,
+      0.8766059314614403
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.7608699798583984,
+      4.629639625549316,
+      -3.5107529163360596
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "max_coverage": 0.17801432291666666,
+    "room_id": "room_3",
+    "first_waypoint_idx": 8,
+    "last_waypoint_idx": 17,
+    "observed_path_pose_indices": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     16,
+     17
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_220",
+     "fact_type": "relation",
+     "evidence_text": "located near the bag"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "wardrobe_220",
+     "fact_type": "shared-reference",
+     "evidence_text": "Harper calls it \"the corner wardrobe\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_89",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: located near the lamp; episodic: seen on the way to the desk",
+   "instruction_en": "Go to the drawer near the lamp that was seen on the way to the desk.",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "relation",
+     "evidence_text": "located near the lamp"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_90",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social significance cues.",
+   "cue_summary": "perceptual: located near the lamp; episodic: seen on the way to the desk; social: important to Sebastian because only uses for visitors",
+   "instruction_en": "Go to the drawer near the lamp, seen on the way to the desk, that Sebastian only uses for visitors.",
+   "object_id": "drawer_17",
+   "goal_id": "phase1_5",
+   "target_metadata": {
+    "object_id": "drawer_17",
+    "position_3d": [
+     3.77385,
+     5.15415,
+     -1.36566
+    ],
+    "semantic_id": 17,
+    "first_observed_pose": {
+     "position": [
+      3.239701986312866,
+      5.029640197753906,
+      -4.710752964019775
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370793065779,
+      0.0,
+      0.5605256264236015
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      2.039130210876465,
+      4.629639625549316,
+      -2.610753059387207
+     ],
+     "rotation": [
+      0.0,
+      -0.8281370882673901,
+      0.0,
+      0.5605256131846331
+     ]
+    },
+    "max_coverage": 0.17815104166666668,
+    "label": "wooden drawer located near the lamp and picture.",
+    "room_id": "room_0",
+    "first_waypoint_idx": 1,
+    "last_waypoint_idx": 1,
+    "observed_path_pose_indices": [
+     1
+    ],
+    "goal_id": "phase1_5"
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "significance"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "relation",
+     "evidence_text": "located near the lamp"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "drawer_17",
+     "fact_type": "significance",
+     "evidence_text": "important to Sebastian because only uses for visitors"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_91",
+   "reason": "The instruction is grounded in the episodic episodic-anchor cue.",
+   "cue_summary": "episodic: seen on the way to the cabinet",
+   "instruction_en": "Go to the picture that was seen on the way to the cabinet.",
+   "object_id": "picture_176",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_176",
+    "position_3d": [
+     -5.34406,
+     5.47099,
+     -1.75885
+    ],
+    "semantic_id": 176,
+    "label": "picture located in a room with a mirror and a rug. the picture is near the cabinet, bench, and heater. look around the mirror and rug to locate the picture.",
+    "first_observed_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.960870265960693,
+      4.629639625549316,
+      -0.733180046081543
+     ],
+     "rotation": [
+      0.0,
+      -0.07892591373998047,
+      0.0,
+      0.996880484381307
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.04353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 44,
+    "observed_path_pose_indices": [
+     41,
+     44
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "episodic-anchor"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_176",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_92",
+   "reason": "The instruction combines perceptual attribute and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: look for a large mirror; episodic: seen on the way to the desk",
+   "instruction_en": "Go to the large mirror that was seen on the way to the desk.",
+   "object_id": "mirror_203",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_203",
+    "position_3d": [
+     -1.07761,
+     5.82137,
+     -4.28758
+    ],
+    "semantic_id": 203,
+    "label": "mirror. the mirror is located above the bathroom cabinet and to the right of the shelf. it is also near the sink and the tissue box. look for a large mirror with a wooden frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.20466145833333332,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     13,
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "attribute",
+     "evidence_text": "look for a large mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_93",
+   "reason": "The instruction combines perceptual attribute, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: look for a large mirror; episodic: seen on the way to the desk; social: Amelia calls it \"that large mirror\"",
+   "instruction_en": "Go to the large mirror seen on the way to the desk that Amelia calls \"that large mirror.\"",
+   "object_id": "mirror_203",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "mirror_203",
+    "position_3d": [
+     -1.07761,
+     5.82137,
+     -4.28758
+    ],
+    "semantic_id": 203,
+    "label": "mirror. the mirror is located above the bathroom cabinet and to the right of the shelf. it is also near the sink and the tissue box. look for a large mirror with a wooden frame.",
+    "first_observed_pose": {
+     "position": [
+      -2.5608701705932617,
+      4.629639625549316,
+      -3.7607529163360596
+     ],
+     "rotation": [
+      0.0,
+      -0.3310069414355006,
+      0.0,
+      0.9436283191604178
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.20466145833333332,
+    "room_id": "room_3",
+    "first_waypoint_idx": 13,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     13,
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "attribute",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "attribute",
+     "evidence_text": "look for a large mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "mirror_203",
+     "fact_type": "shared-reference",
+     "evidence_text": "Amelia calls it \"that large mirror\""
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_94",
+   "reason": "The instruction is grounded in the episodic frequency cue.",
+   "cue_summary": "episodic: we came across it twice",
+   "instruction_en": "Go to the picture that we came across twice.",
+   "object_id": "picture_176",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_176",
+    "position_3d": [
+     -5.34406,
+     5.47099,
+     -1.75885
+    ],
+    "semantic_id": 176,
+    "label": "picture located in a room with a mirror and a rug. the picture is near the cabinet, bench, and heater. look around the mirror and rug to locate the picture.",
+    "first_observed_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.960870265960693,
+      4.629639625549316,
+      -0.733180046081543
+     ],
+     "rotation": [
+      0.0,
+      -0.07892591373998047,
+      0.0,
+      0.996880484381307
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.04353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 44,
+    "observed_path_pose_indices": [
+     41,
+     44
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "frequency"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_176",
+     "fact_type": "frequency",
+     "evidence_text": "we came across it twice"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_97",
+   "reason": "The instruction is grounded in the episodic relative-order cue.",
+   "cue_summary": "episodic: we noticed it earlier or later than the desk",
+   "instruction_en": "Head to the picture that we noticed either before or after the desk.",
+   "object_id": "picture_176",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_176",
+    "position_3d": [
+     -5.34406,
+     5.47099,
+     -1.75885
+    ],
+    "semantic_id": 176,
+    "label": "picture located in a room with a mirror and a rug. the picture is near the cabinet, bench, and heater. look around the mirror and rug to locate the picture.",
+    "first_observed_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.960870265960693,
+      4.629639625549316,
+      -0.733180046081543
+     ],
+     "rotation": [
+      0.0,
+      -0.07892591373998047,
+      0.0,
+      0.996880484381307
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.04353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 44,
+    "observed_path_pose_indices": [
+     41,
+     44
+    ]
+   },
+   "reasoning_difficulty": "medium",
+   "retrieval_cue": {
+    "domains": [
+     "episodic"
+    ],
+    "types": [
+     "relative-order"
+    ],
+    "compositional": false
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_176",
+     "fact_type": "relative-order",
+     "evidence_text": "we noticed it earlier or later than the desk"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_98",
+   "reason": "The instruction combines perceptual relation and episodic episodic-anchor cues.",
+   "cue_summary": "perceptual: the picture is near the cabinet; episodic: seen on the way to the cabinet",
+   "instruction_en": "Find the picture near the cabinet that we saw while heading to the cabinet.",
+   "object_id": "picture_176",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "picture_176",
+    "position_3d": [
+     -5.34406,
+     5.47099,
+     -1.75885
+    ],
+    "semantic_id": 176,
+    "label": "picture located in a room with a mirror and a rug. the picture is near the cabinet, bench, and heater. look around the mirror and rug to locate the picture.",
+    "first_observed_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.9238795325112868,
+      0.0,
+      0.38268343236508967
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -4.960870265960693,
+      4.629639625549316,
+      -0.733180046081543
+     ],
+     "rotation": [
+      0.0,
+      -0.07892591373998047,
+      0.0,
+      0.996880484381307
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -4.360869884490967,
+      4.629639625549316,
+      -2.0607528686523438
+     ],
+     "rotation": [
+      0.0,
+      0.923879563544131,
+      0.0,
+      0.3826833574451677
+     ]
+    },
+    "max_coverage": 0.04353515625,
+    "room_id": "room_2",
+    "first_waypoint_idx": 41,
+    "last_waypoint_idx": 44,
+    "observed_path_pose_indices": [
+     41,
+     44
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_176",
+     "fact_type": "relation",
+     "evidence_text": "the picture is near the cabinet"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "picture_176",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the cabinet"
+    }
+   ]
+  },
+  {
+   "task": "navigation",
+   "spec_id": "nav_99",
+   "reason": "The instruction combines perceptual relation, episodic episodic-anchor, and social shared-reference cues.",
+   "cue_summary": "perceptual: located near the mirror; episodic: seen on the way to the desk; social: Lucas calls it \"that wooden rack\"",
+   "instruction_en": "Go to the wooden rack near the mirror that we saw on the way to the desk and that Lucas calls 'that wooden rack.'",
+   "object_id": "rack_206",
+   "goal_id": null,
+   "target_metadata": {
+    "object_id": "rack_206",
+    "position_3d": [
+     -1.37009,
+     5.82316,
+     -3.84033
+    ],
+    "semantic_id": 206,
+    "label": "towel rack located near the mirror and the bathroom cabinet in the bathroom.",
+    "first_observed_pose": {
+     "position": [
+      -2.360870361328125,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865476
+     ]
+    },
+    "last_observed_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568999079499,
+      0.0,
+      0.6083656180525839
+     ]
+    },
+    "max_coverage_pose": {
+     "position": [
+      -2.0608701705932617,
+      4.629639625549316,
+      -4.0107526779174805
+     ],
+     "rotation": [
+      0.0,
+      -0.7936568974252132,
+      0.0,
+      0.6083656212914933
+     ]
+    },
+    "max_coverage": 0.06982096354166667,
+    "room_id": "room_3",
+    "first_waypoint_idx": 14,
+    "last_waypoint_idx": 15,
+    "observed_path_pose_indices": [
+     14,
+     15
+    ]
+   },
+   "reasoning_difficulty": "hard",
+   "retrieval_cue": {
+    "domains": [
+     "perceptual",
+     "episodic",
+     "social"
+    ],
+    "types": [
+     "relation",
+     "episodic-anchor",
+     "shared-reference"
+    ],
+    "compositional": true
+   },
+   "evidence": [
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_206",
+     "fact_type": "relation",
+     "evidence_text": "located near the mirror"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_206",
+     "fact_type": "episodic-anchor",
+     "evidence_text": "seen on the way to the desk"
+    },
+    {
+     "source_file": "episode_object_social_metadata_with_perceptual.json",
+     "source_section": "memory_objects",
+     "object_id": "rack_206",
+     "fact_type": "shared-reference",
+     "evidence_text": "Lucas calls it \"that wooden rack\""
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "mode": "all",
+  "rules": {
+   "kind": "rules",
+   "rows": [
+    {
+     "index": 0,
+     "object_id": "cabinet_170",
+     "result": {
+      "valid": true,
+      "findings": [],
+      "summary": {
+       "critical": 0,
+       "major": 0,
+       "warning": 0,
+       "info": 0
+      }
+     }
+    }
+   ],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "llm": {
+   "kind": "llm",
+   "issues": [],
+   "summary": {
+    "critical": 0,
+    "major": 0,
+    "warning": 0,
+    "info": 0
+   }
+  },
+  "combined_issues": [],
+  "combined_summary": {
+   "critical": 0,
+   "major": 0,
+   "warning": 0,
+   "info": 0
+  }
+ }
+}

@@ -1,0 +1,20 @@
+# 3D-Mem navigation prompt
+
+3D-Mem navigation uses the snapshot-selection interface from the released 3D-Mem codebase.
+The reasoner selects a snapshot and an object crop; the selected memory unit's estimated 3D location is used by the planner.
+In configurations that allow exploration frontiers, the same prompt also includes frontier images as possible choices.
+
+SYSTEM:
+Task: You are an agent in an indoor scene that is able to observe the surroundings. You are tasked with indoor navigation, and you are required to choose a Snapshot image and an object within it that best matches the target object required in the question.
+
+USER:
+Definitions:
+Snapshot: A focused observation of several objects. It contains a full image of the cluster of objects, and separate image crops of each object. Choosing a snapshot means that the object asked in the question is within the cluster of objects that the snapshot represents, and you will choose that object as the final answer of the question.
+Question: <navigation instruction>
+Select the Snapshot that would help find the answer of the question.
+The following is the egocentric view of the agent in forward direction: [IMAGE]
+The followings are all the snapshots that you can choose. Following each snapshot image are the class name and image crop of each object contained in the snapshot. Please note that the class name may not be accurate due to the limitation of the object detection model. So you still need to utilize the images to make the decision.
+Snapshot 0 [IMAGE]
+Object 0: <object label> [IMAGE]
+...
+Please provide your answer in the following format: 'Snapshot i, Object j', where i, j are the index of the snapshot and the object you choose. You can explain the reason for your choice, but put it in a new line after the choice.

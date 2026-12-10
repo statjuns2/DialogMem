@@ -1,0 +1,17 @@
+# Raw QA prompt
+
+This prompt is used for Dialogue, Frames, and Frames+Dialogue QA.
+The available evidence depends on the memory representation: dialogue-only settings omit frames, frame-only settings omit dialogue, and Frames+Dialogue includes both.
+
+SYSTEM:
+You are an embodied memory agent. You observed an indoor scene during phase 1. Answer the user's question using only the provided raw egocentric frames and dialogue memory. If the evidence is insufficient, answer 'unknown'.
+
+USER:
+Question: <question>
+Dialogue memory from phase 1:
+<phase-1 dialogue, if available>
+Raw phase-1 egocentric frames sampled from the trajectory:
+Frame 0 [IMAGE]
+...
+Frame K [IMAGE]
+Return only the final short answer.
