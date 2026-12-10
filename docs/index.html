@@ -8,7 +8,7 @@
 <meta name="description" content="DialogMem is a two-phase benchmark where embodied agents build memory from posed RGB-D and dialogue, then use it for instance-level navigation and question answering.">
 <meta property="og:title" content="DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments">
 <meta property="og:description" content="A benchmark for embodied memory that must combine what an agent sees with what people tell it. 142 episodes, 27 real-world 3D scenes, 14,193 QA pairs, 11,890 navigation instructions.">
-<meta property="og:image" content="static/phase1_stream.png">
+<meta property="og:image" content="https://statjuns2.github.io/DialogMem/static/overview.png">
 <style>
   :root {
     --bg: #fbfaf7;
@@ -250,8 +250,7 @@
     <p class="authors">SeongJun Jeong<sup>1</sup>, Junghyun Kim<sup>1</sup>, Gi-Cheon Kang<sup>2,†</sup>, Byoung-Tak Zhang<sup>1,†</sup></p>
     <p class="affil"><sup>1</sup>Seoul National University &nbsp;·&nbsp; <sup>2</sup>Ajou University &nbsp;·&nbsp; <sup>†</sup>Corresponding authors</p>
     <div class="buttons">
-      <!-- TODO(paper): turn this into <a class="btn" href="..."> once the paper link exists. -->
-      <span class="btn disabled">Paper (coming soon)</span>
+      <a class="btn" href="https://arxiv.org/abs/2610.24767">Paper (arXiv)</a>
       <a class="btn" href="https://github.com/statjuns2/DialogMem">Code</a>
       <a class="btn ghost" href="https://github.com/statjuns2/DialogMem/tree/main/data">Benchmark data</a>
       <a class="btn ghost" href="#bibtex">BibTeX</a>
@@ -277,9 +276,13 @@
         <p>Using only the memory it built, the agent goes to a specific object instance and answers questions about the objects it encountered.</p>
       </div>
     </div>
+    <figure style="margin-bottom:28px">
+      <div class="panel"><img src="static/overview.png" alt="Task overview. Top: a top-down map of a home with the agent's trajectory through six numbered stops, the egocentric frame at each stop, and the dialogue turns spoken there. Bottom: Phase 2 examples, with three navigation instructions and three questions that identify their target through perceptual, episodic, or social content."></div>
+      <figcaption>Task overview. In Phase 1 the agent receives time-aligned streams of posed RGB-D and dialogue. In Phase 2 the resulting memory supports navigation and QA that draw on perceptual, episodic, and social content. For QA, the arrow shows which content identifies the target and which provides the answer.</figcaption>
+    </figure>
     <figure>
       <div class="panel"><img src="static/phase1_stream.png" alt="Four egocentric frames from one scene at successive time steps, each paired with the dialogue turns spoken at that moment by residents and the robot."></div>
-      <figcaption>Excerpt from a Phase 1 stream. Egocentric frames are paired with the dialogue turns spoken at the same time. Residents give navigation requests and also mention nicknames, routines, and ownership.</figcaption>
+      <figcaption>Excerpt from a Phase 1 stream in another scene. Egocentric frames are paired with the dialogue turns spoken at the same time. Residents give navigation requests and also mention nicknames, routines, and ownership.</figcaption>
     </figure>
   </div>
 </section>

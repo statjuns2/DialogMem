@@ -4,7 +4,7 @@ SeongJun Jeong<sup>1</sup>, Junghyun Kim<sup>1</sup>, Gi-Cheon Kang<sup>2,†</s
 
 <sup>1</sup>Seoul National University · <sup>2</sup>Ajou University · <sup>†</sup>Corresponding authors
 
-AAAI 2027 · [Project page](https://statjuns2.github.io/DialogMem/) · Paper (link coming soon)
+AAAI 2027 · [Project page](https://statjuns2.github.io/DialogMem/) · [Paper (arXiv)](https://arxiv.org/abs/2610.24767)
 
 DialogMem is a two-phase benchmark for embodied memory that has to combine what
 an agent **sees** with what people **tell** it. In phase 1 the agent builds
@@ -100,27 +100,13 @@ execution-free geodesic success. For execution metrics,
 data/diagnostic_subset_500.json` runs the controlled-linker points in
 `configs/linker_sweep/`.
 
-## Reference results
+## Reproducing paper numbers
 
-Main results on the full benchmark (`expected_results/table1_main_results.csv`):
-
-| Memory | QA (LLM-match) | Nav geodesic | Nav exec. | SPL |
-|---|---:|---:|---:|---:|
-| Dialogue | 56.5 | – | – | – |
-| Frames | 24.3 | 11.3 | 10.3 | 0.101 |
-| Frames + Dialogue | 60.1 | 12.7 | 11.5 | 0.113 |
-| ConceptGraph | 19.8 | 25.2 | 22.1 | 0.219 |
-| 3D-Mem | 35.1 | 31.0 | 30.9 | 0.306 |
-| ConceptGraph + Dialogue | 58.4 | 25.5 | 22.8 | 0.227 |
-| 3D-Mem + Dialogue | 63.4 | 31.1 | 30.1 | 0.297 |
-| CLIP linker | 58.8 | 30.6 | 30.3 | 0.299 |
-| VLM linker | 48.6 | 30.8 | 30.4 | 0.301 |
-
-`expected_results/` also holds the per-content-type breakdowns, the task
-composition, and the link-quality sweep. `scripts/reproduce_tables.sh`
-re-aggregates the tables from raw result files; the analysis scripts keep
-their input locations as constants near the top of each file, so point those at
-your benchmark and results directories first.
+`expected_results/` holds reference numbers for the main results, the
+per-content-type breakdowns, the task composition, and the link-quality sweep.
+`scripts/reproduce_tables.sh` re-aggregates the tables from raw result files;
+the analysis scripts keep their input locations as constants near the top of
+each file, so point those at your benchmark and results directories first.
 
 ## Benchmark construction
 
