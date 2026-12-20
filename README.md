@@ -119,7 +119,8 @@ the HM3D scenes, the GOAT-Bench object annotations, and an OpenAI API key
 
 ## Data format
 
-See [`data/README.md`](data/README.md).
+See [`data/README.md`](data/README.md). The same data is also on Hugging Face:
+[juns/DialogMem](https://huggingface.co/datasets/juns/DialogMem).
 
 ## Citation
 

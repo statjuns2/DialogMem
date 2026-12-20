@@ -131,6 +131,19 @@
   .panel.video { padding: 0; overflow: hidden; background: #000; }
   .panel video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
   figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 10px; }
+  .episodes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 12px; }
+  .episodes[hidden] { display: none; }
+  .episode {
+    display: flex; flex-direction: column; padding: 0; overflow: hidden; cursor: pointer;
+    border: 2px solid var(--line); border-radius: 8px; background: var(--surface);
+    font: inherit; color: var(--muted); text-align: left;
+  }
+  .episode img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  .episode span { padding: 6px 10px; font-size: 0.82rem; font-weight: 600; }
+  .episode:hover { color: var(--ink); }
+  .episode.is-active { border-color: var(--accent); color: var(--ink); }
+  .episode:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media (max-width: 640px) { .episodes { grid-template-columns: repeat(2, 1fr); } }
 
   /* Stats */
   .stats {
@@ -259,7 +272,7 @@
     <div class="buttons">
       <a class="btn" href="https://arxiv.org/abs/2610.24767">Paper (arXiv)</a>
       <a class="btn" href="https://github.com/statjuns2/DialogMem">Code</a>
-      <a class="btn ghost" href="https://github.com/statjuns2/DialogMem/tree/main/data">Benchmark data</a>
+      <a class="btn ghost" href="https://huggingface.co/datasets/juns/DialogMem">Benchmark data</a>
       <a class="btn ghost" href="#bibtex">BibTeX</a>
     </div>
   </div>
@@ -280,12 +293,6 @@
     <figure style="margin-bottom:28px">
       <div class="panel"><img src="static/overview.png" alt="Task overview. Top: a top-down map of a home with the agent's trajectory through six numbered stops, the egocentric frame at each stop, and the dialogue turns spoken there. Bottom: Phase 2 examples, with three navigation instructions and three questions that identify their target through perceptual, episodic, or social content."></div>
       <figcaption><b>Task overview with representative examples.</b> In Phase 1, the agent receives time-aligned streams of posed RGB-D and dialogue. In Phase 2, the resulting memory supports navigation and QA tasks drawing on three memory contents: <em>perceptual</em> (object appearance and spatial relations), <em>episodic</em> (trajectory experience), and <em>social</em> (dialogue-derived facts).</figcaption>
-    </figure>
-    <figure style="margin-bottom:28px">
-      <div class="panel video"><video controls muted playsinline preload="metadata" poster="static/demo_poster.jpg" aria-label="One episode in two phases. Phase 1: the agent's egocentric view moves through a house while dialogue turns from residents and the robot appear beside it. Phase 2: a navigation instruction and a question about objects mentioned in that dialogue.">
-        <source src="static/demo.mp4" type="video/mp4">
-      </video></div>
-      <figcaption><b>Phase 1: Memory formation.</b> The agent receives posed RGB-D observations and dialogue streams over an extended traversal. <b>Phase 2: Memory evaluation.</b> It consists of two task types grounded in the same Phase 1 episode: navigation and question answering.</figcaption>
     </figure>
     <figure>
       <div class="panel"><img src="static/phase1_stream.png" alt="Four egocentric frames from one scene at successive time steps, each paired with the dialogue turns spoken at that moment by residents and the robot."></div>
@@ -372,6 +379,21 @@
   </div>
 </section>
 
+<section id="examples">
+  <div class="wrap">
+    <h2>Episode examples</h2>
+    <figure>
+      <div class="panel video"><video id="example-video" controls muted playsinline preload="metadata" poster="static/demo_5cdEh9F2hJL.jpg" aria-label="One episode in two phases. Phase 1: the agent's egocentric view moves through a house while dialogue turns from residents and the robot appear beside it. Phase 2: a navigation instruction and a question about objects mentioned in that dialogue.">
+        <source src="static/demo_5cdEh9F2hJL.mp4" type="video/mp4">
+      </video></div>
+      <div class="episodes" role="group" aria-label="Choose an episode" hidden>
+        <button type="button" class="episode is-active" data-video="static/demo_5cdEh9F2hJL.mp4" data-poster="static/demo_5cdEh9F2hJL.jpg" aria-pressed="true"><img src="static/demo_5cdEh9F2hJL_thumb.jpg" alt="" width="320" height="240"><span>Episode 1</span></button>
+      </div>
+      <figcaption><b>Phase 1: Memory formation.</b> The agent receives posed RGB-D observations and dialogue streams over an extended traversal. <b>Phase 2: Memory evaluation.</b> It consists of two task types grounded in the same Phase 1 episode: navigation and question answering.</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section id="bibtex">
   <div class="wrap">
     <h2>BibTeX</h2>
@@ -396,6 +418,23 @@
 </footer>
 
 <script>
+  (function () {
+    var video = document.getElementById("example-video");
+    var buttons = document.querySelectorAll(".episode");
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (btn.classList.contains("is-active")) { return; }
+        buttons.forEach(function (b) {
+          b.classList.toggle("is-active", b === btn);
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        video.poster = btn.dataset.poster;
+        video.src = btn.dataset.video;
+        video.load();
+        video.play().catch(function () {});
+      });
+    });
+  })();
   document.querySelectorAll(".copy").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var text = document.getElementById(btn.dataset.copy).textContent;
