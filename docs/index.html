@@ -128,6 +128,8 @@
     padding: 16px;
   }
   .panel img { display: block; width: 100%; height: auto; }
+  .panel.video { padding: 0; overflow: hidden; background: #000; }
+  .panel video { display: block; width: 100%; height: auto; aspect-ratio: 1520 / 720; }
   figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 10px; }
 
   /* Stats */
@@ -278,6 +280,12 @@
     <figure style="margin-bottom:28px">
       <div class="panel"><img src="static/overview.png" alt="Task overview. Top: a top-down map of a home with the agent's trajectory through six numbered stops, the egocentric frame at each stop, and the dialogue turns spoken there. Bottom: Phase 2 examples, with three navigation instructions and three questions that identify their target through perceptual, episodic, or social content."></div>
       <figcaption><b>Task overview with representative examples.</b> In Phase 1, the agent receives time-aligned streams of posed RGB-D and dialogue. In Phase 2, the resulting memory supports navigation and QA tasks drawing on three memory contents: <em>perceptual</em> (object appearance and spatial relations), <em>episodic</em> (trajectory experience), and <em>social</em> (dialogue-derived facts).</figcaption>
+    </figure>
+    <figure style="margin-bottom:28px">
+      <div class="panel video"><video controls muted playsinline preload="metadata" poster="static/phase1_demo_poster.jpg" aria-label="Phase 1 stream of one episode: the agent's egocentric view while it visits five goals, with each dialogue turn shown as a subtitle and collected in a panel on the right.">
+        <source src="static/phase1_demo.mp4" type="video/mp4">
+      </video></div>
+      <figcaption><b>Phase 1: Memory formation.</b> The agent receives posed RGB-D observations and dialogue streams over an extended traversal.</figcaption>
     </figure>
     <figure>
       <div class="panel"><img src="static/phase1_stream.png" alt="Four egocentric frames from one scene at successive time steps, each paired with the dialogue turns spoken at that moment by residents and the robot."></div>
