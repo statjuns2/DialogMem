@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments</title>
 <meta name="author" content="SeongJun Jeong, Junghyun Kim, Gi-Cheon Kang, Byoung-Tak Zhang">
-<meta name="description" content="DialogMem is a two-phase benchmark where embodied agents build memory from posed RGB-D and dialogue, then use it for instance-level navigation and question answering.">
+<meta name="description" content="We introduce DialogMem, a two-phase benchmark in which agents build memory from time-aligned streams of posed RGB-D observations and dialogue, and later use it for instance-level object navigation and question answering (QA).">
 <meta property="og:title" content="DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments">
-<meta property="og:description" content="A benchmark for embodied memory that must combine what an agent sees with what people tell it. 142 episodes, 27 real-world 3D scenes, 14,193 QA pairs, 11,890 navigation instructions.">
+<meta property="og:description" content="DialogMem provides 142 episodes across 27 real-world 3D scenes, with 14,193 QA pairs and 11,890 navigation instructions.">
 <meta property="og:image" content="https://statjuns2.github.io/DialogMem/static/overview.png">
 <style>
   :root {
@@ -202,6 +202,11 @@
   tbody tr.group td { border-top: 2px solid var(--line); }
   td.best { font-weight: 700; color: var(--accent); }
   .note { color: var(--muted); font-size: 0.9rem; margin-top: 10px; }
+  .abstract { max-width: 78ch; }
+  tbody tr.sub td { text-align: left; font-style: italic; color: var(--muted); font-size: 0.88rem; border-top: 2px solid var(--line); padding-top: 12px; padding-bottom: 6px; }
+  tbody tr:first-child.sub td { border-top: 0; }
+  h3.finding { margin: 32px 0 8px; font-size: 1.12rem; }
+  .ex { line-height: 1.55; }
 
   /* Findings */
   .two-col { display: grid; grid-template-columns: 5fr 6fr; gap: 28px; align-items: start; }
@@ -255,148 +260,166 @@
       <a class="btn ghost" href="https://github.com/statjuns2/DialogMem/tree/main/data">Benchmark data</a>
       <a class="btn ghost" href="#bibtex">BibTeX</a>
     </div>
-    <p class="tldr">Household robots hear things they cannot see: who owns the mug, what the cabinet is called, which bed changed hands. DialogMem tests whether an agent's memory ties what people <em>say</em> to the objects it <em>saw</em>.</p>
   </div>
 </header>
 
 <main>
 
-<section id="overview">
+<section id="abstract">
   <div class="wrap">
-    <h2>A two-phase benchmark</h2>
-    <div class="phases">
-      <div class="phase">
-        <div class="tag">Phase 1 · Memory formation</div>
-        <h3>Watch and listen</h3>
-        <p>The agent moves through a real-world 3D scene and receives time-aligned streams of posed RGB-D frames and dialogue with the residents.</p>
-      </div>
-      <div class="phase">
-        <div class="tag">Phase 2 · Memory use</div>
-        <h3>Navigate and answer</h3>
-        <p>Using only the memory it built, the agent goes to a specific object instance and answers questions about the objects it encountered.</p>
-      </div>
-    </div>
-    <figure style="margin-bottom:28px">
-      <div class="panel"><img src="static/overview.png" alt="Task overview. Top: a top-down map of a home with the agent's trajectory through six numbered stops, the egocentric frame at each stop, and the dialogue turns spoken there. Bottom: Phase 2 examples, with three navigation instructions and three questions that identify their target through perceptual, episodic, or social content."></div>
-      <figcaption>Task overview. In Phase 1 the agent receives time-aligned streams of posed RGB-D and dialogue. In Phase 2 the resulting memory supports navigation and QA that draw on perceptual, episodic, and social content. For QA, the arrow shows which content identifies the target and which provides the answer.</figcaption>
-    </figure>
-    <figure>
-      <div class="panel"><img src="static/phase1_stream.png" alt="Four egocentric frames from one scene at successive time steps, each paired with the dialogue turns spoken at that moment by residents and the robot."></div>
-      <figcaption>Excerpt from a Phase 1 stream in another scene. Egocentric frames are paired with the dialogue turns spoken at the same time. Residents give navigation requests and also mention nicknames, routines, and ownership.</figcaption>
-    </figure>
+    <h2>Abstract</h2>
+    <p class="abstract">Embodied agents in human-centered environments require memory that integrates what they observe with what humans tell them over time. However, existing embodied memories are built primarily from visual experience, leaving open how dialogue with humans can be grounded in the objects encountered throughout that experience. We introduce DialogMem, a two-phase benchmark in which agents build memory from time-aligned streams of posed RGB-D observations and dialogue, and later use it for instance-level object navigation and question answering (QA). DialogMem provides 142 episodes across 27 real-world 3D scenes, with 14,193 QA pairs and 11,890 navigation instructions. We evaluate nine memory representations within a unified framework of memory formation, evidence retrieval, and reasoning for task outputs. In experiments, appending dialogue to visual memory at evaluation time substantially improves QA but yields negligible navigation gains, suggesting that relevant dialogue is present in memory but not grounded to specific objects. Controlled diagnostics show that navigation improves with link quality but falls short of ground-truth object-level memory even under perfect linking. Retrieving the correct object entry and recovering its spatial location remain further bottlenecks. These results identify three bottlenecks for dialogue-grounded embodied memory: grounding and organizing dialogue at object-level entries during formation, retrieving the correct entry, and localizing it accurately.</p>
   </div>
 </section>
 
-<section id="tasks">
+<section id="task">
   <div class="wrap">
-    <h2>Three kinds of memory content</h2>
-    <p class="lede">Every task item identifies its target object through perceptual, episodic, or social content, or a combination. The three instructions below come from one episode and all point at the same bed.</p>
+    <h2>Task</h2>
+    <p class="lede">The two-phase structure separates memory formation from memory use, so that downstream performance reflects what the agent has retained rather than what it can infer from the current observation.</p>
+    <figure style="margin-bottom:28px">
+      <div class="panel"><img src="static/overview.png" alt="Task overview. Top: a top-down map of a home with the agent's trajectory through six numbered stops, the egocentric frame at each stop, and the dialogue turns spoken there. Bottom: Phase 2 examples, with three navigation instructions and three questions that identify their target through perceptual, episodic, or social content."></div>
+      <figcaption><b>Task overview with representative examples.</b> In Phase 1, the agent receives time-aligned streams of posed RGB-D and dialogue. In Phase 2, the resulting memory supports navigation and QA tasks drawing on three memory contents: <em>perceptual</em> (object appearance and spatial relations), <em>episodic</em> (trajectory experience), and <em>social</em> (dialogue-derived facts). For QA, the arrow notation shows which memory content identifies the target (before the arrow) and which provides the answer (after the arrow). All Phase 2 examples share the same Phase 1 stream.</figcaption>
+    </figure>
+
+    <div class="phases">
+      <div class="phase">
+        <h3>Phase 1: Memory formation</h3>
+        <p>The agent receives posed RGB-D observations and dialogue streams over an extended traversal. The goal is to construct a memory <i>M<sub>T</sub></i> that covers three types of memory content.</p>
+      </div>
+      <div class="phase">
+        <h3>Phase 2: Memory evaluation</h3>
+        <p>Phase 2 evaluates whether the agent can retrieve and use the memory content formed in Phase 1. It consists of two task types grounded in the same Phase 1 episode: navigation and question answering.</p>
+      </div>
+    </div>
+
     <div class="examples">
       <div class="ex perc">
         <div class="kind">Perceptual</div>
-        Go to the king size bed.
-        <div class="what">Object appearance and spatial relations</div>
+        Perceptual content captures object appearance and spatial relations, originating from RGB-D observations.
       </div>
       <div class="ex epis">
         <div class="kind">Episodic</div>
-        Go to the bed that was seen on the way to the refrigerator.
-        <div class="what">The agent's own trajectory experience</div>
+        Episodic content comes from the trajectory and captures when and how often each object was observed.
       </div>
       <div class="ex soc">
         <div class="kind">Social</div>
-        Go to the bed that used to belong to James but now is Evelyn's.
-        <div class="what">Facts stated only in dialogue</div>
+        Social content comes from dialogue and captures human-provided object information, including ownership, aliases, usage patterns, and updates or corrections.
       </div>
     </div>
-    <p class="lede" style="margin-top:28px">In QA, one content type can identify the object while another provides the answer.</p>
-    <div class="qa-list">
+
+    <div class="qa-list" style="margin-bottom:28px">
       <div class="qa">
-        <div class="route"><span class="c-soc">Social</span> → <span class="c-perc">Perceptual</span></div>
-        What size is the bed that used to belong to James but now belongs to Evelyn?
-        <span class="a">— King size.</span>
+        <div class="route">Navigation</div>
+        In navigation, starting from its Phase 1 endpoint, the agent receives a natural language instruction that identifies a target object and navigates to its location, e.g., <em>“Go to the cabinet where Amelia keeps snacks.”</em>
       </div>
       <div class="qa">
-        <div class="route"><span class="c-epis">Episodic</span> → <span class="c-soc">Social</span></div>
-        What is the nightly routine involving the bed that was seen on the way to the refrigerator?
-        <span class="a">— Sleeps there every night.</span>
+        <div class="route">Question answering</div>
+        In question answering, the agent first identifies a target object using Phase 1 memory evidence and then answers a question about that object, e.g., <em>“Who owns the bed with two lamps?”</em>
       </div>
     </div>
+
+    <figure>
+      <div class="panel"><img src="static/phase1_stream.png" alt="Four egocentric frames from one scene at successive time steps, each paired with the dialogue turns spoken at that moment by residents and the robot."></div>
+      <figcaption><b>Phase-1 stream excerpt (delayed recall).</b> A navigation instruction and a social alias at <i>t</i>=0, a delayed recall at <i>t</i>=2, commentary on a visible object, and an arrival exchange. At <i>t</i>=2 the speaker refers to a bed that is not in the current view, so grounding this turn requires linking it to an earlier observation rather than the current frame.</figcaption>
+    </figure>
   </div>
 </section>
 
-<section id="benchmark">
+<section id="statistics">
   <div class="wrap">
-    <h2>Benchmark at a glance</h2>
+    <h2>Dataset Statistics</h2>
     <div class="stats">
-      <div class="stat"><b>142</b><span>episodes in 27 real-world scenes</span></div>
+      <div class="stat"><b>142</b><span>episodes from 27 scenes</span></div>
       <div class="stat"><b>10,197</b><span>dialogue turns</span></div>
       <div class="stat"><b>14,193</b><span>QA pairs</span></div>
       <div class="stat"><b>11,890</b><span>navigation instructions</span></div>
     </div>
+    <p>The benchmark contains 142 episodes from 27 scenes with 10,197 dialogue turns, 14,193 QA pairs, and 11,890 navigation instructions. Episodes average 894.6 RGB-D frames and 71.8 dialogue turns, requiring agents to organize information over long visual and dialogue streams. Both task types cover perceptual, episodic, and social references, and about half the items combine more than one content type (49.5% of QA and 49.6% of navigation). For QA, the answer is drawn from a single content type, which may differ from the one used to identify the target.</p>
     <div class="table-scroll">
       <table>
-        <thead><tr><th>Memory content identifying the target</th><th>QA</th><th>Navigation</th></tr></thead>
+        <thead><tr><th>Target-identification content</th><th>QA</th><th>Navigation</th></tr></thead>
         <tbody>
           <tr><td>Perceptual</td><td>2,773</td><td>2,012</td></tr>
           <tr><td>Episodic</td><td>1,231</td><td>1,531</td></tr>
           <tr><td>Social</td><td>3,170</td><td>2,446</td></tr>
-          <tr class="group"><td>Perceptual + Social</td><td>2,671</td><td>2,218</td></tr>
-          <tr><td>Perceptual + Episodic</td><td>2,248</td><td>1,774</td></tr>
-          <tr><td>Perceptual + Episodic + Social</td><td>2,100</td><td>1,909</td></tr>
+          <tr><td>Compositional</td><td>7,019</td><td>5,901</td></tr>
           <tr class="group"><td><b>Total</b></td><td><b>14,193</b></td><td><b>11,890</b></td></tr>
         </tbody>
       </table>
     </div>
+    <p class="note"><b>DialogMem task composition.</b> QA and navigation items grouped by the memory content used to identify the target object; compositional items combine two or more content types. Overall scale: 27 scenes, 142 episodes, 296–2,405 frames per episode (avg. 894.6) with avg. 71.8 dialogue turns.</p>
   </div>
 </section>
 
 <section id="results">
   <div class="wrap">
-    <h2>Dialogue helps answering, not finding</h2>
-    <p class="lede">We evaluate nine memory representations in one framework of memory formation, evidence retrieval, and reasoning. Appending dialogue to visual memory lifts QA substantially but leaves navigation almost unchanged: the relevant dialogue is in memory, yet it is not grounded to specific objects.</p>
+    <h2>Results and Analysis</h2>
     <div class="table-scroll">
       <table>
-        <thead><tr><th>Memory</th><th>QA (LLM-match)</th><th>Nav geodesic</th><th>Nav exec.</th><th>SPL</th></tr></thead>
+        <thead><tr><th>Memory</th><th>QA (LLM-m.)</th><th>Geo.</th><th>Exec.</th><th>SPL</th></tr></thead>
         <tbody>
+          <tr class="sub"><td colspan="5">Raw stream storage</td></tr>
           <tr><td>Dialogue</td><td>56.5</td><td>–</td><td>–</td><td>–</td></tr>
-          <tr><td>Frames</td><td>24.3</td><td>11.3</td><td>10.3</td><td>0.101</td></tr>
-          <tr><td>ConceptGraph</td><td>19.8</td><td>25.2</td><td>22.1</td><td>0.219</td></tr>
-          <tr><td>3D-Mem</td><td>35.1</td><td>31.0</td><td class="best">30.9</td><td class="best">0.306</td></tr>
-          <tr class="group"><td>Frames + Dialogue</td><td>60.1</td><td>12.7</td><td>11.5</td><td>0.113</td></tr>
-          <tr><td>ConceptGraph + Dialogue</td><td>58.4</td><td>25.5</td><td>22.8</td><td>0.227</td></tr>
-          <tr><td>3D-Mem + Dialogue</td><td class="best">63.4</td><td class="best">31.1</td><td>30.1</td><td>0.297</td></tr>
-          <tr class="group"><td>CLIP linker</td><td>58.8</td><td>30.6</td><td>30.3</td><td>0.299</td></tr>
-          <tr><td>VLM linker</td><td>48.6</td><td>30.8</td><td>30.4</td><td>0.301</td></tr>
+          <tr><td>Frames</td><td>24.3</td><td>11.3</td><td>10.3</td><td>10.1</td></tr>
+          <tr><td>Frames+Dialogue</td><td>60.1</td><td>12.7</td><td>11.5</td><td>11.3</td></tr>
+          <tr class="sub"><td colspan="5">Structured visual memory</td></tr>
+          <tr><td>CG</td><td>19.8</td><td>25.2</td><td>22.1</td><td>21.9</td></tr>
+          <tr><td>3D-Mem</td><td>35.1</td><td>31.0</td><td>30.9</td><td>30.6</td></tr>
+          <tr class="sub"><td colspan="5">Structured visual memory with dialogue</td></tr>
+          <tr><td>CG+Dialogue</td><td>58.4</td><td>25.5</td><td>22.8</td><td>22.7</td></tr>
+          <tr><td>3D-Mem+Dialogue</td><td>63.4</td><td>31.1</td><td>30.1</td><td>29.7</td></tr>
+          <tr class="sub"><td colspan="5">Structured visual memory with linked dialogue</td></tr>
+          <tr><td>CLIP linker</td><td>58.8</td><td>30.6</td><td>30.3</td><td>29.9</td></tr>
+          <tr><td>VLM linker</td><td>48.6</td><td>30.8</td><td>30.4</td><td>30.1</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">Full benchmark. QA is scored by an LLM-match judge; navigation reports geodesic success, execution success, and SPL. The linkers attach each dialogue turn to memory entries during formation.</p>
+    <p class="note"><b>Results across memory representations.</b> Geo. is geodesic success. Exec. is execution success after rolling out the predicted trajectory, and SPL is success weighted by path efficiency.</p>
+
+    <h3 class="finding">Dialogue and structured visual memory are complementary</h3>
+    <p>Across the nine memory representations, no single one supports both tasks. Dialogue supports moderate QA (56.5) but stores no poses and cannot localize objects at all. Frames localizes to some degree (11.3) but is weak on QA (24.3). Structured visual memory outperforms raw frame storage on navigation but stays below Dialogue on QA.</p>
+
+    <h3 class="finding">Appending dialogue helps QA but leaves navigation ungrounded</h3>
+    <p>Appending the full Phase 1 dialogue at evaluation time yields large QA gains. 3D-Mem improves from 35.1 to 63.4 and Frames from 24.3 to 60.1. Navigation, in contrast, barely moves: 3D-Mem goes from 31.0 to 31.1 (McNemar’s test, <i>p</i>=0.42) and Frames from 11.3 to 12.7. One natural explanation is that the reasoner cannot extract useful evidence from appended dialogue. The same appended dialogue, however, lifts social-answer QA from 20.9 to 76.9, so the reasoner can read and use it. Yet social navigation instructions, whose targets are specified entirely through dialogue, stay at 32.1, as do all other content types. The referenced objects are also in memory as detections. What appears to be missing is the link between dialogue and the object entries. Dialogue tells the agent which object is meant and what to answer, but appending it at evaluation time does not attach that evidence to the object entries navigation must localize.</p>
+
+    <h3 class="finding">Off-the-shelf linkers do not supply the missing link</h3>
+    <p>The natural fix is to create the missing links during memory formation rather than at evaluation time. Unlike appending, the CLIP and VLM linkers attach each turn to specific snapshots as the memory is built. Neither improve navigation over 3D-Mem’s 31.0 (30.6 and 30.8), and both underperform appending on QA (58.8 and 48.6 vs. 63.4), with the VLM linker well below it. This leaves open whether the approach is wrong or the linkers are simply too weak.</p>
   </div>
 </section>
 
 <section id="diagnostics">
   <div class="wrap">
-    <h2>Where the gap comes from</h2>
+    <h2>Navigation improves with dialogue–object link quality</h2>
     <div class="two-col">
       <figure>
         <div class="panel"><img src="static/link_quality.png" alt="Two line charts. Navigation geodesic success rises from about 33 to 39 percent as the share of correctly linked dialogue turns goes from 0 to 100 percent, staying below the snapshot-metadata and oracle reference lines. QA LLM-match rises steeply when missing links are filled in and stays nearly flat when wrong links are corrected."></div>
-        <figcaption>Downstream effect of dialogue–object link quality on the 500-item diagnostic subset. Means over three evaluation seeds.</figcaption>
+        <figcaption><b>Downstream effect of dialogue–object link quality.</b> Curves show a controlled linker swept over link quality under two error modes; markers show the CLIP and VLM linkers, and dashed lines the no-link baseline and the three ground-truth probes. Values are means over three evaluation seeds, with standard deviations at most 0.7 points.</figcaption>
       </figure>
       <div>
-        <p>With a controlled linker we sweep how many dialogue turns are attached to the right memory entry. Navigation improves steadily with link quality, but even perfect links stay below ground-truth object-level memory.</p>
-        <ul class="ladder" aria-label="Navigation geodesic success on the diagnostic subset">
-          <li><span>3D-Mem + Dialogue (no links)</span><b>33.6</b><div class="bar"><i style="width:33.6%"></i></div></li>
-          <li><span>Perfect links</span><b>39.3</b><div class="bar"><i style="width:39.3%"></i></div></li>
-          <li><span>Ground-truth snapshot metadata</span><b>44.1</b><div class="bar"><i style="width:44.1%"></i></div></li>
-          <li><span>Oracle entry selection</span><b>56.6</b><div class="bar"><i style="width:56.6%"></i></div></li>
-          <li><span>Oracle position</span><b>96.2</b><div class="bar"><i style="width:96.2%"></i></div></li>
-        </ul>
-        <h3>Three bottlenecks</h3>
-        <ol class="bottlenecks">
-          <li><b>Formation.</b> Dialogue has to be grounded and organized at object-level entries while memory is built.</li>
-          <li><b>Retrieval.</b> The correct entry has to be selected among similar objects.</li>
-          <li><b>Localization.</b> The selected entry has to be turned into an accurate position.</li>
-        </ol>
+        <p>To separate these two possibilities, we control <em>link quality</em> directly. We define it as the percentage of dialogue turns linked to a snapshot that contains the object they refer to, and sweep it from 0 to 100. The sweep, the ground-truth probes, and the CLIP and VLM linkers share a subset of 500 navigation and 500 QA items, stratified across memory content types. At each level, the turns without a correct link are either left unlinked (<em>missing links</em>) or attached to a wrong snapshot (<em>wrong links</em>), separating the cost of low recall from that of low precision.</p>
+        <p>Navigation improves steadily with link quality but tops out at 39.3 under perfect links, so linking is the right target yet not sufficient on its own. The CLIP and VLM linkers sit near the bottom of this curve, correctly linking only 29.1% and 9.5% of turns, so better linkers would move navigation up the curve.</p>
+        <p>On QA the two error modes diverge. Missing links collapse QA (34.3 at link quality 0), while wrong links leave it essentially flat (67.5). QA thus depends on whether the relevant dialogue is present at all, not on which snapshot it is attached to.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gap">
+  <div class="wrap">
+    <h2>Closing the remaining gap requires grounding, retrieval, and localization</h2>
+    <div class="two-col">
+      <ul class="ladder" aria-label="Navigation geodesic success on the 500-item subset">
+        <li><span>3D-Mem+Dialogue</span><b>33.6</b><div class="bar"><i style="width:33.6%"></i></div></li>
+        <li><span>Perfect links</span><b>39.3</b><div class="bar"><i style="width:39.3%"></i></div></li>
+        <li><span>Snapshot metadata</span><b>44.1</b><div class="bar"><i style="width:44.1%"></i></div></li>
+        <li><span>Oracle selection</span><b>56.6</b><div class="bar"><i style="width:56.6%"></i></div></li>
+        <li><span>Oracle position</span><b>96.2</b><div class="bar"><i style="width:96.2%"></i></div></li>
+      </ul>
+      <div>
+        <p>For <em>grounding and organization</em>, the <b>Snapshot metadata</b> probe attaches each object’s ground-truth metadata to the snapshots containing it, including episodic facts that never appear in dialogue. This raises navigation from 33.6 to 44.1, above even the perfect-link point (39.3).</p>
+        <p>For <em>retrieval</em>, the model must still select the correct entry from this grounded memory. <b>Oracle selection</b> replaces that choice with the ground-truth object’s memory entry while keeping 3D-Mem’s estimated position, lifting navigation to 56.6.</p>
+        <p>For <em>localization</em>, <b>Oracle position</b> further replaces the estimated pose with the object’s ground-truth location, raising navigation to 96.2.</p>
+        <p>Together, the decomposition points to three targets: grounding dialogue to the right objects and organizing it into object-level facts during memory formation, retrieving the correct entry at evaluation time, and estimating its 3D location accurately.</p>
       </div>
     </div>
   </div>
@@ -421,7 +444,7 @@
 
 <footer>
   <div class="wrap">
-    DialogMem builds on HM3D scenes, GOAT-Bench object annotations, 3D-Mem, and ConceptGraphs. Code is released under the MIT License.
+    Code is released under the MIT License.
   </div>
 </footer>
 
